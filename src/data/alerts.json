@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+    "date": "2026-12-17",
+    "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+    "kind": "Alert"
+  },
+  {
+    "title": "Further critical vulnerabilities in Microsoft web applications",
+    "date": "2026-12-11",
+    "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
+    "kind": "Alert"
+  },
+  {
+    "title": "Australian businesses targeted with fake IT support calls",
+    "date": "2026-12-10",
+    "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+    "kind": "Alert"
+  },
+  {
+    "title": "Critical vulnerability in Microsoft .NET Framework",
+    "date": "2026-12-10",
+    "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+    "kind": "Alert"
+  },
+  {
+    "title": "Recent experiences of AI-enabled offensive security tools",
+    "date": "2026-12-03",
+    "url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+    "kind": "Advisory"
+  },
+  {
+    "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
+    "date": "2026-11-17",
+    "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
+    "kind": "Alert"
+  },
+  {
+    "title": "Critical vulnerabilities in Fortinet products",
+    "date": "2026-10-23",
+    "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
+    "kind": "Alert"
+  },
+  {
+    "title": "Critical vulnerabilities in PHP",
+    "date": "2026-10-21",
+    "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
+    "kind": "Alert"
+  },
+  {
+    "title": "Protecting operational technology and edge devices",
+    "date": "2026-10-14",
+    "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
+    "kind": "Alert"
+  },
+  {
+    "title": "Chinese government-linked cyber threat actors combine automated and hands-on hacking tools to steal sensitive data",
+    "date": "2026-10-09",
+    "url": "https://www.cyber.gov.au/advisory/chinese-government-linked-cyber-threat-actors-combine-automated-and-hands-on-hacking-tools-to-steal-sensitive-data",
+    "kind": "Advisory"
+  },
+  {
+    "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
+    "date": "2026-10-01",
+    "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
+    "kind": "Alert"
+  },
+  {
+    "title": "Protect your organisations’ AI services",
+    "date": "2026-09-25",
+    "url": "https://www.cyber.gov.au/advisory/protect-your-organisations-ai-services",
+    "kind": "Advisory"
+  },
+  {
+    "title": "Risks of AI misalignment to Australian organisations",
+    "date": "2026-09-25",
+    "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
+    "kind": "Alert"
+  },
+  {
+    "title": "North Korean \"WaterPlum,\" commonly referred to as “Contagious Interview,” cyber actor group targeting IT professionals",
+    "date": "2026-09-22",
+    "url": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals",
+    "kind": "Advisory"
+  },
+  {
+    "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
+    "date": "2026-09-09",
+    "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
+    "kind": "Alert"
+  },
+  {
+    "title": "Digital camouflage: crypters make malware undetectable",
+    "date": "2026-09-08",
+    "url": "https://www.cyber.gov.au/advisory/digital-camouflage-crypters-make-malware-undetectable",
+    "kind": "Advisory"
+  }
+]

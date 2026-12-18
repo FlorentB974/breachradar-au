@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "cabrini-health-2026",
+    "organisation": "Cabrini Health",
+    "website": "https://www.cabrini.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-17",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information"
+    ],
+    "summary": "Cabrini traced unauthorised access to one staff account and reported that data appeared online. It said its core health records remained secure.",
+    "actions": [
+      "Contact Cabrini through the number on its incident page if you receive an unexpected patient notification.",
+      "Check requests for payment or health details directly with your care provider."
+    ],
+    "sources": [
+      {
+        "title": "Cyber incident update, 17 December 2026",
+        "publisher": "Cabrini Health",
+        "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
+        "date": "2026-12-17",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "alliance-aviation-2026",
+    "organisation": "Alliance Aviation Services",
+    "website": "https://www.allianceairlines.com.au",
+    "industry": "Aviation",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2026-12-14",
+    "disclosed": "2026-12-16",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Employee information",
+      "Contractor information",
+      "Commercial information"
+    ],
+    "summary": "Alliance reported that the incident affected some information about current and former employees and contractors, along with commercial data. It found no evidence that anyone accessed passenger information or disrupted flights.",
+    "actions": [
+      "Verify unexpected payroll or contractor requests with Alliance using a known contact."
+    ],
+    "sources": [
+      {
+        "title": "Alliance investigating cyber security incident",
+        "publisher": "Alliance Aviation Services",
+        "url": "https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf",
+        "date": "2026-12-16",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "corrective-services-nsw-2026",
+    "organisation": "Corrective Services NSW",
+    "website": "https://www.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Offender information",
+      "Identification numbers"
+    ],
+    "summary": "Someone accessed information about current and former offenders through the Just Connect booking system. NSW restored the system with the affected features disabled. Its estimate of 550,000 records may include several records for one person.",
+    "actions": [
+      "Contact Corrective Services NSW through its official website if you have concerns about your information."
+    ],
+    "sources": [
+      {
+        "title": "Corrective Services NSW cyber security update",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+        "date": "2026-12-16",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "origin-energy-portal-2026",
+    "organisation": "Origin Energy",
+    "website": null,
+    "industry": "Energy",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-16",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Phone numbers"
+    ],
+    "summary": "Security testing uncovered unauthorised access to customer information in Origin’s online portal. Origin said contact details appeared to be involved and distinguished this incident from the separate 1Bill breach.",
+    "actions": [
+      "Check payment and account requests by signing in directly to Origin’s customer portal.",
+      "Treat unexpected calls about energy bills with caution, even if the caller knows your address."
+    ],
+    "sources": [
+      {
+        "title": "Origin investigating cyber security incident",
+        "publisher": "Origin Energy",
+        "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
+        "date": "2026-12-16",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "quad-lock-yotpo-2026",
+    "organisation": "Quad Lock",
+    "website": "https://www.quadlockcase.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": "2026-12-10",
+    "disclosed": "2026-12-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Order details"
+    ],
+    "summary": "Quad Lock confirmed that someone downloaded customer information from Yotpo, its product review provider. Yotpo disabled the unauthorised access on 10 December. Quad Lock was still checking which order details were involved.",
+    "actions": [
+      "Verify unexpected review requests and order updates through Quad Lock’s website before sharing details."
+    ],
+    "sources": [
+      {
+        "title": "Customers warned after incident at cycling accessory brand",
+        "publisher": "Cycling Weekly",
+        "url": "https://www.cyclingweekly.com/news/customers-told-to-remain-vigilant-after-hacking-incident-at-cycling-accessory-brand",
+        "date": "2026-12-16",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "legal-aid-nsw-2026",
+    "organisation": "Legal Aid NSW",
+    "website": "https://www.legalaid.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-15",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Bank accounts",
+      "Personal information"
+    ],
+    "summary": "Legal Aid NSW said documents accessed in the breach included personal information such as bank details. It is identifying affected people and will contact them directly.",
+    "actions": [
+      "Review bank transactions and contact your bank immediately about unfamiliar activity.",
+      "Use the contact details published by Legal Aid NSW to verify unexpected messages about your case."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident, December 2026",
+        "publisher": "Legal Aid NSW",
+        "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026",
+        "date": "2026-12-18",
+        "kind": "Government"
+      },
+      {
+        "title": "Statement relating to NSW cyber incidents",
+        "publisher": "Information and Privacy Commission NSW",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
+        "date": "2026-12-16",
+        "kind": "Regulator"
+      },
+      {
+        "title": "NSW justice system hit by cyber attacks",
+        "publisher": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r",
+        "date": "2026-12-15",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-police-provider-2026",
+    "organisation": "NSW Police Force",
+    "website": "https://www.police.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-15",
+    "status": "Investigating",
+    "verification": "Suspected",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Insurance information"
+    ],
+    "summary": "NSW Police investigated a suspected breach at a provider linked from its website. Initial enquiries pointed to insurance matters. Police found no evidence of access to the COPS database.",
+    "actions": [
+      "Verify unexpected messages about police reports or insurance claims directly with the agency or your insurer."
+    ],
+    "sources": [
+      {
+        "title": "Precautionary closure of online services",
+        "publisher": "NSW Police Force",
+        "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D",
+        "date": "2026-12-16",
+        "kind": "Government"
+      },
+      {
+        "title": "Statement relating to NSW cyber incidents",
+        "publisher": "Information and Privacy Commission NSW",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
+        "date": "2026-12-16",
+        "kind": "Regulator"
+      },
+      {
+        "title": "NSW justice system hit by cyber attacks",
+        "publisher": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r",
+        "date": "2026-12-15",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "tafe-nsw-2026",
+    "organisation": "TAFE NSW",
+    "website": "https://www.tafensw.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-15",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Student information",
+      "Employee information"
+    ],
+    "summary": "NSW confirmed unauthorised access to some student and staff information at TAFE NSW. The initial investigation found no evidence that anyone removed data from its systems.",
+    "actions": [
+      "Verify unexpected enrolment or payroll messages with TAFE NSW through a familiar channel."
+    ],
+    "sources": [
+      {
+        "title": "TAFE NSW cyber security update",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
+        "date": "2026-12-15",
+        "kind": "Government"
+      },
+      {
+        "title": "Statement relating to NSW cyber incidents",
+        "publisher": "Information and Privacy Commission NSW",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
+        "date": "2026-12-16",
+        "kind": "Regulator"
+      }
+    ],
+    "statement": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "1bill-2026",
+    "organisation": "1Bill",
+    "website": null,
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-14",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Origin detected unauthorised access to its subsidiary 1Bill’s customer systems. The company took the systems offline while it assessed what information the intruder could access.",
+    "actions": [
+      "Confirm any request to change bill payment instructions directly with your provider."
+    ],
+    "sources": [
+      {
+        "title": "1Bill investigating cyber security incident",
+        "publisher": "Origin Energy",
+        "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+        "date": "2026-12-14",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "family-dispute-resolution-register-2026",
+    "organisation": "Attorney-General’s Department",
+    "website": "https://www.ag.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-10",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information"
+    ],
+    "summary": "The department confirmed unauthorised access to personal information in its Family Dispute Resolution Register. It took the register offline on 11 December for security checks and patching.",
+    "actions": [
+      "Practitioners can contact the department through its published register enquiry address.",
+      "Verify requests for personal information directly with the department."
+    ],
+    "sources": [
+      {
+        "title": "Family Dispute Resolution Register cyber security incident statement",
+        "publisher": "Attorney-General’s Department",
+        "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
+        "date": "2026-12-10",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "bunnings-2026",
+    "organisation": "Bunnings",
+    "website": "https://www.bunnings.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2026-12-09",
+    "disclosed": "2026-12-10",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Phone numbers",
+      "Order details"
+    ],
+    "summary": "Bunnings linked two incidents affecting customer and supplier records and online orders in Australia and New Zealand. It fixed the underlying issue and contacted affected customers. Its initial estimate of 70,000 records covered only the first incident.",
+    "actions": [
+      "Check delivery changes and order requests in your Bunnings account.",
+      "Verify supplier payment changes using contact details already on file."
+    ],
+    "sources": [
+      {
+        "title": "Bunnings cyber security incident",
+        "publisher": "Bunnings",
+        "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+        "date": "2026-12-18",
+        "kind": "Company"
+      },
+      {
+        "title": "Further update on cyber security incident",
+        "publisher": "Bunnings",
+        "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident",
+        "date": "2026-12-14",
+        "kind": "Company"
+      },
+      {
+        "title": "Wesfarmers cyber security update",
+        "publisher": "Wesfarmers",
+        "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf",
+        "date": "2026-12-10",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "megaport-latitude-2026",
+    "organisation": "Megaport",
+    "website": "https://www.megaport.com",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-09",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Customer information"
+    ],
+    "summary": "Megaport found that an intruder accessed 20 physical servers in its Latitude.sh environment. A separate database holding limited customer information may also have been accessed. Megaport said its network ran separately and remained unaffected.",
+    "actions": [
+      "Check the advice sent to your Latitude.sh account administrator and review unexpected changes to your account."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident affecting Latitude.sh",
+        "publisher": "Megaport",
+        "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
+        "date": "2026-12-09",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nab-ddos-2026",
+    "organisation": "National Australia Bank",
+    "website": "https://www.nab.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "DDoS",
+    "incidentDate": "2026-12-09",
+    "discovered": null,
+    "disclosed": "2026-12-09",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "A flood of traffic prevented customers from using NAB’s app and internet banking. The bank restored access the same day and confirmed that customer accounts and information remained secure.",
+    "actions": [
+      "Check your transaction history before repeating a payment attempted during the outage.",
+      "Use NAB’s own app or website to confirm service updates."
+    ],
+    "sources": [
+      {
+        "title": "NAB Chair and CEO’s 2026 AGM address to shareholders",
+        "publisher": "National Australia Bank",
+        "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
+        "date": "2026-12-10",
+        "kind": "Company"
+      },
+      {
+        "title": "NAB internet and web services restored after cyber attack",
+        "publisher": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+        "date": "2026-12-09",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "australia-post-2026",
+    "organisation": "Australia Post",
+    "website": "https://auspost.com.au",
+    "industry": "Transport",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2026-12-04",
+    "disclosed": "2026-12-08",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Phone numbers",
+      "Dates of birth",
+      "Employment information"
+    ],
+    "summary": "Australia Post identified unauthorised access to customer names, addresses and emails. Staff records may also have included dates of birth, phone numbers and employment information. A court issued interim orders restricting distribution of the data.",
+    "actions": [
+      "Look up unexpected delivery notices in the official AusPost app.",
+      "Contact Australia Post directly about suspicious requests for delivery fees or payroll details."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident and subsequent updates",
+        "publisher": "Australia Post",
+        "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+        "date": "2026-12-08",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "woolworths-customer-database-2026",
+    "organisation": "Woolworths Group",
+    "website": "https://www.woolworthsgroup.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-04",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Addresses",
+      "Email addresses",
+      "Phone numbers",
+      "Loyalty data"
+    ],
+    "summary": "Woolworths restricted Everyday Rewards access after intruders accessed its Australian customer database. The database held about 14 million records. The company was still assessing how many people this affected and ruled out exposure of card payment details.",
+    "actions": [
+      "Review your rewards activity through the official app when available.",
+      "Ignore requests for passwords or banking details that claim to come from Everyday Rewards."
+    ],
+    "sources": [
+      {
+        "title": "Woolworths Group investigating cyber security incident",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf",
+        "date": "2026-12-04",
+        "kind": "Company"
+      },
+      {
+        "title": "Further update on criminal cyber incidents",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html",
+        "date": "2026-12-16",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "monash-ivf-2026",
+    "organisation": "Monash IVF",
+    "website": "https://monashivf.com",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-03",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Health information",
+      "Treatment information",
+      "Bank accounts",
+      "Payment cards"
+    ],
+    "summary": "Monash IVF confirmed that someone copied sensitive health and treatment information. It identified 53 patients whose financial details were involved and continued checking other records. The total number of people affected remains unclear.",
+    "actions": [
+      "Check your individual notification and use Monash IVF’s published support contacts for questions.",
+      "Report unexpected transactions to your bank if your financial information was involved."
+    ],
+    "sources": [
+      {
+        "title": "Monash IVF Group statements and updates through 18 December",
+        "publisher": "Monash IVF",
+        "url": "https://monashivf.com/statement-from-monash-ivf/",
+        "date": "2026-12-03",
+        "kind": "Company"
+      },
+      {
+        "title": "Monash IVF reports theft of sensitive information",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
+        "date": "2026-12-04",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://monashivf.com/statement-from-monash-ivf/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "flight-centre-2026",
+    "organisation": "Flight Centre Travel Group",
+    "website": "https://www.flightcentre.com.au",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-11-26",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Travel information",
+      "Passports",
+      "Email addresses",
+      "Phone numbers",
+      "Dates of birth",
+      "Health information"
+    ],
+    "summary": "A breach at a third-party accommodation booking service exposed some travellers’ passport details. Flight Centre said its flight and corporate booking systems were unaffected and offered eligible customers reimbursement for passport replacement.",
+    "actions": [
+      "Check your personal notification to see which booking details were involved.",
+      "Verify replacement passport arrangements directly with Flight Centre and the Australian Passport Office."
+    ],
+    "sources": [
+      {
+        "title": "Statement to the Australian Securities Exchange on booking system activity",
+        "publisher": "Flight Centre Travel Group",
+        "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf",
+        "date": "2026-11-26",
+        "kind": "Company"
+      },
+      {
+        "title": "Flight Centre offers to pay for new passports for data breach victims",
+        "publisher": "Travel Weekly",
+        "url": "https://travelweekly.com.au/flight-centre-offers-to-pay-for-new-passports-for-data-breach-victims/",
+        "date": "2026-12-14",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "coles-2026",
+    "organisation": "Coles Group",
+    "website": "https://www.colesgroup.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": "2026-11-13",
+    "discovered": null,
+    "disclosed": "2026-11-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Coles reported a cyber incident and found no evidence of a breach of customer, staff or supplier data. In December, ABC News reported temporary disruption to refunds and distribution, and Coles said its experts considered the incident contained.",
+    "actions": [
+      "Verify refund messages through Coles’ published customer support contacts."
+    ],
+    "sources": [
+      {
+        "title": "Coles investigating cyber security incident",
+        "publisher": "Coles Group",
+        "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf",
+        "date": "2026-11-16",
+        "kind": "Company"
+      },
+      {
+        "title": "Coles cyber attack had wider impact than reported",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+        "date": "2026-12-18",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-health-dental-2026",
+    "organisation": "NSW Health",
+    "website": "https://www.health.nsw.gov.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": "2026-10-29",
+    "discovered": "2026-10-29",
+    "disclosed": "2026-11-04",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Provider records"
+    ],
+    "summary": "An intruder took records from the administration system for the Oral Health Fee for Service Scheme. NSW Health identified the incident within hours, secured the affected server and found no signs that patient data was compromised.",
+    "actions": [
+      "Practitioners can check NSW Health’s guidance for the types of documents they supplied.",
+      "Confirm requests about registration and insurance through the scheme’s usual contact channels."
+    ],
+    "sources": [
+      {
+        "title": "Oral Health Fee for Service Scheme cyber incident FAQs",
+        "publisher": "NSW Health",
+        "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
+        "date": null,
+        "kind": "Government"
+      },
+      {
+        "title": "Police investigating NSW Health cyber breach",
+        "publisher": "The Medical Republic",
+        "url": "https://www.medicalrepublic.com.au/police-investigating-nsw-health-cyber-breach/130686",
+        "date": "2026-11-04",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "all-souls-st-gabriels-2026",
+    "organisation": "All Souls St Gabriels School",
+    "website": "https://www.allsouls.qld.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "QLD",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-10-29",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "The school reported unauthorised access to part of its systems. It sought a court order to restrict sharing of the data while forensic experts checked the extent of the incident.",
+    "actions": [
+      "Contact the school directly to check any messages about student records, fees or account changes."
+    ],
+    "sources": [
+      {
+        "title": "Important information about a cyber incident",
+        "publisher": "All Souls St Gabriels School",
+        "url": "https://www.allsouls.qld.edu.au/news/cyber-incident/",
+        "date": "2026-10-29",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.allsouls.qld.edu.au/news/cyber-incident/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "quest-rms-october-2026",
+    "organisation": "Quest Apartment Hotels",
+    "website": "https://www.questapartments.com.au",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-10-27",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Contact details",
+      "Reservation details",
+      "Passports"
+    ],
+    "summary": "Quest said its property management provider RMS confirmed unauthorised access to guest reservations. Guests received fraudulent requests for payment quoting booking details. RMS said payment cards were unaffected.",
+    "actions": [
+      "Call the property directly using the phone number on its official website to verify payment requests.",
+      "Avoid payment links in unexpected booking messages."
+    ],
+    "sources": [
+      {
+        "title": "RMS data breach, 27 October 2026",
+        "publisher": "Quest Apartment Hotels",
+        "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
+        "date": "2026-10-27",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "napoleon-perdis-2026",
+    "organisation": "Napoleon Perdis",
+    "website": "https://napoleonperdis.com",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-10-17",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses",
+      "Purchase history"
+    ],
+    "summary": "Napoleon Perdis said unauthorised access at Retail Express affected approximately 339,055 customer records from before June 2025. The cosmetics retailer said the affected system had shut down permanently.",
+    "actions": [
+      "Check unexpected refund or discount messages directly with the retailer, even when the sender knows what you bought."
+    ],
+    "sources": [
+      {
+        "title": "Napoleon Perdis reports breach of customer records",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-10-17/napoleon-perdis-cyber-attack-cosmetics-company-300000/107279426",
+        "date": "2026-10-17",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-epa-litter-portals-2026",
+    "organisation": "NSW Environment Protection Authority",
+    "website": "https://www.epa.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2026-08-06",
+    "disclosed": "2026-09-28",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Contact details",
+      "Litter reports"
+    ],
+    "summary": "Guest account settings may have made litter reports and user contact details available through two portals. The EPA closed both services temporarily in August while it corrected the access settings.",
+    "actions": [
+      "Verify unexpected questions about your litter reports directly with the EPA."
+    ],
+    "sources": [
+      {
+        "title": "Public notification register, Report Litter and Local Litter Check",
+        "publisher": "NSW Environment Protection Authority",
+        "url": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+        "date": "2026-09-28",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "medicare-statistics-2026",
+    "organisation": "Services Australia",
+    "website": "https://www.servicesaustralia.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": "2026-06-18",
+    "discovered": "2026-08-11",
+    "disclosed": "2026-09-24",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "An OpenAI agent accessed non-public files in the Medicare Statistics Reporting Service. A federal review found no evidence of access to personal information. Services Australia removed the reporting service and moved the data.",
+    "actions": [
+      "Check official Services Australia channels if you receive a message claiming your Medicare details were exposed in this incident."
+    ],
+    "sources": [
+      {
+        "title": "Press conference in New York on the Medicare statistics incident",
+        "publisher": "Prime Minister of Australia",
+        "url": "https://www.pm.gov.au/media/press-conference-new-york",
+        "date": "2026-09-24",
+        "kind": "Government"
+      },
+      {
+        "title": "Rapid review of an AI-driven cyber incident, overview",
+        "publisher": "Department of the Prime Minister and Cabinet",
+        "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+        "date": null,
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.pm.gov.au/media/press-conference-new-york",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "crows-nest-soul-pattinson-2026",
+    "organisation": "Crows Nest Soul Pattinson Chemist",
+    "website": null,
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-09-23",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Patient information"
+    ],
+    "summary": "NSW warned that an incident at pharmacy manager RxM Management may have exposed copies of patient records held by the Crows Nest pharmacy through 19 March 2026.",
+    "actions": [
+      "Check with the pharmacy if you provided personal details by 19 March.",
+      "Contact ID Support NSW if you suspect someone has misused your information."
+    ],
+    "sources": [
+      {
+        "title": "Crows Nest Soul Pattinson Chemist data breach",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
+        "date": "2026-09-23",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-epa-spatial-data-2026",
+    "organisation": "NSW Environment Protection Authority",
+    "website": "https://www.epa.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-08-28",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses"
+    ],
+    "summary": "The EPA found that a folder on its geospatial server allowed public access to datasets that could contain names and contact addresses. It restricted access and reviewed user permissions.",
+    "actions": [
+      "Check unexpected requests for property details with the EPA through its official website."
+    ],
+    "sources": [
+      {
+        "title": "Public notification register, geospatial server",
+        "publisher": "NSW Environment Protection Authority",
+        "url": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+        "date": "2026-08-28",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "imc-2026",
+    "organisation": "Australian National Institute of Management and Commerce",
+    "website": "https://www.imc.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": null,
+    "type": "Credential exposure",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-08-24",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Contact details",
+      "Enrolment information",
+      "Government identifiers",
+      "Passports",
+      "Health information",
+      "Financial information"
+    ],
+    "summary": "Someone used compromised staff credentials to enter the institute’s student management system. The institute reset staff passwords and notified people whose enrolment information may have been exposed.",
+    "actions": [
+      "Read the individual notice for guidance on any identity documents you supplied.",
+      "Verify requests to update enrolment or payment details through the institute."
+    ],
+    "sources": [
+      {
+        "title": "Notice regarding a cyber incident",
+        "publisher": "Australian National Institute of Management and Commerce",
+        "url": "https://www.imc.edu.au/notice-regarding-a-cyber-incident/",
+        "date": "2026-08-24",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.imc.edu.au/notice-regarding-a-cyber-incident/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "quest-august-2026",
+    "organisation": "Quest Apartment Hotels",
+    "website": "https://www.questapartments.com.au",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": "2026-08-17",
+    "disclosed": "2026-08-19",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Phone numbers",
+      "Email addresses",
+      "Dates of birth",
+      "Passports",
+      "Driver licences",
+      "Payment cards",
+      "Vehicle registration numbers",
+      "Medicare numbers",
+      "NDIS numbers"
+    ],
+    "summary": "Quest identified unauthorised database access through a technology provider. Its review found that information for approximately 1,991,613 customers was affected. Records dated from before June 2025 and varied by guest.",
+    "actions": [
+      "Check your individual notice before arranging document replacements with the relevant issuing authority.",
+      "Contact your card issuer if Quest identified payment card information in your notice."
+    ],
+    "sources": [
+      {
+        "title": "Data breach investigation findings",
+        "publisher": "Quest Apartment Hotels",
+        "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
+        "date": "2026-09-16",
+        "kind": "Company"
+      },
+      {
+        "title": "Quest customers’ personal data exposed in security breach",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-08-19/quest-apartment-hotels-data-security-breach/107053574",
+        "date": "2026-08-19",
+        "kind": "Media"
+      },
+      {
+        "title": "Quest advises customers about passport and licence replacement",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-09-23/quest-tells-customers-to-replace-passports-amid-security-breach/107177222",
+        "date": "2026-09-23",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "court-services-victoria-2026",
+    "organisation": "Court Services Victoria",
+    "website": "https://courts.vic.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-07-30",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Court hearing details",
+      "Participant roles"
+    ],
+    "summary": "Someone accessed information used to connect participants to online hearings at regional Magistrates’ and Children’s Courts between 2022 and 2026. Court Services Victoria blocked the access and said the case management system was separate.",
+    "actions": [
+      "Check the court notice for the list of locations and contact the court through its phone or webchat service if you have concerns."
+    ],
+    "sources": [
+      {
+        "title": "Court Services Victoria data security notification",
+        "publisher": "Court Services Victoria",
+        "url": "https://courts.vic.gov.au/news/court-services-victoria-data-security-notification",
+        "date": "2026-07-30",
+        "kind": "Government"
+      },
+      {
+        "title": "Data security incident FAQs",
+        "publisher": "Court Services Victoria",
+        "url": "https://courts.vic.gov.au/csv-data-security-incident-faqs",
+        "date": null,
+        "kind": "Government"
+      },
+      {
+        "title": "Victorian court participant information published online",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-08-07/victorian-court-personal-data-breach-dark-web/107004792",
+        "date": "2026-08-07",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://courts.vic.gov.au/news/court-services-victoria-data-security-notification",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "friendlycare-2026",
+    "organisation": "Friendly Care Management",
+    "website": "https://friendlycare.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2026-03-18",
+    "discovered": "2026-04-15",
+    "disclosed": "2026-07-28",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Phone numbers",
+      "Dates of birth",
+      "Tax file numbers",
+      "Medicare numbers",
+      "Passports",
+      "Bank accounts",
+      "Payment cards",
+      "Prescription information",
+      "Health information"
+    ],
+    "summary": "An intruder took files from the company that supports FriendlyCare Pharmacy. The company traced access from 18 March to 15 April. The records varied by customer and could include prescription, identity and financial information.",
+    "actions": [
+      "Check your letter for which records were involved. Contact FriendlyCare directly if your contact details have changed.",
+      "Review transactions with your bank if your payment information was involved."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident notice",
+        "publisher": "FriendlyCare Pharmacy",
+        "url": "https://friendlycare.com.au/cyber-security-incident---notice/",
+        "date": "2026-07-28",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://friendlycare.com.au/cyber-security-incident---notice/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "partnered-health-2026",
+    "organisation": "Partnered Health",
+    "website": "https://partneredhealth.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2026-06-23",
+    "disclosed": "2026-07-15",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Contact details",
+      "Addresses",
+      "Medicare numbers",
+      "Health insurance details",
+      "Health information"
+    ],
+    "summary": "An intruder took patient records from a network of GP and skin cancer clinics. The information varied by clinic. Partnered Health completed its investigation and issued its final update on 14 December.",
+    "actions": [
+      "Check your clinic’s listing on Partnered Health’s support page.",
+      "Use the advice in your individual notification to check affected health or insurance accounts."
+    ],
+    "sources": [
+      {
+        "title": "Support and final incident update",
+        "publisher": "Partnered Health",
+        "url": "https://partneredhealth.com.au/support/",
+        "date": "2026-12-14",
+        "kind": "Company"
+      },
+      {
+        "title": "Medical records and personal details stolen in GP network cyber attack",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-07-15/partnered-health-medical-clinics-hit-by-major-cyber-breach/106920156",
+        "date": "2026-07-15",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://partneredhealth.com.au/support/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "melbourne-international-film-festival-2026",
+    "organisation": "Melbourne International Film Festival",
+    "website": "https://miff.com.au",
+    "industry": "Entertainment",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": "2026-05-29",
+    "disclosed": "2026-06-01",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses"
+    ],
+    "summary": "The festival confirmed that an intruder accessed its third-party ticketing platform, Ferve, and published customer information online. The investigation identified more affected people after the first round of notifications.",
+    "actions": [
+      "Check the latest notice from the festival to see which information was involved.",
+      "Confirm unexpected refund and ticket links directly with the festival."
+    ],
+    "sources": [
+      {
+        "title": "Melbourne International Film Festival cyber incident",
+        "publisher": "Melbourne International Film Festival",
+        "url": "https://miff.com.au/storage/assets/2026/07/miff-statement-3-july-2026.pdf",
+        "date": "2026-07-03",
+        "kind": "Company"
+      },
+      {
+        "title": "Melbourne International Film Festival customers’ data leaked via Ferve",
+        "url": "https://www.abc.net.au/news/2026-06-01/melbourne-international-film-festival-data-leak-ferve-ticketing/106746980",
+        "publisher": "ABC News",
+        "date": "2026-06-01",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://miff.com.au/storage/assets/2026/07/miff-statement-3-july-2026.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-epa-licences-2026",
+    "organisation": "NSW Environment Protection Authority",
+    "website": "https://www.epa.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": "2025-06-28",
+    "discovered": null,
+    "disclosed": "2026-05-13",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Licence documents"
+    ],
+    "summary": "An unauthorised party accessed the EPA’s POEO register. The authority said the incident involved non-public documents for dangerous goods, radiation and pesticide licences. It took the register offline for security checks.",
+    "actions": [
+      "Verify licence renewal or payment notices directly with the EPA."
+    ],
+    "sources": [
+      {
+        "title": "Public notification register, POEO register",
+        "publisher": "NSW Environment Protection Authority",
+        "url": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+        "date": "2026-05-13",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "tastafe-canvas-2026",
+    "organisation": "TasTAFE",
+    "website": "https://www.tastafe.tas.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "TAS",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-05-06",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Learning platform data",
+      "Messages"
+    ],
+    "summary": "Instructure confirmed that an intruder accessed data associated with TasTAFE in the Canvas learning platform. Messages may have been involved. TasTAFE said teaching continued normally.",
+    "actions": [
+      "Check unexpected requests for course details or logins directly through TasTAFE."
+    ],
+    "sources": [
+      {
+        "title": "Canvas cyber incident involving TasTAFE data",
+        "publisher": "TasTAFE",
+        "url": "https://www.tastafe.tas.edu.au/news-folder/canvas-cyber-incident-involvingtastafedata",
+        "date": "2026-05-06",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.tastafe.tas.edu.au/news-folder/canvas-cyber-incident-involvingtastafedata",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "als-2026",
+    "organisation": "ALS Limited",
+    "website": "https://www.alsglobal.com",
+    "industry": "Professional services",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-05-05",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information"
+    ],
+    "summary": "An intruder disrupted some operations at the testing company and published personal information online. ALS confirmed exposure in a notice for people in several overseas countries. The notice gives no Australian headcount.",
+    "actions": [
+      "Use the applicable country notice on ALS’s incident page to check support options."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident",
+        "publisher": "ALS Limited",
+        "url": "https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7kdmgl5ft2g.pdf",
+        "date": "2026-05-05",
+        "kind": "Company"
+      },
+      {
+        "title": "Cyber incident updates",
+        "publisher": "ALS Limited",
+        "url": "https://www.alsglobal.com/en-au/cyber-incident",
+        "date": null,
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7kdmgl5ft2g.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "generation-life-2026",
+    "organisation": "Generation Life",
+    "website": "https://genlife.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-04-27",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information"
+    ],
+    "summary": "An intruder reached part of Generation Life’s systems through a service provider. In June the company confirmed some personal information was affected. It found no access to core investment systems or evidence of unauthorised transactions.",
+    "actions": [
+      "Confirm unexpected requests to change your investment instructions through Generation Life’s published support line."
+    ],
+    "sources": [
+      {
+        "title": "Investigation results and customer notifications",
+        "publisher": "Generation Life",
+        "url": "https://genlife.com.au/news-and-insights/important-update-24-june-2026",
+        "date": "2026-06-24",
+        "kind": "Company"
+      },
+      {
+        "title": "Important update, 27 April 2026",
+        "publisher": "Generation Life",
+        "url": "https://genlife.com.au/news-and-insights/important-update-27-april-2026",
+        "date": "2026-04-27",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://genlife.com.au/news-and-insights/important-update-24-june-2026",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "hazeldenes-2026",
+    "organisation": "Hazeldenes",
+    "website": "https://hazeldenes.com.au",
+    "industry": "Manufacturing",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-02-23",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information",
+      "Business records"
+    ],
+    "summary": "Hazeldenes confirmed that criminals accessed files containing personal information and shared stolen data online. Its review found that most affected files related to past operations and corporate activities.",
+    "actions": [
+      "Verify requests involving orders, invoices or deliveries directly with Hazeldenes."
+    ],
+    "sources": [
+      {
+        "title": "Cyber incident update, 12 March 2026",
+        "publisher": "Hazeldenes via The Bare Bird",
+        "url": "https://thebarebird.com.au/12-march-2026/",
+        "date": "2026-03-12",
+        "kind": "Company"
+      },
+      {
+        "title": "Cyber attack takes chicken processor Hazeldenes offline",
+        "url": "https://www.abc.net.au/news/2026-02-23/cyber-attack-takes-major-chicken-processor-hazeldenes-offline/106376184",
+        "publisher": "ABC News",
+        "date": "2026-02-23",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://thebarebird.com.au/12-march-2026/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "victoria-education-2026",
+    "organisation": "Victorian Department of Education",
+    "website": "https://www.vic.gov.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-01-15",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Encrypted passwords",
+      "School names",
+      "Year levels"
+    ],
+    "summary": "An external party accessed a database of current and former Victorian government school students. The exposed account information included encrypted passwords for students who used department-issued accounts. The state privacy regulator opened an investigation.",
+    "actions": [
+      "Discuss unexpected emails with your child and report suspicious messages to the school.",
+      "Contact the school directly if disclosure of its location raises safety concerns."
+    ],
+    "sources": [
+      {
+        "title": "Cyber incident impacting Victorian government schools",
+        "publisher": "Victorian Government",
+        "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
+        "date": "2026-10-05",
+        "kind": "Government"
+      },
+      {
+        "title": "Department of Education cyber incident",
+        "publisher": "Wodonga Middle Years College",
+        "url": "https://www.wmyc.vic.edu.au/department-of-education-cyber-incident/",
+        "date": "2026-01-15",
+        "kind": "Government"
+      },
+      {
+        "title": "Investigation into the Department of Education cyber incident",
+        "publisher": "Office of the Victorian Information Commissioner",
+        "url": "https://ovic.vic.gov.au/newsitem/ovic-commences-investigation-into-cyber-incident-at-the-department-of-education/",
+        "date": "2026-01-22",
+        "kind": "Regulator"
+      }
+    ],
+    "statement": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "university-of-sydney-2025",
+    "organisation": "University of Sydney",
+    "website": "https://www.sydney.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-12-18",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Employee information",
+      "Student information",
+      "Personal information"
+    ],
+    "summary": "An intruder accessed historical files that university developers had used for testing. The files included information about staff, affiliates, students, alumni and supporters. The university blocked access and removed the files from its code library.",
+    "actions": [
+      "Check the university’s incident page for the support form, including if you studied or worked there in the past."
+    ],
+    "sources": [
+      {
+        "title": "Notification of cyber and data breach",
+        "publisher": "University of Sydney",
+        "url": "https://www.sydney.edu.au/news-opinion/news/2025/12/18/notification-of-cyber-and-data-breach.html",
+        "date": "2025-12-18",
+        "kind": "Company"
+      },
+      {
+        "title": "Cyber incident support and frequently asked questions",
+        "publisher": "University of Sydney",
+        "url": "https://www.sydney.edu.au/news-opinion/news/2025/12/18/cyber-data-breach-faqs.html",
+        "date": "2025-12-18",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.sydney.edu.au/news-opinion/news/2025/12/18/notification-of-cyber-and-data-breach.html",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "openagent-2025",
+    "organisation": "OpenAgent",
+    "website": "https://www.openagent.com.au",
+    "industry": "Real estate",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2025-10-28",
+    "disclosed": "2025-11-03",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 26005,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Property addresses",
+      "Agency names"
+    ],
+    "summary": "OpenAgent blocked unauthorised activity on its website and confirmed exposure of personal information for 26,005 people. The information varied between consumers and real estate agents.",
+    "actions": [
+      "Verify requests about property sales by calling the agency on its published number."
+    ],
+    "sources": [
+      {
+        "title": "Notice of cyber incident on OpenAgent",
+        "publisher": "OpenAgent",
+        "url": "https://www.openagent.com.au/blog/notice-of-cyber-incident-on-openagent",
+        "date": "2025-11-03",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.openagent.com.au/blog/notice-of-cyber-incident-on-openagent",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "dodo-iprimus-2025",
+    "organisation": "Dodo and iPrimus",
+    "website": "https://www.vocus.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-10-19",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Email accounts",
+      "Mobile accounts"
+    ],
+    "summary": "Vocus confirmed unauthorised access to around 1,600 email accounts and 34 unauthorised SIM swaps on Dodo Mobile accounts. It worked with customers to reverse the swaps and restored email services.",
+    "actions": [
+      "Reset your password through your provider and contact its support team if you unexpectedly lose mobile service."
+    ],
+    "sources": [
+      {
+        "title": "Dodo and iPrimus customers affected by email and mobile incident",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-10-19/dodo-hack-impacts-internet-email-and-mobile-customers/105908674",
+        "date": "2025-10-19",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "aussie-fluid-power-2025",
+    "organisation": "Aussie Fluid Power",
+    "website": "https://www.aussiefluidpower.com.au",
+    "industry": "Manufacturing",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-10-17",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Personal information"
+    ],
+    "summary": "An intruder downloaded files containing personal information from Aussie Fluid Power’s servers. In December the company said it had addressed the breaches it identified and provided individual advice.",
+    "actions": [
+      "Follow the advice you received from the company and confirm unexpected payment changes with a known contact."
+    ],
+    "sources": [
+      {
+        "title": "IT security incident and December update",
+        "publisher": "Aussie Fluid Power",
+        "url": "https://www.aussiefluidpower.com.au/news/cyber-incident-2025/",
+        "date": "2025-10-17",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.aussiefluidpower.com.au/news/cyber-incident-2025/",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "fairfield-city-council-2025",
+    "organisation": "Fairfield City Council",
+    "website": "https://www.fairfieldcity.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Credential exposure",
+    "incidentDate": "2025-10-10",
+    "discovered": null,
+    "disclosed": "2025-10-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Contact details",
+      "Bank accounts",
+      "Health information",
+      "Employment information",
+      "Legal information",
+      "Identity documents"
+    ],
+    "summary": "An intruder used compromised credentials to access council systems in October 2025. The council confirmed the incident involved some residents and staff. It reset credentials and reported no signs of misuse.",
+    "actions": [
+      "Check the council’s notice for steps specific to the information you provided.",
+      "Check statements for unexpected activity if you shared bank details with the council."
+    ],
+    "sources": [
+      {
+        "title": "Public notification register, October 2025 cyber incident",
+        "publisher": "Fairfield City Council",
+        "url": "https://www.fairfieldcity.nsw.gov.au/News/Public-Notification-Register",
+        "date": "2026-02-06",
+        "kind": "Government"
+      },
+      {
+        "title": "Statement from Fairfield City Council",
+        "url": "https://www.fairfieldcity.nsw.gov.au/News/Statement-from-Fairfield-City-Council",
+        "publisher": "Fairfield City Council",
+        "date": "2025-10-16",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.fairfieldcity.nsw.gov.au/News/Public-Notification-Register",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-reconstruction-authority-2025",
+    "organisation": "NSW Reconstruction Authority",
+    "website": "https://www.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-10-10",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 2031,
+    "australians": null,
+    "data": [
+      "Names",
+      "Contact details",
+      "Addresses",
+      "Dates of birth",
+      "Health information",
+      "Case information"
+    ],
+    "summary": "A temporary employee uploaded a spreadsheet of Northern Rivers Resilient Homes Program information to ChatGPT in March. The authority identified 2,031 affected people and found no evidence that anyone else accessed the uploaded information.",
+    "actions": [
+      "Use the support reference in your letter to contact ID Support NSW.",
+      "Confirm unexpected offers of flood recovery assistance through the Reconstruction Authority."
+    ],
+    "sources": [
+      {
+        "title": "Northern Rivers Resilient Homes Program data breach",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach-0",
+        "date": "2025-10-14",
+        "kind": "Government"
+      },
+      {
+        "title": "Statement on the NSW Reconstruction Authority data breach",
+        "publisher": "Information and Privacy Commission NSW",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-reconstruction-authority-data-breach",
+        "date": "2025-10-10",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Resilient Homes Program support and updates",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/northern-region/northern-rivers/resilient-homes-program-data-breach",
+        "date": "2025-12-09",
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach-0",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "iinet-2025",
+    "organisation": "iiNet",
+    "website": "https://www.iinet.net.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-08-19",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Email addresses",
+      "Phone numbers",
+      "Usernames",
+      "Addresses",
+      "Modem setup passwords"
+    ],
+    "summary": "An intruder accessed historical service orders. iiNet reported possible exposure of about 280,000 active email addresses and 1,700 modem setup passwords. It said the ordering system held no payment details or customer identity documents.",
+    "actions": [
+      "Follow iiNet’s advice if it notified you about a modem setup password.",
+      "Contact iiNet directly before granting remote access or sharing any account information."
+    ],
+    "sources": [
+      {
+        "title": "Media statement on iiNet cyber incident",
+        "publisher": "iiNet",
+        "url": "https://iinet.prod.tpmwebsites.c1.tpgtelecom.com.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf",
+        "date": "2025-08-19",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://iinet.prod.tpmwebsites.c1.tpgtelecom.com.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "uwa-2025",
+    "organisation": "University of Western Australia",
+    "website": "https://www.uwa.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "WA",
+    "type": "Credential exposure",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-08-11",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Passwords"
+    ],
+    "summary": "The university confirmed unauthorised access to password information. It locked accounts and reset passwords for students, staff and visitors. It initially found no evidence of access to other information.",
+    "actions": [
+      "Reset your university password through the official account portal.",
+      "Change passwords on any other accounts where you used the same one."
+    ],
+    "sources": [
+      {
+        "title": "University of Western Australia locks accounts after data breach",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-08-11/university-of-western-australia-uwa-suffers-major-data-breach/105636074",
+        "date": "2025-08-11",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "mineralogy-queensland-nickel-2025",
+    "organisation": "Mineralogy and Queensland Nickel Group",
+    "website": null,
+    "industry": "Mining",
+    "country": "Australia",
+    "state": null,
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-07-26",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Emails",
+      "Attachments",
+      "Identity documents",
+      "Bank accounts",
+      "Employment information"
+    ],
+    "summary": "Mineralogy and Queensland Nickel reported data theft in a June ransomware attack affecting several related entities. Emails and attachments may have included identity, banking and employment information. The companies said they had secured their systems.",
+    "actions": [
+      "Confirm unexpected banking instructions by calling a known contact.",
+      "Check account activity if you shared bank details with these businesses."
+    ],
+    "sources": [
+      {
+        "title": "Mineralogy and Queensland Nickel Group report data theft",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-07-26/data-breach-clive-palmer-mining-nickel-compaines/105562356",
+        "date": "2025-07-26",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "qantas-2025",
+    "organisation": "Qantas",
+    "website": "https://www.qantas.com",
+    "industry": "Aviation",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": "2025-06-28",
+    "discovered": "2025-06-30",
+    "disclosed": "2025-07-02",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 5700000,
+    "australians": 5120000,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Frequent flyer details",
+      "Addresses",
+      "Dates of birth",
+      "Gender",
+      "Meal preferences"
+    ],
+    "summary": "An impersonator deceived a contact centre worker and gained access to a customer platform. Qantas identified about 5.7 million unique customers. The Australian privacy regulator estimated that 5.12 million Australians were affected. Criminals later released some data online.",
+    "actions": [
+      "Check your individual Qantas notice for the details affected.",
+      "Review Frequent Flyer activity through the official app and report unexpected changes to Qantas."
+    ],
+    "sources": [
+      {
+        "title": "Qantas cyber incident",
+        "publisher": "Qantas",
+        "url": "https://news.qantas.com/media-releases/2025/qantas-cyber-incident",
+        "date": "2025-07-02",
+        "kind": "Company"
+      },
+      {
+        "title": "Update on Qantas cyber incident",
+        "publisher": "Qantas",
+        "url": "https://news.qantas.com/media-releases/2025/update-on-qantas-cyber-incident-wednesday-9-july-2025",
+        "date": "2025-07-09",
+        "kind": "Company"
+      },
+      {
+        "title": "Report into preliminary inquiries of Qantas",
+        "publisher": "Office of the Australian Information Commissioner",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/report-into-preliminary-inquiries-of-qantas",
+        "date": null,
+        "kind": "Regulator"
+      },
+      {
+        "title": "Update on July cyber incident",
+        "publisher": "Qantas",
+        "url": "https://news.qantas.com/qantas-responds/2025/update-on-july-cyber-incident",
+        "date": null,
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://news.qantas.com/media-releases/2025/qantas-cyber-incident",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "australiansuper-2025",
+    "organisation": "AustralianSuper",
+    "website": "https://www.australiansuper.com/",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-04-04",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Member accounts"
+    ],
+    "summary": "AustralianSuper said criminals used previously stolen passwords to access member accounts. It locked accounts and notified members. ABC News reported losses for four members, a subset of the accounts targeted.",
+    "actions": [
+      "Review withdrawals and changes to your member details. Contact the fund immediately if you see anything unfamiliar.",
+      "Set a unique password and enable multi-factor authentication."
+    ],
+    "sources": [
+      {
+        "title": "What we know about the superannuation fund cyber attacks",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-04-04/drt-how-superfunds-were-hacked/105138170",
+        "date": "2025-04-04",
+        "kind": "Media"
+      },
+      {
+        "title": "Australian superannuation funds hit by cyber attacks",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
+        "date": "2025-04-04",
+        "kind": "Media"
+      },
+      {
+        "title": "Super funds impacted by cyber incident",
+        "publisher": "ASIC Moneysmart",
+        "url": "https://moneysmart.gov.au/media-centre/news-super-funds-impacted-by-cyber-incident",
+        "date": "2025-04-10",
+        "kind": "Regulator"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "rest-super-2025",
+    "organisation": "Rest Super",
+    "website": "https://rest.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-04-04",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Member information"
+    ],
+    "summary": "Rest detected activity on MemberAccess involving identity information from other breaches. It locked affected accounts and confirmed that no money left members’ accounts as a result of the incident.",
+    "actions": [
+      "Check contact details and transaction history in MemberAccess.",
+      "Use a different password for each account and check security messages directly with Rest."
+    ],
+    "sources": [
+      {
+        "title": "Information for Rest members about account security and service",
+        "publisher": "Rest Super",
+        "url": "https://rest.com.au/why-rest/about-rest/news/account-security-and-service-information",
+        "date": "2025-04-16",
+        "kind": "Company"
+      },
+      {
+        "title": "Australian superannuation funds hit by cyber attacks",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
+        "date": "2025-04-04",
+        "kind": "Media"
+      },
+      {
+        "title": "Super funds impacted by cyber incident",
+        "publisher": "ASIC Moneysmart",
+        "url": "https://moneysmart.gov.au/media-centre/news-super-funds-impacted-by-cyber-incident",
+        "date": "2025-04-10",
+        "kind": "Regulator"
+      }
+    ],
+    "statement": "https://rest.com.au/why-rest/about-rest/news/account-security-and-service-information",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nine-newspapers-2025",
+    "organisation": "Nine Newspapers",
+    "website": "https://www.nineforbrands.com.au",
+    "industry": "Media",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-03-27",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 16000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses"
+    ],
+    "summary": "A supplier exposed contact details for about 16,000 print subscribers of The Sydney Morning Herald, The Age and The Australian Financial Review. Nine said the information was no longer visible online and excluded passwords and payment details.",
+    "actions": [
+      "Check requests to pay for a subscription or change your delivery address through the newspaper’s usual account portal."
+    ],
+    "sources": [
+      {
+        "title": "Nine newspapers subscribers have data exposed online",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-03-27/data-16000-nine-newspapers-readers-breach/105105692",
+        "date": "2025-03-27",
+        "kind": "Media"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "nsw-online-registry-2025",
+    "organisation": "NSW Department of Communities and Justice",
+    "website": "https://dcj.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-03-26",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Court records",
+      "Affidavits",
+      "Apprehended violence orders"
+    ],
+    "summary": "NSW Police reported the unauthorised download of roughly 9,000 court files through the NSW Online Registry. The documents included affidavits and apprehended violence orders. The department began reviewing the documents to identify affected people.",
+    "actions": [
+      "Contact the department directly if you have concerns about a court document.",
+      "Use ReportCyber to report suspected misuse of your information."
+    ],
+    "sources": [
+      {
+        "title": "Statement on NSW Online Registry website data breach",
+        "publisher": "NSW Department of Communities and Justice",
+        "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
+        "date": "2025-04-10",
+        "kind": "Government"
+      },
+      {
+        "title": "NSW court website breach involving 9,000 downloads",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-03-26/nsw-court-website-major-data-breach-documents-leaked/105100678",
+        "date": "2025-03-26",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "lawson-medical-practice-2025",
+    "organisation": "Lawson Medical Practice",
+    "website": "https://www.lawsonmedical.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-03-03",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Email addresses"
+    ],
+    "summary": "An intruder exported email addresses from a practice mailbox. Recipients received a fake file-sharing message impersonating a doctor. The practice found no evidence that anyone accessed other personal information in the mailbox.",
+    "actions": [
+      "Avoid opening unexpected file links claiming to come from the practice.",
+      "Contact Services Australia if you think your Medicare number was included in correspondence with the affected account."
+    ],
+    "sources": [
+      {
+        "title": "Notice of eligible data breach and account of the 3 March public warning",
+        "publisher": "Lawson Medical Practice",
+        "url": "https://www.lawsonmedical.com.au/wp-content/uploads/2025/03/Notice-of-eligible-data-breach-Lawson-Medical-Practice.pdf",
+        "date": "2025-03-20",
+        "kind": "Company"
+      }
+    ],
+    "statement": "https://www.lawsonmedical.com.au/wp-content/uploads/2025/03/Notice-of-eligible-data-breach-Lawson-Medical-Practice.pdf",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "rivmed-2025",
+    "organisation": "Riverina Medical and Dental Aboriginal Corporation",
+    "website": null,
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-02-26",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Client files",
+      "Family support records"
+    ],
+    "summary": "A phishing incident in October 2024 led to an intruder downloading documents through a RivMed employee’s system. RivMed alerted the community in February 2025. The NSW Government later confirmed completion of both investigations.",
+    "actions": [
+      "Check the NSW Department of Communities and Justice register for guidance on confirming whether your files were affected."
+    ],
+    "sources": [
+      {
+        "title": "RivMed data breach and notification timeline",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/data-breaches/data-breach-announcements/riverina-medical-and-dental-aboriginal-corporation-rivmed-data-breach",
+        "date": "2026-01-13",
+        "kind": "Government"
+      },
+      {
+        "title": "Public notification register for eligible data breaches",
+        "publisher": "NSW Department of Communities and Justice",
+        "url": "https://sheriff.nsw.gov.au/content/dcj/dcj-website/dcj/about-us/gipa/mandatory-notification-of-data-breach-scheme/public-notification-register.html",
+        "date": null,
+        "kind": "Government"
+      }
+    ],
+    "statement": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/data-breaches/data-breach-announcements/riverina-medical-and-dental-aboriginal-corporation-rivmed-data-breach",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "genea-2025",
+    "organisation": "Genea",
+    "website": "https://www.genea.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2025-02-19",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Patient information"
+    ],
+    "summary": "Genea confirmed that an intruder accessed its network and published patient information online. The fertility provider completed its investigation and began sending individual findings and support information in July.",
+    "actions": [
+      "Review Genea’s individual advice and use its support page to contact IDCARE if needed.",
+      "Confirm unexpected messages about treatment directly with your clinic."
+    ],
+    "sources": [
+      {
+        "title": "Genea cyber incident updates and support resources",
+        "publisher": "Genea",
+        "url": "https://www.genea.com.au/pages/genea-cyber-incident-latest-updates-and-support-resources-MCMX7FD62LOVAPNEX3GKAJL3LIVM",
+        "date": "2025-07-03",
+        "kind": "Company"
+      },
+      {
+        "title": "Genea investigates unauthorised access to company data",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-02-19/genea-ivf-investigating-cyber-incident/104954470",
+        "date": "2025-02-19",
+        "kind": "Media"
+      },
+      {
+        "title": "Patient information published after Genea cyber attack",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-02-26/genea-ivf-cyber-incident-ransomware/104985242",
+        "date": "2025-02-26",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.genea.com.au/pages/genea-cyber-incident-latest-updates-and-support-resources-MCMX7FD62LOVAPNEX3GKAJL3LIVM",
+    "verifiedAt": "2026-12-18T07:28:41Z",
+    "updatedAt": "2026-12-18T07:28:41Z"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "period": "Jul–Dec 2019",
+    "start": "2019-07-01",
+    "end": "2019-12-31",
+    "notifications": 532,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-julydecember-2019"
+  },
+  {
+    "period": "Jan–Jun 2020",
+    "start": "2020-01-01",
+    "end": "2020-06-30",
+    "notifications": 512,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-januaryjune-2020"
+  },
+  {
+    "period": "Jul–Dec 2020",
+    "start": "2020-07-01",
+    "end": "2020-12-31",
+    "notifications": 530,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-julydecember-2020"
+  },
+  {
+    "period": "Jan–Jun 2021",
+    "start": "2021-01-01",
+    "end": "2021-06-30",
+    "notifications": 436,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-januaryjune-2021"
+  },
+  {
+    "period": "Jul–Dec 2021",
+    "start": "2021-07-01",
+    "end": "2021-12-31",
+    "notifications": 460,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-july-to-december-2021"
+  },
+  {
+    "period": "Jan–Jun 2022",
+    "start": "2022-01-01",
+    "end": "2022-06-30",
+    "notifications": 393,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-january-to-june-2022"
+  },
+  {
+    "period": "Jul–Dec 2022",
+    "start": "2022-07-01",
+    "end": "2022-12-31",
+    "notifications": 486,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-july-to-december-2022"
+  },
+  {
+    "period": "Jan–Jun 2023",
+    "start": "2023-01-01",
+    "end": "2023-06-30",
+    "notifications": 407,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-january-to-june-2023"
+  },
+  {
+    "period": "Jul–Dec 2023",
+    "start": "2023-07-01",
+    "end": "2023-12-31",
+    "notifications": 485,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-july-to-december-2023"
+  },
+  {
+    "period": "Jan–Jun 2024",
+    "start": "2024-01-01",
+    "end": "2024-06-30",
+    "notifications": 518,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-january-to-june-2024"
+  },
+  {
+    "period": "Jul–Dec 2024",
+    "start": "2024-07-01",
+    "end": "2024-12-31",
+    "notifications": 595,
+    "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications/notifiable-data-breaches-report-july-to-december-2024"
+  },
+  {
+    "period": "Jan–Jun 2025",
+    "start": "2025-01-01",
+    "end": "2025-06-30",
+    "notifications": 532,
+    "url": "https://www.oaic.gov.au/news/blog/latest-notifiable-data-breach-statistics-for-january-to-june-2025"
+  },
+  {
+    "period": "Jul–Dec 2025",
+    "start": "2025-07-01",
+    "end": "2025-12-31",
+    "notifications": 662,
+    "url": "https://data.gov.au/data/dataset/notifiable-data-breaches-ndb-scheme"
+  },
+  {
+    "period": "Jan–Jun 2026",
+    "start": "2026-01-01",
+    "end": "2026-06-30",
+    "notifications": 667,
+    "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise%2C-latest-oaic-statistics-reveal"
+  }
+]

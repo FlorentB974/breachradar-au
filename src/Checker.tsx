@@ -1,0 +1,183 @@
+import { useEffect, useRef, useState } from 'react'
+import { ArrowRight, Mail, ShieldCheck, LockKeyhole } from 'lucide-react'
+import { checkExposure, type ExposureResult } from './xon'
+import { External, Heading } from './ui'
+import { displayDate } from './register'
+const service = 'https://xposedornot.com/'
+const messages = {
+  invalid: 'Enter a full email address such as name@example.com.',
+  unavailable: 'We couldn’t reach XposedOrNot. Try again later or check directly with the service.',
+  unexpected: 'XposedOrNot returned a response we couldn’t verify. No conclusion is available.',
+  none: 'No public matches were found in the queried XposedOrNot dataset. Protected, recent or unknown breaches may be missing. This result does not guarantee your information is safe.',
+  timeout: 'The check timed out. Try again later or use XposedOrNot directly.',
+  restricted:
+    'This result may require verification. Check directly with XposedOrNot to verify your identity.',
+  aborted: 'The check was cancelled.',
+}
+function Results({ result }: { result: ExposureResult }) {
+  if (result.status !== 'found')
+    return (
+      <div className="response" role="status">
+        <p>
+          {result.status === 'rate-limited'
+            ? 'Request limit reached. Wait at least ' +
+              (result.retryAfter ?? 60) +
+              ' seconds before trying again.'
+            : messages[result.status]}
+        </p>
+        {result.status !== 'invalid' && <External href={service}>Check directly with XposedOrNot</External>}
+      </div>
+    )
+  const { breaches, risk } = result
+  const password = breaches.some((b) => b.passwords)
+  return (
+    <div className="response">
+      <h2 role="status">
+        {breaches.length} public {breaches.length === 1 ? 'breach' : 'breaches'} found
+      </h2>
+      <p>XposedOrNot risk assessment · {risk ?? 'Unavailable'}</p>
+      <p>
+        {password
+          ? 'Passwords were reported in one or more breaches. Change any affected and reused passwords now.'
+          : 'Password exposure is unconfirmed. Use a unique password for each account.'}{' '}
+        Secure your email first and turn on multi-factor authentication.
+      </p>
+      <a className="text-link" href="#guide">
+        Recovery steps by data type <ArrowRight size={16} />
+      </a>
+      <h3>Exposure timeline</h3>
+      {breaches
+        .toSorted((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
+        .map((b, i) => (
+          <article className="breach" key={i}>
+            <small>
+              {displayDate(b.date)}
+              {b.australian ? ' · Australian domain' : ''}
+            </small>
+            <h4>{b.url ? <External href={b.url}>{b.name}</External> : b.name}</h4>
+            {b.domain && <span>{b.domain}</span>}
+            <p>Potentially exposed · {b.dataTypes.join(', ') || 'Not specified'}</p>
+            <p>Passwords · {b.passwords ? (b.passwordRisk ?? 'Reported, protection unknown') : 'Unknown'}</p>
+          </article>
+        ))}
+      <p className="note">
+        Dates are as supplied by XposedOrNot. Australian labels use .au domains and may miss Australian
+        organisations with other domains. Only public entries are shown.
+      </p>
+    </div>
+  )
+}
+export function Checker({ compact = false }: { compact?: boolean }) {
+  const [loading, setLoading] = useState(false)
+  const [result, setResult] = useState<ExposureResult>()
+  const controller = useRef<AbortController | null>(null)
+  const field = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    const clear = () => {
+      controller.current?.abort()
+      if (field.current) field.current.value = ''
+      setResult(undefined)
+      setLoading(false)
+    }
+    window.addEventListener('pagehide', clear)
+    window.addEventListener('hashchange', clear)
+    return () => {
+      controller.current?.abort()
+      window.removeEventListener('pagehide', clear)
+      window.removeEventListener('hashchange', clear)
+    }
+  }, [])
+  async function submit(event: React.FormEvent) {
+    event.preventDefault()
+    if (loading || !field.current) return
+    controller.current?.abort()
+    const current = new AbortController()
+    controller.current = current
+    const value = field.current.value
+    setResult(undefined)
+    setLoading(true)
+    field.current.value = ''
+    const response = await checkExposure(value, current.signal)
+    if (!current.signal.aborted) {
+      setLoading(false)
+      setResult(response)
+    }
+  }
+  return (
+    <section className={'panel checker ' + (compact ? 'compact' : '')}>
+      <ShieldCheck className="checker-icon" aria-hidden size={30} />
+      <h2>{compact ? 'Check my exposure' : 'Check your email address'}</h2>
+      <p>See if your email appears in known data breaches worldwide.</p>
+      <form onSubmit={submit} autoComplete="off" noValidate>
+        <label className="email">
+          <Mail size={18} />
+          <input
+            type="email"
+            ref={field}
+            aria-label="Email address"
+            placeholder="Enter your email address"
+            maxLength={254}
+            autoCapitalize="off"
+            spellCheck={false}
+            autoComplete="off"
+            disabled={loading}
+            aria-describedby="privacy-notice"
+            onInput={() => setResult(undefined)}
+          />
+        </label>
+        <p id="privacy-notice" className="note">
+          <LockKeyhole aria-hidden size={14} />
+          Your full address goes directly to <External href={service}>XposedOrNot</External>. BreachRadar
+          stores neither your address nor results. Only check your own email. <a href="#privacy">Privacy</a>
+        </p>
+        <button className="primary" disabled={loading}>
+          {loading ? 'Checking…' : 'Check exposure'}
+          <ArrowRight size={17} />
+        </button>
+      </form>
+      {result && (
+        <>
+          <Results result={result} />
+          <button
+            className="secondary mt-4"
+            onClick={() => {
+              setResult(undefined)
+              field.current?.focus()
+            }}
+          >
+            Clear results
+          </button>
+        </>
+      )}
+    </section>
+  )
+}
+export function CheckPage() {
+  return (
+    <>
+      <Heading title="Check my exposure">
+        Search public breach reports from Australia and around the world.
+      </Heading>
+      <div className="two-col">
+        <Checker />
+        <aside className="panel prose">
+          <h2>What a match means</h2>
+          <p>
+            An email address was linked to a reported breach. The data types describe the incident as a whole.
+            Your individual record may have contained fewer details.
+          </p>
+          <p>
+            Results come from XposedOrNot’s global catalogue, which differs from our Australian register.
+            Private entries may require verification on the provider’s site.
+          </p>
+          <h3>Before you search</h3>
+          <p>
+            This check sends the address in a request URL to XposedOrNot. The provider and its infrastructure
+            can process the address and your IP. This search is not anonymous.
+          </p>
+          <External href={service}>Use XposedOrNot directly</External>
+        </aside>
+      </div>
+    </>
+  )
+}

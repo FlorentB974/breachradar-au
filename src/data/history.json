@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "tocal-college-2024",
+    "organisation": "Tocal College",
+    "website": "https://www.tocal.nsw.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Ransomware",
+    "incidentDate": "2024-09-13",
+    "discovered": "2024-09-16",
+    "disclosed": "2024-10-30",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses",
+      "Citizenship"
+    ],
+    "summary": "An attacker had access to the student database from 13 to 16 September. The NSW department administering it removed the database and could not confirm which personal information the attacker accessed or took.",
+    "actions": [
+      "Check the organisation’s notification for the specific details affected in your case.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Tocal College student database breach notice",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/dpird/access-information/data-breach-public-notification-register-and-data-breach-policy/tocal-college-student-database-2024",
+        "date": "2024-10-30",
+        "kind": "Government"
+      },
+      {
+        "title": "Advice on the Tocal College data breach",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/media-releases/tocal-data-breach",
+        "date": "2024-11-04",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "evolution-mining-2024",
+    "organisation": "Evolution Mining",
+    "website": "https://www.evolutionmining.com.au/",
+    "industry": "Mining",
+    "country": "Australia",
+    "state": null,
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": "2024-08-08",
+    "disclosed": "2024-08-12",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Evolution Mining reported a ransomware attack on its IT systems. It told the stock exchange that it believed the incident was contained. The report did not establish whether personal information was exposed.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://evolutionmining.com.au/storage/2024/08/2759355-Cyber-Security-Incident.pdf",
+    "sources": [
+      {
+        "title": "Cyber security incident announcement",
+        "publisher": "Evolution Mining",
+        "url": "https://evolutionmining.com.au/storage/2024/08/2759355-Cyber-Security-Incident.pdf",
+        "date": "2024-08-12",
+        "kind": "Company"
+      },
+      {
+        "title": "Evolution Mining reports containment of ransomware attack",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-08-13/gold-miner-evolution-mining-targeted-in-cyber-attack/104218600",
+        "date": "2024-08-13",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "sumo-2024",
+    "organisation": "Sumo",
+    "website": null,
+    "industry": "Energy & utilities",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-06-19",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Customer data was accessed through a third-party file storage application. The NSW Government reported that Sumo notified more than 40,000 people by email and that payment information was unaffected.",
+    "actions": [
+      "Check the organisation’s notification for the specific details affected in your case.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Sumo data breach notice",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/data-breaches/data-breach-announcements/sumo-data-breach",
+        "date": "2024-06-19",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "ticketek-2024",
+    "organisation": "Ticketek Australia",
+    "website": "https://www.ticketek.com.au",
+    "industry": "Entertainment",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-05-31",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Dates of birth"
+    ],
+    "summary": "Ticketek said an incident involving a third-party cloud platform may have exposed customer details. It reported no compromise of payment information or customer accounts.",
+    "actions": [
+      "Verify ticket or refund requests through Ticketek’s official channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Ticketek reports possible customer information exposure",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-05-31/ticketek-australia-cyber-security-data-breach-names-emails-leak/103921986",
+        "date": "2024-05-31",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "medisecure-2024",
+    "organisation": "MediSecure",
+    "website": null,
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": "2024-04-13",
+    "disclosed": "2024-05-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 12900000,
+    "australians": 12900000,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Addresses",
+      "Phone numbers",
+      "Email addresses",
+      "Health information",
+      "Medicare numbers",
+      "Prescription information"
+    ],
+    "summary": "MediSecure found a server encrypted by suspected ransomware. It estimated that stolen prescription service data covered 12.9 million Australians who used the service between March 2019 and November 2023.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://medisecurenotification.wordpress.com/",
+    "sources": [
+      {
+        "title": "Federal response to the MediSecure incident",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-05-16/health-organisation-part-of-large-scale-ransomware-data-breach/103856582",
+        "date": "2024-05-16",
+        "kind": "Media"
+      },
+      {
+        "title": "Public notice from MediSecure and its administrators",
+        "publisher": "MediSecure",
+        "url": "https://medisecurenotification.wordpress.com/",
+        "date": null,
+        "kind": "Company"
+      },
+      {
+        "title": "Statement on the MediSecure breach",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/statement-on-medisecure-breach",
+        "date": "2024-07-18",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "firstmac-2024",
+    "organisation": "Firstmac",
+    "website": "https://www.firstmac.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-05-11",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Firstmac reported access to personal information in part of its IT system. The lender contacted affected customers and said it found no evidence of an impact on customer accounts.",
+    "actions": [
+      "Review Firstmac’s letter for the information affected and support available through IDCARE.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": "https://www.firstmac.com.au/about-us/news-room/a-message-to-our-customers-and-brokers-regarding-a-recent-cyber-incident",
+    "sources": [
+      {
+        "title": "Notice to customers and brokers",
+        "publisher": "Firstmac",
+        "url": "https://www.firstmac.com.au/about-us/news-room/a-message-to-our-customers-and-brokers-regarding-a-recent-cyber-incident",
+        "date": "2024-05-11",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "datatime-services-2022",
+    "organisation": "Datatime Services",
+    "website": null,
+    "industry": "Technology",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-05-06",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Victoria’s information commissioner found that a November 2022 ransomware attack on a public sector contractor gave an intruder access to personal information about tens of thousands of adults and children. The regulator found no indication of publication.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation report on the Datatime ransomware attack",
+        "publisher": "OVIC",
+        "url": "https://ovic.vic.gov.au/mediarelease/ovic-publishes-investigation-report-on-ransomware-attack-on-datatime-services-pty-ltd/",
+        "date": "2024-05-06",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Summary of the Datatime investigation",
+        "publisher": "OVIC",
+        "url": "https://ovic.vic.gov.au/regulatory-action/investigation-into-datatime-services-pty-ltd-data-breach/",
+        "date": null,
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "zircodata-2024",
+    "organisation": "ZircoDATA",
+    "website": "https://www.zircodata.com.au",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-05-03",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Victoria’s information commissioner confirmed theft and publication of information held by this records management provider. The notice identified Victorian public sector contracts without specifying which records were affected.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Check the organisation’s notification for the specific details affected in your case."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "ZircoDATA incident involving Victorian public sector information",
+        "publisher": "OVIC",
+        "url": "https://ovic.vic.gov.au/mediarelease/zircodata-cyber-incident-involving-victorian-public-sector-information/",
+        "date": "2024-05-03",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "outabox-2024",
+    "organisation": "Outabox",
+    "website": null,
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-05-02",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "The NSW Government reported that patrons of clubs using Outabox in NSW and the ACT may have had personal information exposed. Clubs began working to notify patrons.",
+    "actions": [
+      "Check the organisation’s notification for the specific details affected in your case.",
+      "Contact the issuing authority if you receive a notice that your identity document was exposed."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Police investigate possible breach affecting club patrons",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-05-02/clubs-nsw-cybersecurity-potential-data-breach-venues/103793584",
+        "date": "2024-05-02",
+        "kind": "Media"
+      },
+      {
+        "title": "Advice to patrons after Outabox incident",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/data-breaches/data-breach-announcements/outabox-data-breach",
+        "date": "2024-07-17",
+        "kind": "Government"
+      }
+    ],
+    "states": [
+      "NSW",
+      "ACT"
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "aussizz-group-2024",
+    "organisation": "Aussizz Group",
+    "website": "https://www.aussizzgroup.com",
+    "industry": "Professional services",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2024-04-30",
+    "status": "Investigating",
+    "verification": "Suspected",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Aussizz Group reported a claim that someone had stolen and published company data. The NSW Government said the migration and education services provider was working with investigators. The notice did not confirm personal data exposure.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Aussizz Group data breach notice",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/id-support-nsw/learn/data-breaches/data-breach-announcements/aussizz-group-data-breach",
+        "date": "2024-04-30",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "life-saving-victoria-2023",
+    "organisation": "Life Saving Victoria",
+    "website": null,
+    "industry": "Nonprofit",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Unauthorised access",
+    "incidentDate": "2023-11-28",
+    "discovered": null,
+    "disclosed": "2023-12-24",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Life Saving Victoria confirmed unauthorised access to a server. It reported that limited personal information was involved and said it had contacted affected people.",
+    "actions": [
+      "Check the organisation’s notification for the specific details affected in your case.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Life Saving Victoria confirms server intrusion",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-12-24/life-saving-victoria-targeted-by-cyber-attack/103262450",
+        "date": "2023-12-24",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "st-vincents-health-2023",
+    "organisation": "St Vincent’s Health Australia",
+    "website": "https://www.svha.org.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": "2023-12-19",
+    "disclosed": "2023-12-22",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Investigators found theft of technical configuration and network credential data. They found no evidence that sensitive personal information, including patients’ medical records, was stolen.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider."
+    ],
+    "statement": "https://www.svha.org.au/news/latest/update-on-cyber-security-incident-and-forensic-investigation",
+    "sources": [
+      {
+        "title": "St Vincent’s reports a network intrusion",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-12-22/st-vincents-cyber-attack-data-stolen/103259114",
+        "date": "2023-12-22",
+        "kind": "Media"
+      },
+      {
+        "title": "Forensic investigation findings",
+        "publisher": "St Vincent’s Health Australia",
+        "url": "https://www.svha.org.au/news/latest/update-on-cyber-security-incident-and-forensic-investigation",
+        "date": "2024-01-25",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "dp-world-australia-2023",
+    "organisation": "DP World Australia",
+    "website": "https://www.dpworld.com/en",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": "2023-11-10",
+    "disclosed": "2023-11-11",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Employee information"
+    ],
+    "summary": "DP World disconnected its Australian network to contain an intrusion, interrupting port operations. It confirmed theft of some employee data and reported that customer data was unaffected. Operations resumed on 13 November.",
+    "actions": [
+      "Contact your employer through a known channel about any unexpected payroll changes.",
+      "Check the organisation’s notification for the specific details affected in your case."
+    ],
+    "statement": "https://www.dpworld.com/en/news/releases/australia/media-statement-update-on-cybersecurity-incident",
+    "sources": [
+      {
+        "title": "Australian ports affected by network shutdown",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-11-11/dp-world-australian-ports-cyber-security-incident/103094358",
+        "date": "2023-11-11",
+        "kind": "Media"
+      },
+      {
+        "title": "Update on the Australian cybersecurity incident",
+        "publisher": "DP World Australia",
+        "url": "https://www.dpworld.com/en/news/releases/australia/media-statement-update-on-cybersecurity-incident",
+        "date": "2023-11-28",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "pizza-hut-australia-2023",
+    "organisation": "Pizza Hut Australia",
+    "website": "https://www.pizzahut.com.au",
+    "industry": "Hospitality",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2023-09-20",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Phone numbers",
+      "Delivery instructions"
+    ],
+    "summary": "Pizza Hut Australia confirmed access to customer records, including delivery details. The company said the incident was limited to Australia and did not compromise usable payment card information.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Pizza Hut Australia confirms customer data breach",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-09-20/pizza-hut-customers-affected-by-cyber-hack/102881804",
+        "date": "2023-09-20",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "dymocks-2023",
+    "organisation": "Dymocks",
+    "website": "https://www.dymocks.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": "2023-09-06",
+    "disclosed": "2023-09-08",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses"
+    ],
+    "summary": "An attacker stole an access key from Dymocks’ loyalty provider and obtained customer contact records. Dymocks confirmed publication of the records and found no sign of a breach of its own systems.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Check the organisation’s notification for the specific details affected in your case."
+    ],
+    "statement": "https://www.dymocks.com.au/customer-notices",
+    "sources": [
+      {
+        "title": "Customer notices and data incident findings",
+        "publisher": "Dymocks",
+        "url": "https://www.dymocks.com.au/customer-notices",
+        "date": "2023-10-04",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "hwl-ebsworth-2023",
+    "organisation": "HWL Ebsworth",
+    "website": null,
+    "industry": "Professional services",
+    "country": "Australia",
+    "state": null,
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2023-06-21",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Client documents"
+    ],
+    "summary": "The NSW Government reported a ransomware incident at a law firm serving government and commercial clients. The Fair Work Ombudsman confirmed documents from some of its files were involved.",
+    "actions": [
+      "Check the organisation’s notification for the specific details affected in your case.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Cyber incident affecting HWL Ebsworth",
+        "publisher": "NSW Government",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/media-releases/cyber-incident-affecting-hwl-ebsworth",
+        "date": "2023-06-21",
+        "kind": "Government"
+      },
+      {
+        "title": "Advice about files involved in the incident",
+        "publisher": "Fair Work Ombudsman",
+        "url": "https://www.fairwork.gov.au/newsroom/news/hwl-ebsworth-cyber-incident",
+        "date": "2023-07-17",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "tasmania-education-2023",
+    "organisation": "Department for Education, Children and Young People",
+    "website": "https://www.decyp.tas.gov.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "TAS",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2023-04-07",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Bank statements",
+      "Invoices"
+    ],
+    "summary": "Tasmania confirmed that attackers published school-related documents after compromising third-party file transfer software. At least 16,000 documents were released, including bank statements from families.",
+    "actions": [
+      "Check your statements and report unfamiliar transactions to your bank.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Tasmania confirms release of education documents",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-04-07/tasmania-goanywheremft-file-share-data-breach-16k-documents-out/102197658",
+        "date": "2023-04-07",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "rio-tinto-2023",
+    "organisation": "Rio Tinto",
+    "website": "https://www.riotinto.com",
+    "industry": "Mining",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2023-03-23",
+    "status": "Investigating",
+    "verification": "Suspected",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Payroll information"
+    ],
+    "summary": "Rio Tinto advised staff that payslips and overpayment letters for some current and former employees may have been taken in a GoAnywhere file transfer incident. The company had yet to confirm theft.",
+    "actions": [
+      "Contact your employer through a known channel about any unexpected payroll changes.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Rio Tinto warns staff of possible payroll data theft",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-03-23/rio-tinto-staff-impacted-by-hack-after-goanywhere-attack/102138716",
+        "date": "2023-03-23",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "latitude-financial-2023",
+    "organisation": "Latitude Financial",
+    "website": "https://www.latitudefinancial.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2023-03-16",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Driver licences",
+      "Passports"
+    ],
+    "summary": "Latitude reported the theft of about 7.9 million driver licence numbers across Australia and New Zealand, plus about 53,000 passport numbers. These counts refer to documents and may overlap.",
+    "actions": [
+      "Contact the issuing authority if you receive a notice that your identity document was exposed.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update.html",
+    "sources": [
+      {
+        "title": "Cybercrime update following the 16 March announcement",
+        "publisher": "Latitude Financial",
+        "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update.html",
+        "date": "2023-03-20",
+        "kind": "Company"
+      },
+      {
+        "title": "Update on stolen identity document numbers",
+        "publisher": "Latitude Financial",
+        "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-27-03-2023.html",
+        "date": "2023-03-27",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "telstra-unlisted-2022",
+    "organisation": "Telstra",
+    "website": "https://www.telstra.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2022-12-09",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Phone numbers",
+      "Addresses"
+    ],
+    "summary": "A database error led Telstra to list unlisted customer details in directory services. The ACMA subsequently found disclosures affecting more than 140,000 customers.",
+    "actions": [
+      "Check your listing preferences with Telstra if you requested an unlisted service."
+    ],
+    "statement": "https://www.telstra.com.au/exchange/an-update-for-our-unlisted-service-customers",
+    "sources": [
+      {
+        "title": "Update for unlisted service customers",
+        "publisher": "Telstra",
+        "url": "https://www.telstra.com.au/exchange/an-update-for-our-unlisted-service-customers",
+        "date": "2022-12-09",
+        "kind": "Company"
+      },
+      {
+        "title": "Findings on disclosure of unlisted numbers",
+        "publisher": "ACMA",
+        "url": "https://www.acma.gov.au/articles/2024-07/telstra-discloses-thousands-unlisted-phone-numbers",
+        "date": "2024-07-10",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "medlab-pathology-2022",
+    "organisation": "Medlab Pathology (Australian Clinical Labs)",
+    "website": "https://www.clinicallabs.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2022-10-27",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 223000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Health information",
+      "Medicare numbers",
+      "Payment cards"
+    ],
+    "summary": "Australian Clinical Labs reported that an intruder accessed records of about 223,000 patients and staff, mainly in NSW and Queensland. The information varied by person. The company decommissioned the affected server.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf",
+    "sources": [
+      {
+        "title": "Medlab Pathology data breach notice",
+        "publisher": "Australian Clinical Labs",
+        "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf",
+        "date": "2022-10-27",
+        "kind": "Company"
+      },
+      {
+        "title": "OAIC proceedings concerning Australian Clinical Labs",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/oaic-commences-federal-court-proceedings-against-australian-clinical-labs-limited",
+        "date": "2023-11-03",
+        "kind": "Regulator"
+      }
+    ],
+    "states": [
+      "NSW",
+      "QLD"
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "mydeal-2022",
+    "organisation": "MyDeal",
+    "website": null,
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": "2022-10-14",
+    "disclosed": "2022-10-15",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 2200000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses",
+      "Dates of birth"
+    ],
+    "summary": "A compromised login gave an intruder access to MyDeal’s customer management system. The retailer reported that about 2.2 million customers were affected.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Check the organisation’s notification for the specific details affected in your case."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Statement on the MyDeal data breach",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/oaic-statement-on-mydeal-data-breach",
+        "date": "2022-10-15",
+        "kind": "Regulator"
+      },
+      {
+        "title": "MyDeal details the customer information exposed",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2022-10-15/woolworths-group-mydeal-data-breach/101539426",
+        "date": "2022-10-15",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "medibank-2022",
+    "organisation": "Medibank",
+    "website": "https://www.medibank.com.au",
+    "industry": "Insurance",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2022-10-13",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 9700000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Addresses",
+      "Phone numbers",
+      "Email addresses",
+      "Health information"
+    ],
+    "summary": "Medibank estimated that attackers accessed contact details for around 9.7 million people, including ahm and international customers. Some insurance claims were also accessed. Stolen information was later published online.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20221107/pdf/45h95c9cs8xyl8.pdf",
+    "sources": [
+      {
+        "title": "Medibank reports cyberattack",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2022-10-13/health-insurer-medibank-hit-by-cyber-attack/101531392",
+        "date": "2022-10-13",
+        "kind": "Media"
+      },
+      {
+        "title": "Update on customer and claims information accessed",
+        "publisher": "Medibank",
+        "url": "https://announcements.asx.com.au/asxpdf/20221107/pdf/45h95c9cs8xyl8.pdf",
+        "date": "2022-11-07",
+        "kind": "Company"
+      },
+      {
+        "title": "OAIC proceedings concerning Medibank",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank",
+        "date": "2024-06-05",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "telstra-rewards-2022",
+    "organisation": "Telstra",
+    "website": "https://www.telstra.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2022-10-04",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses"
+    ],
+    "summary": "Telstra said a third-party employee rewards program was the source of names and email addresses posted online. The information dated from 2017.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know",
+    "sources": [
+      {
+        "title": "Employee rewards data breach",
+        "publisher": "Telstra",
+        "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know",
+        "date": "2022-10-04",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "optus-2022",
+    "organisation": "Optus",
+    "website": "https://www.optus.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2022-09-17",
+    "discovered": null,
+    "disclosed": "2022-09-22",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 9500000,
+    "australians": 9500000,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Phone numbers",
+      "Email addresses",
+      "Addresses",
+      "Driver licences",
+      "Passports"
+    ],
+    "summary": "Optus reported unauthorised access to current and former customers’ information. Some customers also had identity document numbers exposed. The ACMA later alleged that the breach affected about 9.5 million Australians.",
+    "actions": [
+      "Contact the issuing authority if you receive a notice that your identity document was exposed.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://www.optus.com.au/about/media-centre/media-releases/2022/09/optus-notifies-customers-of-cyberattack/",
+    "sources": [
+      {
+        "title": "Notification to Optus customers",
+        "publisher": "Optus",
+        "url": "https://www.optus.com.au/about/media-centre/media-releases/2022/09/optus-notifies-customers-of-cyberattack/",
+        "date": "2022-09-22",
+        "kind": "Company"
+      },
+      {
+        "title": "ACMA statement on 2022 Optus data breach",
+        "publisher": "ACMA",
+        "url": "https://www.acma.gov.au/acma-statement-2022-optus-data-breach",
+        "date": "2024-05-22",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Details from ACMA’s court filing",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-06-20/optus-hack/104002682",
+        "date": "2024-06-20",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "frontier-software-sa-2021",
+    "organisation": "Frontier Software (SA Government payroll)",
+    "website": "https://www.frontiersoftware.com",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": "SA",
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2021-12-10",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Dates of birth",
+      "Tax file numbers",
+      "Bank accounts",
+      "Payroll information"
+    ],
+    "summary": "South Australia reported that a ransomware attack on its payroll provider exposed public servants’ details. A later review identified more than 13,000 additional current and former employees.",
+    "actions": [
+      "Contact your employer through a known channel about any unexpected payroll changes.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "South Australia confirms theft of payroll information",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2021-12-10/thousands-of-sa-government-employees-affected-by-cyber-attack/100690564",
+        "date": "2021-12-10",
+        "kind": "Media"
+      },
+      {
+        "title": "Forensic review expands affected employee group",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2022-05-18/13000-more-sa-public-servants-involved-in-data-breach/101078646",
+        "date": "2022-05-18",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "jbs-usa-2021",
+    "organisation": "JBS USA",
+    "website": "https://www.jbsfoodsgroup.com",
+    "industry": "Food production",
+    "country": "United States",
+    "state": null,
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": "2021-05-30",
+    "disclosed": "2021-05-31",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "A cyberattack affected servers supporting operations in Australia and North America. JBS announced recovery on 3 June and later confirmed it paid a ransom. It reported no evidence that personal data was compromised.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://jbsfoodsgroup.com/articles/jbs-usa-cyberattack-media-statement-may-31",
+    "sources": [
+      {
+        "title": "Initial cyberattack statement",
+        "publisher": "JBS USA",
+        "url": "https://jbsfoodsgroup.com/articles/jbs-usa-cyberattack-media-statement-may-31",
+        "date": "2021-05-31",
+        "kind": "Company"
+      },
+      {
+        "title": "Resolution of the cyberattack",
+        "publisher": "JBS USA",
+        "url": "https://jbsfoodsgroup.com/articles/jbs-usa-and-pilgrim-s-announce-resolution-if-cyberattack",
+        "date": "2021-06-03",
+        "kind": "Company"
+      },
+      {
+        "title": "Confirmation of ransom payment",
+        "publisher": "JBS USA",
+        "url": "https://jbsfoodsgroup.com/articles/jbs-usa-cyberattack-media-statement-june-9",
+        "date": "2021-06-09",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "nsw-health-accellion-2021",
+    "organisation": "NSW Health",
+    "website": "https://www.health.nsw.gov.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2021-05-28",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Identity details",
+      "Health information"
+    ],
+    "summary": "A compromise of Accellion’s file transfer service exposed identity information and, for some people, health information. NSW Health said the attackers did not access public hospital electronic medical record systems.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider.",
+      "Check the organisation’s notification for the specific details affected in your case."
+    ],
+    "statement": "https://www.health.nsw.gov.au/cyberincident/Pages/faqs.aspx",
+    "sources": [
+      {
+        "title": "Accellion software cyberattack questions and answers",
+        "publisher": "NSW Health",
+        "url": "https://www.health.nsw.gov.au/cyberincident/Pages/faqs.aspx",
+        "date": "2021-05-28",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "asic-accellion-2020",
+    "organisation": "Australian Securities and Investments Commission",
+    "website": "https://www.asic.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": "2020-12-28",
+    "discovered": "2021-01-15",
+    "disclosed": "2021-02-15",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "An attacker accessed an ASIC server running Accellion file transfer software. ASIC disabled the server. Investigators found no evidence that credit licence application attachments were read or downloaded.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://download.asic.gov.au/media/5971861/accellion-cyber-incident-faqs-15-feb-2021.pdf",
+    "sources": [
+      {
+        "title": "Guidance for Australian credit licence applicants",
+        "publisher": "Australian Securities and Investments Commission",
+        "url": "https://download.asic.gov.au/media/5971861/accellion-cyber-incident-faqs-15-feb-2021.pdf",
+        "date": "2021-02-15",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Accellion investigation findings",
+        "publisher": "Australian Securities and Investments Commission",
+        "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/accellion-cyber-incident",
+        "date": null,
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "flight-centre-2017",
+    "organisation": "Flight Centre Travel Group",
+    "website": "https://www.flightcentre.com.au",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2020-12-07",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Payment cards",
+      "Passports"
+    ],
+    "summary": "The privacy commissioner found that Flight Centre disclosed personal details of nearly 7,000 customers to participants in a 2017 design event. Checks to remove identifying details missed some data.",
+    "actions": [
+      "Contact the issuing authority if you receive a notice that your identity document was exposed.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Privacy determination involving Flight Centre",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/flight-centre-found-to-have-interfered-with-privacy",
+        "date": "2020-12-07",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "service-nsw-2020",
+    "organisation": "Service NSW",
+    "website": "https://www.service.nsw.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2020-05-28",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Identity documents",
+      "Bank accounts",
+      "Police checks"
+    ],
+    "summary": "An attacker compromised 47 employee email accounts and took documents relating to up to 186,000 customers. Service NSW reported no evidence of access to its licence databases.",
+    "actions": [
+      "Contact the issuing authority if you receive a notice that your identity document was exposed.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": "https://www.service.nsw.gov.au/services/cyber-security/service-nsw-cyber-incident",
+    "sources": [
+      {
+        "title": "Cyber incident and customer notification updates",
+        "publisher": "Service NSW",
+        "url": "https://www.service.nsw.gov.au/services/cyber-security/service-nsw-cyber-incident",
+        "date": "2020-05-28",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "bluescope-2020",
+    "organisation": "BlueScope Steel",
+    "website": "https://www.bluescope.com/",
+    "industry": "Manufacturing",
+    "country": "Australia",
+    "state": null,
+    "type": "Other",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2020-05-15",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "BlueScope detected an incident in a US business that disrupted manufacturing and sales in Australia. It paused some processes and used manual procedures to keep steel shipments moving.",
+    "actions": [
+      "Use the official website to check for service updates."
+    ],
+    "statement": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2020_BlueScope_ASX_Cyber_Incident.pdf",
+    "sources": [
+      {
+        "title": "BlueScope response to cyber incident",
+        "publisher": "BlueScope Steel",
+        "url": "https://www.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2020_BlueScope_ASX_Cyber_Incident.pdf",
+        "date": "2020-05-15",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "anu-2019",
+    "organisation": "Australian National University",
+    "website": "https://www.anu.edu.au",
+    "industry": "Education",
+    "country": "Australia",
+    "state": "ACT",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2019-06-04",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Dates of birth",
+      "Phone numbers",
+      "Tax file numbers",
+      "Bank accounts",
+      "Student information"
+    ],
+    "summary": "ANU reported access to a system containing staff, student and visitor records dating back 19 years. The university’s later report documented theft of staff and student data.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "ANU discloses breach spanning 19 years",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2019-06-04/anu-data-hack-bank-records-personal-information/11176788",
+        "date": "2019-06-04",
+        "kind": "Media"
+      },
+      {
+        "title": "Findings from ANU’s incident report",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2019-10-03/why-no-one-will-say-yet-who-hacked-anu/11571790",
+        "date": "2019-10-03",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "canva-2019",
+    "organisation": "Canva",
+    "website": "https://www.canva.com",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Credential exposure",
+    "incidentDate": "2019-05-24",
+    "discovered": "2019-05-24",
+    "disclosed": "2019-05-24",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Usernames",
+      "Hashed passwords",
+      "Country"
+    ],
+    "summary": "Canva stopped an intrusion in progress. The attacker accessed profile data for up to 139 million users and password hashes for users who signed in with a password. Canva later reset unchanged passwords.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication."
+    ],
+    "statement": "https://www.canva.com/help/incident-may24/",
+    "sources": [
+      {
+        "title": "May 2019 security incident and password reset updates",
+        "publisher": "Canva",
+        "url": "https://www.canva.com/help/incident-may24/",
+        "date": "2020-01-12",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "parliament-2019",
+    "organisation": "Australian Parliament",
+    "website": "https://www.aph.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "ACT",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2019-02-18",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Investigators examining a parliamentary network intrusion also identified targeting of major political parties. The prime minister attributed the activity to a state actor and said investigators found no evidence of electoral interference.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Prime minister reports targeting of Parliament and political parties",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2019-02-18/prime-minister-scott-morrison-cyber-attack-hackers/10821170",
+        "date": "2019-02-18",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "construction-msp-2018",
+    "organisation": "Australian construction firm (unnamed)",
+    "website": null,
+    "industry": "Construction",
+    "country": "Australia",
+    "state": null,
+    "type": "Espionage",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2018-12-21",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "The Australian Cyber Security Centre reported that intruders stole commercial secrets from the Australian arm of a multinational company through its managed IT provider. It identified similarities to Operation Cloud Hopper.",
+    "actions": [
+      "Review third-party access with your organisation’s IT team."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Managed service provider investigation report",
+        "publisher": "Australian Cyber Security Centre",
+        "url": "https://www.cyber.gov.au/publication/msp-investigation-report",
+        "date": "2018-12-21",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "pageup-2018",
+    "organisation": "PageUp",
+    "website": "https://www.pageuppeople.com",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2018-06-06",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "PageUp investigated an intrusion into its recruitment platform. Its forensic review found tools capable of copying data but no specific evidence that information had been taken.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": "https://www.pageuppeople.com/news/forensic-expert-confirms-no-specific-evidence-of-data-taken-in-pageup-security-incident/amp/",
+    "sources": [
+      {
+        "title": "PageUp incident and potential risk to job applicants",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2018-06-06/australian-data-may-be-compromised-in-pageup-security-breach/9840048",
+        "date": "2018-06-06",
+        "kind": "Media"
+      },
+      {
+        "title": "Forensic findings on the May security incident",
+        "publisher": "PageUp",
+        "url": "https://www.pageuppeople.com/news/forensic-expert-confirms-no-specific-evidence-of-data-taken-in-pageup-security-incident/amp/",
+        "date": "2018-12-10",
+        "kind": "Company"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "uber-2016",
+    "organisation": "Uber",
+    "website": "https://www.uber.com",
+    "industry": "Transport & travel",
+    "country": "United States",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2017-11-22",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 57000000,
+    "australians": 1200000,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers"
+    ],
+    "summary": "Uber publicly acknowledged a 2016 breach affecting riders and drivers a year later. The OAIC estimated that 1.2 million Australians were affected.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Change any passwords you reused on other accounts and enable multi-factor authentication."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Uber discloses 2016 data breach",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2017-11-22/uber-data-breach-was-not-disclosed-ceo-says/9179168",
+        "date": "2017-11-22",
+        "kind": "Media"
+      },
+      {
+        "title": "Privacy determination involving Uber",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/uber-found-to-have-interfered-with-privacy",
+        "date": "2021-07-23",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "cadbury-tasmania-2017",
+    "organisation": "Cadbury (Claremont)",
+    "website": null,
+    "industry": "Food production",
+    "country": "Australia",
+    "state": "TAS",
+    "type": "Other",
+    "incidentDate": "2017-06-27",
+    "discovered": null,
+    "disclosed": "2017-06-28",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "A global malware outbreak interrupted production at Cadbury’s Claremont factory in Tasmania. Staff saw a ransom demand on affected computers. The report did not establish a personal data breach.",
+    "actions": [
+      "Check with the company directly if contacted about the incident."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Malware attack interrupts production at Cadbury in Tasmania",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2017-06-28/cadbury-chocolate-factory-targeted-in-ransomware-attack/8658222",
+        "date": "2017-06-28",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "red-cross-blood-service-2016",
+    "organisation": "Australian Red Cross Blood Service",
+    "website": "https://www.lifeblood.com.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2016-09-05",
+    "discovered": "2016-10-25",
+    "disclosed": "2016-10-28",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 550000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Health information",
+      "Contact details"
+    ],
+    "summary": "A contractor accidentally put a donor registration database on a public server. The file held contact and donation eligibility information for about 550,000 prospective donors.",
+    "actions": [
+      "Verify requests for health or payment information directly with your healthcare provider.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Blood Service confirms donor data breach",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2016-10-28/red-cross-blood-service-admits-to-data-breach/7974036",
+        "date": "2016-10-28",
+        "kind": "Media"
+      },
+      {
+        "title": "Investigation into the DonateBlood website",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/donateblood.com.au-data-breach-australian-red-cross-blood-service",
+        "date": "2017-08-07",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "abs-census-2016",
+    "organisation": "Australian Bureau of Statistics",
+    "website": "https://www.abs.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": null,
+    "type": "DDoS",
+    "incidentDate": "2016-08-09",
+    "discovered": "2016-08-09",
+    "disclosed": "2016-08-10",
+    "status": "Resolved",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "The ABS took the online Census form offline after repeated denial-of-service incidents. It reported that Census security remained intact and no data was lost.",
+    "actions": [
+      "Use the official website to check for service updates."
+    ],
+    "statement": "https://www.abs.gov.au/ausstats/abs%40.nsf/mediareleasesbytitle/5239447C98B47FD0CA25800B00191B1A",
+    "sources": [
+      {
+        "title": "Census online form outage and restoration updates",
+        "publisher": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/ausstats/abs%40.nsf/mediareleasesbytitle/5239447C98B47FD0CA25800B00191B1A",
+        "date": "2016-08-10",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "ashley-madison-2015",
+    "organisation": "Ashley Madison",
+    "website": null,
+    "industry": "Technology",
+    "country": "Canada",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": "2015-07-13",
+    "disclosed": "2015-07-19",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Email addresses",
+      "Usernames",
+      "Dates of birth",
+      "Hashed passwords",
+      "Profile details",
+      "Billing information"
+    ],
+    "summary": "Attackers published profile, account and some billing information in August following threats in July. The Australian and Canadian privacy regulators investigated together.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Joint investigation of Ashley Madison",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/ashley-madison-joint-investigation",
+        "date": "2016-08-24",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "telstra-spreadsheets-2013",
+    "organisation": "Telstra",
+    "website": "https://www.telstra.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2012-02-24",
+    "discovered": "2013-05-15",
+    "disclosed": "2014-03-01",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 15775,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Phone numbers"
+    ],
+    "summary": "A change by a provider left customer spreadsheets accessible through search engines. The OAIC reported about 15,775 customers were affected, including people with silent lines.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation into Telstra’s publicly accessible spreadsheets",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/telstra-corporation-limited-own-motion-investigation-report",
+        "date": "2014-03-01",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "immigration-detention-2014",
+    "organisation": "Department of Immigration and Border Protection",
+    "website": "https://www.homeaffairs.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2014-02-10",
+    "discovered": "2014-02-19",
+    "disclosed": "2014-02-19",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 9251,
+    "australians": null,
+    "data": [
+      "Names",
+      "Dates of birth",
+      "Citizenship",
+      "Detention details"
+    ],
+    "summary": "A published statistics report contained an embedded spreadsheet identifying 9,251 people in immigration detention. The department removed the report after a journalist alerted it.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation into the detention statistics report",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/department-of-immigration-and-border-protection-own-motion-investigation-report",
+        "date": "2014-11-01",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Commissioner’s decision on the detainees’ complaint",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/news/media-centre/information-commissioner-orders-compensation-payable-by-home-affairs-for-breaching-detainees-privacy",
+        "date": "2021-01-27",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "cupid-media-2013",
+    "organisation": "Cupid Media",
+    "website": "https://www.cupidmedia.com",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Credential exposure",
+    "incidentDate": "2013-01-18",
+    "discovered": "2013-01-21",
+    "disclosed": "2013-11-20",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": 254000,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Dates of birth",
+      "Passwords"
+    ],
+    "summary": "Attackers accessed dating site databases. Cupid estimated that around 254,000 Australian users were affected. It patched the affected servers after finding an unexpected file.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation into Cupid Media",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/cupid-media-pty-ltd-own-motion-investigation-report",
+        "date": "2014-06-01",
+        "kind": "Regulator"
+      },
+      {
+        "title": "November 2013 reporting on the Cupid Media breach",
+        "publisher": "KrebsOnSecurity",
+        "url": "https://krebsonsecurity.com/2013/11/",
+        "date": "2013-11-20",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "adobe-2013",
+    "organisation": "Adobe Systems Software Ireland",
+    "website": "https://www.adobe.com",
+    "industry": "Technology",
+    "country": "Ireland",
+    "state": null,
+    "type": "Credential exposure",
+    "incidentDate": "2013-08-30",
+    "discovered": "2013-09-17",
+    "disclosed": "2013-10-03",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Email addresses",
+      "Usernames",
+      "Encrypted passwords",
+      "Password hints",
+      "Payment cards"
+    ],
+    "summary": "Attackers copied a backup database containing encrypted passwords and readable password hints. The OAIC identified 1,787,100 Australian users in the current-password group alone.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation into Adobe’s customer data breach",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/adobe-systems-software-ireland-ltd-own-motion-investigation-report",
+        "date": "2015-06-01",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "abc-making-australia-happy-2013",
+    "organisation": "Australian Broadcasting Corporation",
+    "website": "https://www.abc.net.au",
+    "industry": "Media",
+    "country": "Australia",
+    "state": null,
+    "type": "Credential exposure",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2013-02-27",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Usernames",
+      "Hashed passwords"
+    ],
+    "summary": "The ABC shut down the Making Australia Happy program website after an attack exposed audience registration details, including password hashes.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication."
+    ],
+    "statement": "https://www.abc.net.au/about/media-centre/press-releases/website-breach/103716108",
+    "sources": [
+      {
+        "title": "Program website breach",
+        "publisher": "Australian Broadcasting Corporation",
+        "url": "https://www.abc.net.au/about/media-centre/press-releases/website-breach/103716108",
+        "date": "2013-02-27",
+        "kind": "Government"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "aapt-2012",
+    "organisation": "AAPT",
+    "website": null,
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": "2012-07-17",
+    "discovered": null,
+    "disclosed": "2012-07-26",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Business customer details",
+      "Billing information"
+    ],
+    "summary": "An intruder accessed a server hosted for AAPT by Melbourne IT. Business customer data was published online, including information AAPT no longer needed.",
+    "actions": [
+      "Check unexpected requests through the organisation’s official contact channels.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "AAPT confirms hackers stole customer data",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2012-07-26/aapt-confirms-hackers-stole-customer-data/4157946",
+        "date": "2012-07-26",
+        "kind": "Media"
+      },
+      {
+        "title": "Investigation into AAPT and Melbourne IT",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/aapt-and-melbourne-it-own-motion-investigation-report",
+        "date": "2013-10-15",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "telstra-visibility-tool-2011",
+    "organisation": "Telstra",
+    "website": "https://www.telstra.com.au",
+    "industry": "Telecommunications",
+    "country": "Australia",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2011-12-09",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 734000,
+    "australians": null,
+    "data": [
+      "Names",
+      "Phone numbers",
+      "Order numbers"
+    ],
+    "summary": "An internal customer management tool became accessible online. The privacy regulator found that details of 734,000 customers were accessible. Telstra reset around 73,000 passwords.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check unexpected requests through the organisation’s official contact channels."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Investigation into Telstra’s customer management tool",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/telstra-corporation-limited-own-motion-investigation-report2",
+        "date": "2012-06-01",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "playstation-network-2011",
+    "organisation": "PlayStation Network and Qriocity",
+    "website": "https://www.playstation.com",
+    "industry": "Entertainment",
+    "country": "United Kingdom",
+    "state": null,
+    "type": "Data breach",
+    "incidentDate": "2011-04-17",
+    "discovered": "2011-04-19",
+    "disclosed": "2011-04-26",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Addresses",
+      "Email addresses",
+      "Usernames",
+      "Dates of birth"
+    ],
+    "summary": "Sony reported an intrusion between 17 and 19 April. Its European network operator handled Australian accounts, which were among those at risk.",
+    "actions": [
+      "Change any passwords you reused on other accounts and enable multi-factor authentication.",
+      "Check your statements and report unfamiliar transactions to your bank."
+    ],
+    "statement": "https://blog.playstation.com/2011/04/26/update-on-playstation-network-and-qriocity",
+    "sources": [
+      {
+        "title": "PlayStation Network and Qriocity customer notice",
+        "publisher": "Sony",
+        "url": "https://blog.playstation.com/2011/04/26/update-on-playstation-network-and-qriocity",
+        "date": "2011-04-26",
+        "kind": "Company"
+      },
+      {
+        "title": "Investigation into PlayStation Network and Qriocity",
+        "publisher": "OAIC",
+        "url": "https://www.oaic.gov.au/privacy/privacy-assessments-and-decisions/privacy-decisions/Investigation-inquiry-reports/sony-playstation-network-qriocity-own-motion-investigation-report",
+        "date": "2011-09-29",
+        "kind": "Regulator"
+      }
+    ],
+    "verifiedAt": "2026-12-18T07:29:19Z",
+    "updatedAt": "2026-12-18T07:29:19Z"
+  }
+]
