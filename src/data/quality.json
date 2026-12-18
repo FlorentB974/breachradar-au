@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-18T08:54:04.966Z",
+  "checkedAt": "2026-12-18T17:41:28.848Z",
   "catalogue": {
-    "entries": 329,
+    "entries": 346,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 9,
-    "discovery": 2,
+    "catalogue": 28,
+    "discovery": 3,
     "followup": 0,
     "impact": 0,
     "metadata": 0
@@ -16,8 +16,25 @@
   "watches": {
     "monitored": 36,
     "checked": 8,
-    "failed": 2
+    "failed": 1
   },
+  "unavailableStatements": [
+    {
+      "id": "adb-2026-regis-healthcare",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null
+    },
+    {
+      "id": "bunnings-2026",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null
+    },
+    {
+      "id": "family-dispute-resolution-register-2026",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": null
+    }
+  ],
   "feeds": [
     {
       "url": "https://www.allianceairlines.com.au/investor-centre/investor-centre",
@@ -46,26 +63,14 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": 8,
-      "pending": 1
+      "matched": 9,
+      "pending": 2
     },
     {
       "url": "https://www.smartcompany.com.au/information-technology/feed/",
       "kind": "Media",
       "matched": 6,
       "pending": 0
-    }
-  ],
-  "unavailableStatements": [
-    {
-      "id": "adb-2026-regis-healthcare",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": null
-    },
-    {
-      "id": "bunnings-2026",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": null
     }
   ]
 }

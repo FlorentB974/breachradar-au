@@ -9,9 +9,19 @@
   ],
   "core": [
     {
+      "id": "2019/australian-sports-commission",
+      "hash": "6c56fce407e119f80661ccf3383803b7c2ce363ae68ab25700585a9560989dd4",
+      "reason": "A"
+    },
+    {
       "id": "2019/neoclinical",
       "hash": "71b3d74164513cf5fd5ddc5751cbf32e44a95d46dcd39fa26acc20098d7b2ae6",
       "reason": "C"
+    },
+    {
+      "id": "2024/pound-road-medical-centre",
+      "hash": "52f4d6cdcb2b8753429cf5169dd7f74d903b7eafb1464e55ca778d4f1d952a9e",
+      "reason": "B"
     },
     {
       "id": "2025/sydney-tools",
@@ -19,9 +29,24 @@
       "reason": "C"
     },
     {
+      "id": "2026/acnc",
+      "hash": "a07c3275194b6a93acea2b6c4e79d8d73ac9ba90baad11273ad0997edd8f260d",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/amp-bank",
+      "hash": "efe5a579f4336c775262c281cdb33cd0a2d1ca5791e29f0e55388545992fc571",
+      "reason": "changed"
+    },
+    {
       "id": "2026/bazaarvoice",
       "hash": "c346660c75294e37bc56391615db70b5b41138521d898fa28a4098aa56ddeb8b",
       "reason": "C"
+    },
+    {
+      "id": "2026/bed-threads",
+      "hash": "db51e772874555e8ab6fd0e4fe7984326e219e7641f8f1165c298019d97b6222",
+      "reason": "B"
     },
     {
       "id": "2026/billabong",
@@ -29,13 +54,63 @@
       "reason": "C"
     },
     {
+      "id": "2026/billini",
+      "hash": "0eadf5aca77ca63dab2aa478ba753b52403efb731447630396c0f97f510370a3",
+      "reason": "B"
+    },
+    {
+      "id": "2026/bondi-sands",
+      "hash": "b7051dda1a7134bab214e7399b1bf2b7662932ec213159b58bf033b3cc5f058e",
+      "reason": "A"
+    },
+    {
       "id": "2026/bonds",
       "hash": "bd07c9c5e2074f62710c67619f20454cce7f9ee72663aff1f2d414e0a4782563",
       "reason": "C"
     },
     {
+      "id": "2026/bras-n-things",
+      "hash": "c7d8c9420be9cf59c6b0346a490db02db1e06c9fb1e52da34edc7461eeebe35c",
+      "reason": "B"
+    },
+    {
+      "id": "2026/designer-appliances",
+      "hash": "d8028cfcff1883f38d3a0c094b976eb83717537cbea0d8ee5534179553a55b3b",
+      "reason": "A"
+    },
+    {
+      "id": "2026/isentia",
+      "hash": "ddcb1d85da50e00638df1045545e1496ce5fccd1fbed9a6c1f36475f620fc246",
+      "reason": "B"
+    },
+    {
+      "id": "2026/kantoko",
+      "hash": "71d9761ccf272de554659cd9080f733cc96c4c1b513eea512cd1d11553789b21",
+      "reason": "A"
+    },
+    {
+      "id": "2026/kidstuff",
+      "hash": "43dd34501c5da71a6878a7d1fdb303c238c45d232ea67883391982d9d08aa768",
+      "reason": "B"
+    },
+    {
       "id": "2026/meshki",
       "hash": "f5ff34c00e38fd50b2b067614387324296df2e08521ac616bbdd57c5aee35d3a",
+      "reason": "C"
+    },
+    {
+      "id": "2026/miele-australia",
+      "hash": "dccc801521bd188ddd444d4b4c761da3ccb57536d1777727ee082361185f09df",
+      "reason": "B"
+    },
+    {
+      "id": "2026/mocka",
+      "hash": "25871a8b981da213a45d864512fd69aa2dbb01548aa869678910a9258d0a8aca",
+      "reason": "B"
+    },
+    {
+      "id": "2026/nala",
+      "hash": "f824afc2299d2b2b3f7f10286c74b6132d2d8560ad11fd8d13c10e10c8fc623c",
       "reason": "C"
     },
     {
@@ -44,14 +119,34 @@
       "reason": "C"
     },
     {
+      "id": "2026/pushys",
+      "hash": "8c45c62c6ea2d600dc0114df0e3d5862f43d483a93183e1a0b8e68e5744c8616",
+      "reason": "B"
+    },
+    {
       "id": "2026/sheet-society",
       "hash": "25bd1b882797475e494f2c9c797ee5f670e47d2a1f41b6d6163fa45bac424cb4",
       "reason": "C"
     },
     {
+      "id": "2026/simone-perele",
+      "hash": "df803af7d3a2d59b050cdee3485a5d67bf54050520b3b7edb89bc57f99c42d27",
+      "reason": "B"
+    },
+    {
       "id": "2026/smile-team-orthodontics",
       "hash": "1aa0d5b5cf449604db8a42decd7e7d066061a362f40801a22c3f1463cdcd7f12",
       "reason": "C"
+    },
+    {
+      "id": "2026/strandbags",
+      "hash": "3c9965e5ffbd483105a44b19f40e1f22e3854cb94d491f07f48ad825722f33a8",
+      "reason": "B"
+    },
+    {
+      "id": "2026/the-future-collective-company",
+      "hash": "1e98c481e4291ccf13392e32fdab0d7cb23b6fcfbc8d86eed8cd4c3a89539b87",
+      "reason": "B"
     }
   ],
   "links": [
@@ -60,6 +155,13 @@
       "date": null,
       "id": "link-406ba44efb3a5a6efb12cf6714fa43ab5f88c0732910ee61d07cd6738aac7699",
       "source": "https://www.ipc.nsw.gov.au/sitemap.xml",
+      "reason": "discovery"
+    },
+    {
+      "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
+      "date": "2026-12-18",
+      "id": "link-3e7786b1b780008996d4396abea111e6edfc2adb869c559cfab9a430bcea3c87",
+      "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "reason": "discovery"
     },
     {
@@ -262,6 +364,70 @@
       "success": "2026-12-18T08:54:04.966Z",
       "baseline": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d",
       "latest": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d"
+    },
+    {
+      "id": "family-dispute-resolution-register-2026",
+      "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": null,
+      "baseline": null,
+      "latest": null
+    },
+    {
+      "id": "legal-aid-nsw-2026",
+      "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
+      "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
+    },
+    {
+      "id": "monash-ivf-2026",
+      "url": "https://monashivf.com/statement-from-monash-ivf/",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448",
+      "latest": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448"
+    },
+    {
+      "id": "nab-ddos-2026",
+      "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334",
+      "latest": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334"
+    },
+    {
+      "id": "nsw-health-dental-2026",
+      "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd",
+      "latest": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd"
+    },
+    {
+      "id": "nsw-police-provider-2026",
+      "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
+      "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
+    },
+    {
+      "id": "quest-august-2026",
+      "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24",
+      "latest": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24"
+    },
+    {
+      "id": "quest-rms-october-2026",
+      "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
+      "checked": "2026-12-18T17:41:28.848Z",
+      "success": "2026-12-18T17:41:28.848Z",
+      "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
+      "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
     }
   ]
 }
