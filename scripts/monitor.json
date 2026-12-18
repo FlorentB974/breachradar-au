@@ -176,32 +176,32 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-18T08:45:52.848Z",
-      "success": "2026-12-18T08:45:52.848Z",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-18T08:45:52.848Z",
-      "success": "2026-12-18T08:45:52.848Z",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
     },
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-18T08:45:52.848Z",
-      "success": "2026-12-18T08:45:52.848Z",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-18T08:45:52.848Z",
-      "success": "2026-12-18T08:45:52.848Z",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7"
     },
@@ -428,6 +428,38 @@
       "success": "2026-12-18T17:41:28.848Z",
       "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
       "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
+    },
+    {
+      "id": "tafe-nsw-2026",
+      "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
+      "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
+      "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
+    },
+    {
+      "id": "tasmanian-government-ict-2026",
+      "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": null,
+      "baseline": null,
+      "latest": null
+    },
+    {
+      "id": "university-of-sydney-2025",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2025/12/18/notification-of-cyber-and-data-breach.html",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
+      "baseline": "bc20cd0535119812ff9454ef4a0137e5155c81ce812a18bd4bd99e2cfecd4a6b",
+      "latest": "bc20cd0535119812ff9454ef4a0137e5155c81ce812a18bd4bd99e2cfecd4a6b"
+    },
+    {
+      "id": "victoria-education-2026",
+      "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
+      "checked": "2026-12-18T21:54:52.862Z",
+      "success": "2026-12-18T21:54:52.862Z",
+      "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
+      "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T17:41:28.848Z",
+  "checkedAt": "2026-12-18T21:54:52.862Z",
   "catalogue": {
     "entries": 346,
     "checked": 0,
@@ -32,6 +32,11 @@
     {
       "id": "family-dispute-resolution-register-2026",
       "checked": "2026-12-18T17:41:28.848Z",
+      "success": null
+    },
+    {
+      "id": "tasmanian-government-ict-2026",
+      "checked": "2026-12-18T21:54:52.862Z",
       "success": null
     }
   ],
