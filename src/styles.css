@@ -717,6 +717,10 @@ input::placeholder {
   border-top: 1px solid var(--line);
   padding: 13px 0;
 }
+.breach.local small {
+  color: var(--teal);
+  font-weight: 620;
+}
 .breach p {
   margin: 4px 0;
 }

@@ -30,6 +30,9 @@ function Results({ result }: { result: ExposureResult }) {
     )
   const { breaches, risk } = result
   const password = breaches.some((b) => b.passwords)
+  const types = breaches.flatMap((b) => b.dataTypes).join(' ')
+  const bank = /bank|card|transaction|financial/i.test(types)
+  const identity = /passport|driver|licen[cs]e|government id|tax file|medicare/i.test(types)
   return (
     <div className="response">
       <h2 role="status">
@@ -42,6 +45,17 @@ function Results({ result }: { result: ExposureResult }) {
           : 'Password exposure is unconfirmed. Use a unique password for each account.'}{' '}
         Secure your email first and turn on multi-factor authentication.
       </p>
+      {bank && (
+        <p>
+          Contact your bank through its app or the number on your card. Report unfamiliar transactions
+          immediately.
+        </p>
+      )}
+      {identity && (
+        <p>
+          Contact the issuing agency to ask about fraud protections or replacing affected identity documents.
+        </p>
+      )}
       <a className="text-link" href="#guide">
         Recovery steps by data type <ArrowRight size={16} />
       </a>
@@ -49,7 +63,7 @@ function Results({ result }: { result: ExposureResult }) {
       {breaches
         .toSorted((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
         .map((b, i) => (
-          <article className="breach" key={i}>
+          <article className={'breach' + (b.australian ? ' local' : '')} key={i}>
             <small>
               {displayDate(b.date)}
               {b.australian ? ' · Australian domain' : ''}
@@ -61,8 +75,9 @@ function Results({ result }: { result: ExposureResult }) {
           </article>
         ))}
       <p className="note">
-        Dates are as supplied by XposedOrNot. Australian labels use .au domains and may miss Australian
-        organisations with other domains. Only public entries are shown.
+        Dates and breach details are provided by <External href={service}>XposedOrNot</External>. Australian
+        labels use .au domains and may miss Australian organisations with other domains. Only public entries
+        are shown.
       </p>
     </div>
   )

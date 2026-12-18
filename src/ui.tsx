@@ -54,7 +54,7 @@ const sectorIcons: Record<string, typeof Building2> = {
   Nonprofit: Users,
 }
 export function Exposure({ row }: { row: Incident }) {
-  const label = row.verification === 'Confirmed' ? row.exposure : row.verification
+  const label = row.exposure
   return (
     <span
       className={
@@ -88,7 +88,10 @@ export function IncidentList({ rows, full = false }: { rows: Incident[]; full?: 
               </span>
               <span>
                 {row.organisation}
-                <small>{row.industry}</small>
+                <small>
+                  {row.industry}
+                  {row.verification !== 'Confirmed' ? ' · ' + row.verification : ''}
+                </small>
               </span>
             </span>
             <span className="reported">

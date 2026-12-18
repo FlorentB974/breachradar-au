@@ -94,6 +94,13 @@ export function checkCatalogue(payload) {
   }
   return payload.breaches
 }
+// The upstream catalogue represents unknown days/months with the first day of the period.
+export function occurrenceDate(value) {
+  if (!value) return null
+  if (value.endsWith('-01-01')) return value.slice(0, 4)
+  if (value.endsWith('-01')) return value.slice(0, 7)
+  return value
+}
 export function convert(x, exposure, urls, now) {
   const data = x.dataTypes.map((t) => categories[t]).filter(Boolean)
   const source = {
@@ -146,7 +153,7 @@ export function convert(x, exposure, urls, now) {
     state: x.states.length === 1 ? x.states[0] : null,
     states: x.states,
     type,
-    incidentDate: x.occurred,
+    incidentDate: occurrenceDate(x.occurred),
     discovered: null,
     disclosed: x.disclosed,
     status,
@@ -168,6 +175,8 @@ export function eligible(x, records) {
   const key = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
   return (
     x.confidence === 'A' &&
+    typeof x.disclosed === 'string' &&
+    !x.disclosed.endsWith('-01') &&
     x.sources.some(regulator) &&
     x.status !== 'developing' &&
     x.affectedStatus !== 'attacker_claim' &&

@@ -26,7 +26,7 @@ Open the local URL ending in `/breachradar-au/`. Vite serves that same path in d
 | `npm run build` | Validate data, type-check and bundle the site to `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npx playwright install chromium` | Install the test browser once |
-| `npm run e2e` | Test a production build on desktop and mobile, including automated axe checks |
+| `npm run e2e` | Test a production build on desktop, tablet and mobile, including automated axe checks |
 | `npm run links` | Check reviewed public URLs over the network and save a local report in `.cache/links.json` |
 | `npm run collect` | Refresh feeds, validate candidates and prepare an ignored local review draft |
 

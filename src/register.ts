@@ -51,7 +51,7 @@ export function displayDate(value: string | null | undefined, withTime = false) 
   if (value.length === 4) return value
   return new Date(value).toLocaleString('en-AU', {
     timeZone: withTime ? 'Australia/Sydney' : 'UTC',
-    day: 'numeric',
+    day: value.length === 7 ? undefined : 'numeric',
     month: 'short',
     year: 'numeric',
     ...(withTime ? { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' } : {}),

@@ -1938,11 +1938,25 @@
         "url": "https://iinet.prod.tpmwebsites.c1.tpgtelecom.com.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf",
         "date": "2025-08-19",
         "kind": "Company"
+      },
+      {
+        "title": "Information for affected customers",
+        "publisher": "iiNet",
+        "date": "2025-08-20",
+        "url": "https://help.iinet.net.au/information-on-cyber-incident",
+        "kind": "Company"
+      },
+      {
+        "title": "iiNet customer information accessed",
+        "publisher": "ABC News",
+        "date": "2025-08-19",
+        "url": "https://www.abc.net.au/news/2025-08-19/iinet-reveals-details-accessed-by-cyber-criminal/105671974",
+        "kind": "Media"
       }
     ],
-    "statement": "https://iinet.prod.tpmwebsites.c1.tpgtelecom.com.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "statement": "https://help.iinet.net.au/information-on-cyber-incident",
+    "verifiedAt": "2026-12-18T07:50:44.039Z",
+    "updatedAt": "2026-12-18T07:50:44.039Z"
   },
   {
     "id": "uwa-2025",

@@ -84,8 +84,11 @@ export function Privacy() {
       <article className="panel prose reading">
         <h2>What leaves your device</h2>
         <p>
-          Browsing the register loads static files from GitHub Pages. GitHub may log your IP address for
-          security. We run no analytics, advertising, tracking pixels or visitor database. Your colour
+          Browsing the register loads static files from GitHub Pages.{' '}
+          <External href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">
+            GitHub logs your IP address
+          </External>{' '}
+          for security. We run no analytics, advertising, tracking pixels or visitor database. Your colour
           preference is the only setting we store locally.
         </p>
         <p>
@@ -216,6 +219,9 @@ export function Sources() {
           </p>
           <p>
             <External href={repo + '/issues/new'}>Suggest a report or correction</External>
+          </p>
+          <p>
+            <External href={repo + '/blob/main/docs/corrections.md'}>Significant corrections</External>
           </p>
           <p>
             <External href={repo + '/commits/main/src/data'}>Data change history</External>

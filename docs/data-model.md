@@ -12,7 +12,7 @@ The register concatenates `history.json` (curated disclosures through 2024), `re
 | organisation, website, industry, country | Organisation or group, optional official HTTPS site, sector and country if supported. Australian relevance does not establish domicile. |
 | state, states | Optional single jurisdiction and optional list of specifically reported Australian jurisdictions. Each specified state gets a map count. National and unspecified records contribute to totals only. |
 | type | Primary mechanism where identified, otherwise an event classification. The schema lists supported categories. |
-| incidentDate, discovered, disclosed | Occurrence, discovery and documented public disclosure or report. Only the report date is required. Precise dates are left null if unsupported. |
+| incidentDate, discovered, disclosed | Occurrence, discovery and documented public disclosure or report. Only the report date is required. Use YYYY-MM-DD for precise days. For adapted occurrence dates, retain YYYY-MM or YYYY when upstream first-day placeholders make precision uncertain. Unknown dates stay null. Require a dated report before publishing an ambiguous disclosure day. |
 | status | Resolved, Contained, Investigating or Unknown at the time of the cited report. |
 | verification | Confirmed for a supported event, Suspected for incomplete evidence, Unverified for an unsubstantiated claim. Claims require editorial review. |
 | exposure | Confirmed for evidence of personal information access, disclosure or loss, Possible for risk, No evidence if explicitly reported, Unknown when unclear. Confirmation requires a confirmed event. |

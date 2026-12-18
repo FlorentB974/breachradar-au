@@ -17,7 +17,7 @@ function row(slug, confidence = 'A') {
     status: 'contained',
     states: [],
     occurred: null,
-    disclosed: '2025-04-01',
+    disclosed: '2025-04-02',
     sector: 'health',
     dataTypes: ['email'],
     headline: 'Public notice',
@@ -56,7 +56,7 @@ function feed(kind, title = 'Notice') {
 
 describe('collection safeguards', () => {
   it('adds an eligible grade A report once with a verified direct regulator link and unknown exposure', async () => {
-    const read = vi.fn().mockResolvedValue('Notice')
+    const read = vi.fn().mockResolvedValue('<h1>ORGANISATION – New</h1>')
     const data = payload(row('new'), row('duplicate'), row('b', 'B'), row('c', 'C'))
     const result = await reconcile(data, [], baseline, read, now)
     expect(read).toHaveBeenCalledTimes(1)
@@ -68,6 +68,19 @@ describe('collection safeguards', () => {
     const next = await reconcile(data, result.additions, { ...baseline, ...result.accepted }, read, now)
     expect(next.additions).toEqual([])
     expect(read).toHaveBeenCalledTimes(1)
+  })
+
+  it('queues a working page that does not name the organisation in its text', async () => {
+    const log = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    try {
+      const read = async () =>
+        '<script>Organisation New</script><div id="Organisation New">Another company</div>'
+      const result = await reconcile(payload(row('new')), [], baseline, read, now)
+      expect(result.additions).toEqual([])
+      expect(result.pending).toMatchObject([{ id: '2025/new', reason: 'A' }])
+    } finally {
+      log.mockRestore()
+    }
   })
 
   it('keeps updates, disappeared records and broken evidence for review', async () => {
@@ -92,8 +105,9 @@ describe('collection safeguards', () => {
       { ...row('dot'), sources: [direct + '/../bad'] },
       { ...row('claim'), affectedStatus: 'attacker_claim' },
       { ...row('third'), incidentType: 'third_party' },
+      { ...row('imprecise'), disclosed: '2025-04-01' },
     )
-    expect((await reconcile(data, [], baseline, read, now)).pending).toHaveLength(5)
+    expect((await reconcile(data, [], baseline, read, now)).pending).toHaveLength(6)
     expect(read).not.toHaveBeenCalled()
     const request = vi
       .fn()

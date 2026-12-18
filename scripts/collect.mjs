@@ -139,6 +139,15 @@ function directSource(url) {
   )
 }
 
+function mentionsOrganisation(document, organisation) {
+  const key = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+  const text = document
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^<>]*>/g, ' ')
+    .replace(/&(?:nbsp|amp|apos|quot|#39);/gi, ' ')
+  return !!key(organisation) && key(text).includes(key(organisation))
+}
+
 export async function reconcile(payload, records, baseline, read, now, preview = false) {
   const incoming = checkCatalogue(payload)
   const known = new Set(records.map((r) => r.id))
@@ -168,7 +177,8 @@ export async function reconcile(payload, records, baseline, read, now, preview =
         try {
           const record = convert(item, 'Unknown', [url], now)
           validate('incident', record)
-          if (!(await read(url)).trim()) throw new Error('Empty regulator page')
+          if (!mentionsOrganisation(await read(url), record.organisation))
+            throw new Error('Unrelated regulator page')
           additions.push(record)
           accepted[id] = hash
           continue

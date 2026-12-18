@@ -19,6 +19,10 @@ Each check sent an HTTPS GET to `api.xposedornot.com` with `Origin: https://flor
 
 The [API guide](https://xposedornot.com/api_doc) and [repository](https://github.com/XposedOrNot/XposedOrNot-API#rate-limits--api-access) document these endpoints. [Swagger](https://api.xposedornot.com/docs) links to an [OpenAPI description](https://api.xposedornot.com/openapi.json) that omits metrics and describes the analytics detail collection as an array. The API guide and [provider’s analytics code](https://github.com/XposedOrNot/XposedOrNot-API/blob/master/services/analytics.py) instead show an object with a `breaches_details` array or a null result. The client follows the latter and rejects unknown shapes. Positive tests use synthetic fixtures. No real mailbox was queried for this investigation.
 
+## Deployed origin verification
+
+On 18 December 2026 Chromium loaded [the public Pages site](https://florentb974.github.io/breachradar-au/) over HTTPS and could read JSON from all four endpoints without credentials. Each returned HTTP 200 and a wildcard CORS origin. The live form returned no public matches for a reserved example.invalid address. Its field cleared, the address was absent from the page URL, session storage stayed empty and local storage contained only the theme key. Positive and restricted results are tested offline with synthetic fixtures. Avoid using a real address in automated checks or reports.
+
 ## Implementation and limits
 
 - [The client](../src/xon.ts) validates a subset of addresses supported by [the provider’s validator](https://github.com/XposedOrNot/XposedOrNot-API/blob/master/utils/validation.py). Some valid email addresses, including those with apostrophes or international characters, cannot be checked here. Each valid submission makes one analytics request. This supplies both exposure and context without a second transmission of the email. There is no proxy, key, token, background collection or automatic retry.

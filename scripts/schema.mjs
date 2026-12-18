@@ -52,7 +52,7 @@ const record = {
     'Credential stuffing',
     'Lost device',
   ),
-  incidentDate: optional(date),
+  incidentDate: optional({ anyOf: [date, { type: 'string', pattern: '^[0-9]{4}(?:-(?:0[1-9]|1[0-2]))?$' }] }),
   discovered: optional(date),
   disclosed: date,
   status: anyOf('Resolved', 'Contained', 'Investigating', 'Unknown'),
@@ -97,11 +97,19 @@ export function validate(name, data) {
   const validator = validators[name]
   if (!validator(data)) throw Error(name + ' ' + (data?.id ?? '') + ' ' + ajv.errorsText(validator.errors))
   if (name === 'incident') {
+    if (/[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(JSON.stringify(data)))
+      throw Error('Possible personal address in ' + data.id)
     if (data.australians && data.affected && data.australians > data.affected)
       throw Error('Population mismatch ' + data.id)
     if (data.exposure === 'Confirmed' && data.verification !== 'Confirmed')
       throw Error('Inconsistent verification ' + data.id)
-    if (new Date(data.disclosed) > Date.now() + 86400000) throw Error('Future disclosure ' + data.id)
+    if (
+      data.incidentDate &&
+      (data.incidentDate > data.disclosed || (data.discovered && data.incidentDate > data.discovered))
+    )
+      throw Error('Inconsistent incident chronology ' + data.id)
+    if (data.disclosed > new Date().toLocaleDateString('sv-SE', { timeZone: 'Australia/Sydney' }))
+      throw Error('Future disclosure ' + data.id)
   }
 }
 export function validateRegister(register) {

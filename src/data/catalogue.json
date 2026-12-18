@@ -769,7 +769,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2026-12-01",
+    "incidentDate": "2026-12",
     "discovered": null,
     "disclosed": "2026-12-04",
     "status": "Investigating",
@@ -808,8 +808,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.004Z",
-    "updatedAt": "2026-12-18T07:28:23.004Z",
+    "verifiedAt": "2026-12-18T07:48:39.500Z",
+    "updatedAt": "2026-12-18T07:48:39.500Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -995,7 +995,7 @@
     "type": "Supply chain",
     "incidentDate": "2026-11-20",
     "discovered": null,
-    "disclosed": "2026-12-01",
+    "disclosed": "2026-12-15",
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Possible",
@@ -1008,6 +1008,13 @@
     ],
     "statement": null,
     "sources": [
+      {
+        "publisher": "The Aussie Corporate",
+        "title": "Charities affected by the Funraisin incident",
+        "url": "https://theaussiecorporate.com/blogs/pickandscrollnews/funraisin-data-breach-charities-black-dog-institute-donors",
+        "date": "2026-12-15",
+        "kind": "Media"
+      },
       {
         "kind": "Disclosure",
         "publisher": "msplus.org.au",
@@ -1023,8 +1030,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.004Z",
-    "updatedAt": "2026-12-18T07:28:23.004Z",
+    "verifiedAt": "2026-12-18T07:48:39.500Z",
+    "updatedAt": "2026-12-18T07:48:39.500Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-18"
@@ -1095,7 +1102,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2026-10-01",
+    "incidentDate": "2026-10",
     "discovered": null,
     "disclosed": "2026-11-23",
     "status": "Investigating",
@@ -1135,8 +1142,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T07:48:39.500Z",
+    "updatedAt": "2026-12-18T07:48:39.500Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -1262,7 +1269,7 @@
     "type": "Unauthorised access",
     "incidentDate": "2026-09-28",
     "discovered": null,
-    "disclosed": "2026-10-01",
+    "disclosed": "2026-10-07",
     "status": "Investigating",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -1295,7 +1302,7 @@
         "kind": "Media",
         "publisher": "cyberdaily.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2026-10-07",
         "url": "https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data"
       },
       {
@@ -1306,8 +1313,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -1549,7 +1556,7 @@
       "NSW"
     ],
     "type": "Supply chain",
-    "incidentDate": "2026-05-01",
+    "incidentDate": "2026-05",
     "discovered": null,
     "disclosed": "2026-05-26",
     "status": "Unknown",
@@ -1586,8 +1593,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-18"
@@ -2123,9 +2130,9 @@
     "state": null,
     "states": [],
     "type": "Supply chain",
-    "incidentDate": "2024-10-01",
+    "incidentDate": "2024-10",
     "discovered": null,
-    "disclosed": "2025-04-01",
+    "disclosed": "2025-04-15",
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -2157,7 +2164,7 @@
         "kind": "Media",
         "publisher": "cyberdaily.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2025-04-15",
         "url": "https://www.cyberdaily.au/security/11985-exclusive-hertz-australia-confirms-australian-customers-impacted-by-global-hertz-data-breach"
       },
       {
@@ -2168,8 +2175,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -2697,7 +2704,7 @@
       "ACT"
     ],
     "type": "Unauthorised access",
-    "incidentDate": "2023-12-01",
+    "incidentDate": "2023-12",
     "discovered": null,
     "disclosed": "2024-02-21",
     "status": "Unknown",
@@ -2734,8 +2741,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-17"
@@ -2810,7 +2817,7 @@
     "state": null,
     "states": [],
     "type": "Human error",
-    "incidentDate": "2022-04-01",
+    "incidentDate": "2022-04",
     "discovered": null,
     "disclosed": "2024-01-31",
     "status": "Contained",
@@ -2854,8 +2861,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -3477,7 +3484,7 @@
     "state": null,
     "states": [],
     "type": "Supply chain",
-    "incidentDate": "2021-08-01",
+    "incidentDate": "2021-08",
     "discovered": null,
     "disclosed": "2023-02-23",
     "status": "Contained",
@@ -3513,8 +3520,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-14"
@@ -3870,7 +3877,7 @@
       "VIC"
     ],
     "type": "Phishing",
-    "incidentDate": "2020-07-01",
+    "incidentDate": "2020-07",
     "discovered": null,
     "disclosed": "2020-09-24",
     "status": "Resolved",
@@ -3923,8 +3930,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4003,7 +4010,7 @@
     "state": null,
     "states": [],
     "type": "Ransomware",
-    "incidentDate": "2020-07-01",
+    "incidentDate": "2020-07",
     "discovered": null,
     "disclosed": "2020-08-03",
     "status": "Resolved",
@@ -4033,8 +4040,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4049,9 +4056,9 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2014-06-01",
+    "incidentDate": "2014-06",
     "discovered": null,
-    "disclosed": "2020-08-01",
+    "disclosed": "2020-08-21",
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Unknown",
@@ -4068,14 +4075,14 @@
         "kind": "Regulator",
         "publisher": "asic.gov.au",
         "title": "Source document",
-        "date": null,
+        "date": "2020-08-21",
         "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2020-releases/20-191mr-asic-commences-proceedings-against-ri-advice-group-pty-ltd-for-alleged-failure-to-have-adequate-cyber-security-systems"
       },
       {
         "kind": "Media",
         "publisher": "ia.acs.org.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2020-08-27",
         "url": "https://ia.acs.org.au/article/2020/company-sued-over-poor-cyber-security.html"
       },
       {
@@ -4086,8 +4093,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4271,9 +4278,9 @@
     "state": null,
     "states": [],
     "type": "System fault",
-    "incidentDate": "2015-10-01",
+    "incidentDate": "2015-10",
     "discovered": null,
-    "disclosed": "2019-10-01",
+    "disclosed": "2019-10-25",
     "status": "Unknown",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -4291,6 +4298,13 @@
     "statement": null,
     "sources": [
       {
+        "publisher": "iTnews",
+        "title": "Optus private numbers in the White Pages",
+        "url": "https://www.itnews.com.au/news/optus-snafu-prints-50k-private-mobile-numbers-in-white-pages-532976",
+        "date": "2019-10-25",
+        "kind": "Media"
+      },
+      {
         "kind": "Media",
         "publisher": "au.finance.yahoo.com",
         "title": "Incident reporting",
@@ -4301,7 +4315,7 @@
         "kind": "Disclosure",
         "publisher": "miragenews.com",
         "title": "Source document",
-        "date": null,
+        "date": "2026-06-11",
         "url": "https://www.miragenews.com/optus-faulted-in-white-pages-privacy-breach-1690257/"
       },
       {
@@ -4312,8 +4326,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4380,7 +4394,7 @@
       "VIC"
     ],
     "type": "Data breach",
-    "incidentDate": "2018-07-01",
+    "incidentDate": "2018-07",
     "discovered": null,
     "disclosed": "2019-08-15",
     "status": "Unknown",
@@ -4417,8 +4431,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4488,7 +4502,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2018-10-01",
+    "incidentDate": "2018-10",
     "discovered": null,
     "disclosed": "2018-11-01",
     "status": "Resolved",
@@ -4510,14 +4524,14 @@
         "kind": "Disclosure",
         "publisher": "announcements.asx.com.au",
         "title": "Source document",
-        "date": null,
+        "date": "2018-11-01",
         "url": "https://announcements.asx.com.au/asxpdf/20181101/pdf/43zydw0t7l5lz8.pdf"
       },
       {
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2018-11-01",
         "url": "https://www.itnews.com.au/news/austal-faces-extortion-bid-after-data-breach-514943"
       },
       {
@@ -4528,8 +4542,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4606,7 +4620,7 @@
     "type": "Supply chain",
     "incidentDate": null,
     "discovered": null,
-    "disclosed": "2018-07-01",
+    "disclosed": "2018-07-02",
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -4629,7 +4643,7 @@
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2018-07-02",
         "url": "https://www.itnews.com.au/news/tasmanian-voters-caught-in-data-breach-496443"
       },
       {
@@ -4640,8 +4654,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4656,7 +4670,7 @@
     "state": null,
     "states": [],
     "type": "Supply chain",
-    "incidentDate": "2016-05-01",
+    "incidentDate": "2016-05",
     "discovered": null,
     "disclosed": "2018-05-02",
     "status": "Unknown",
@@ -4692,8 +4706,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4708,7 +4722,7 @@
     "state": null,
     "states": [],
     "type": "Other",
-    "incidentDate": "2014-03-01",
+    "incidentDate": "2014-03",
     "discovered": null,
     "disclosed": "2018-04-05",
     "status": "Unknown",
@@ -4738,8 +4752,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4754,7 +4768,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2018-02-01",
+    "incidentDate": "2018-02",
     "discovered": null,
     "disclosed": "2018-03-29",
     "status": "Resolved",
@@ -4789,8 +4803,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -7383,7 +7397,7 @@
       "QLD"
     ],
     "type": "Phishing",
-    "incidentDate": "2026-04-01",
+    "incidentDate": "2026-04",
     "discovered": null,
     "disclosed": "2026-07-21",
     "status": "Contained",
@@ -7420,8 +7434,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.008Z",
-    "updatedAt": "2026-12-18T07:28:23.008Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-14"
@@ -7778,7 +7792,7 @@
     "type": "Unauthorised access",
     "incidentDate": null,
     "discovered": null,
-    "disclosed": "2026-01-01",
+    "disclosed": "2026-01-07",
     "status": "Investigating",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -7801,7 +7815,7 @@
         "kind": "Media",
         "publisher": "cyberdaily.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2026-01-07",
         "url": "https://www.cyberdaily.au/security/13055-rental-car-insurer-prosura-confirms-cyber-incident-as-alleged-threat-actor-contacts-victims"
       },
       {
@@ -7812,8 +7826,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.008Z",
-    "updatedAt": "2026-12-18T07:28:23.008Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -7985,7 +7999,7 @@
       "TAS"
     ],
     "type": "Ransomware",
-    "incidentDate": "2025-09-01",
+    "incidentDate": "2025-09",
     "discovered": null,
     "disclosed": "2025-10-20",
     "status": "Contained",
@@ -8015,8 +8029,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.008Z",
-    "updatedAt": "2026-12-18T07:28:23.008Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-14"
@@ -8033,7 +8047,7 @@
       "NSW"
     ],
     "type": "System fault",
-    "incidentDate": "2025-08-01",
+    "incidentDate": "2025-08",
     "discovered": null,
     "disclosed": "2025-09-10",
     "status": "Contained",
@@ -8075,8 +8089,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.008Z",
-    "updatedAt": "2026-12-18T07:28:23.008Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -8293,7 +8307,7 @@
       "SA"
     ],
     "type": "Ransomware",
-    "incidentDate": "2025-03-01",
+    "incidentDate": "2025-03",
     "discovered": null,
     "disclosed": "2025-04-27",
     "status": "Contained",
@@ -8330,8 +8344,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.008Z",
-    "updatedAt": "2026-12-18T07:28:23.008Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-14"
@@ -8860,7 +8874,7 @@
     "state": null,
     "states": [],
     "type": "System fault",
-    "incidentDate": "2024-05-01",
+    "incidentDate": "2024-05",
     "discovered": null,
     "disclosed": "2024-05-01",
     "status": "Resolved",
@@ -8882,7 +8896,7 @@
         "kind": "Media",
         "publisher": "ia.acs.org.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2024-05-01",
         "url": "https://ia.acs.org.au/article/2024/qantas-app-goes-haywire-in-massive-privacy-breach.html"
       },
       {
@@ -8893,8 +8907,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -9067,7 +9081,7 @@
     "state": null,
     "states": [],
     "type": "Credential stuffing",
-    "incidentDate": "2023-11-01",
+    "incidentDate": "2023-11",
     "discovered": null,
     "disclosed": "2024-01-09",
     "status": "Resolved",
@@ -9106,8 +9120,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -9266,10 +9280,17 @@
     "statement": null,
     "sources": [
       {
+        "publisher": "Cyber Daily",
+        "title": "Sydney radiology incident",
+        "url": "https://www.cyberdaily.au/security/9890-customers-of-sydney-radiology-clinic-left-uninformed-following-cyber-attack",
+        "date": "2023-12-01",
+        "kind": "Media"
+      },
+      {
         "kind": "Media",
         "publisher": "cyberdaily.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2024-01-16",
         "url": "https://www.cyberdaily.au/security/10035-hacked-sydney-radiologist-instructs-staff-to-tell-customers-hack-was-a-technical-fault"
       },
       {
@@ -9280,8 +9301,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-14"
@@ -9505,7 +9526,7 @@
     "type": "Supply chain",
     "incidentDate": "2023-10-16",
     "discovered": null,
-    "disclosed": "2023-10-01",
+    "disclosed": "2023-10-30",
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Possible",
@@ -9516,7 +9537,7 @@
       "Phone numbers",
       "Health information"
     ],
-    "summary": "A breach at a patient app provider resulted in the deletion of a folder containing documents about 121 SA Health patients. It was unclear whether anyone had viewed those documents.",
+    "summary": "Someone deleted a folder on the Personify Care platform containing health documents for 121 people and patient contact information. The report did not establish that anyone had copied the files.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution."
     ],
@@ -9525,8 +9546,8 @@
       {
         "kind": "Media",
         "publisher": "itnews.com.au",
-        "title": "Incident reporting",
-        "date": null,
+        "title": "SA patient health info deleted in third-party app breach",
+        "date": "2023-10-30",
         "url": "https://www.itnews.com.au/news/sa-patient-health-info-deleted-in-third-party-app-breach-601811"
       },
       {
@@ -9544,8 +9565,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:46:03.152Z",
+    "updatedAt": "2026-12-18T07:46:03.152Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -9716,7 +9737,7 @@
       "NT"
     ],
     "type": "Human error",
-    "incidentDate": "2018-01-01",
+    "incidentDate": "2018",
     "discovered": null,
     "disclosed": "2023-05-25",
     "status": "Contained",
@@ -9749,8 +9770,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -9951,20 +9972,20 @@
       "QLD"
     ],
     "type": "Supply chain",
-    "incidentDate": "2022-11-01",
+    "incidentDate": "2022-11",
     "discovered": null,
-    "disclosed": "2023-03-01",
+    "disclosed": "2023-03-20",
     "status": "Contained",
     "verification": "Confirmed",
-    "exposure": "Confirmed",
-    "affected": 1128,
+    "exposure": "Possible",
+    "affected": null,
     "australians": null,
     "data": [
       "Names",
       "Addresses",
       "Medicare numbers"
     ],
-    "summary": "A breach at Datatime, which processed surveys for the institute, exposed the Medicare numbers of people taking part in a skin cancer study.",
+    "summary": "The institute warned that a breach at survey processor Datatime may have exposed names, addresses and Medicare numbers of 1,128 people who returned skin cancer study forms.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Contact the issuing agency to discuss protection or replacement of affected identity documents."
@@ -9975,7 +9996,7 @@
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2023-03-20",
         "url": "https://www.itnews.com.au/news/medical-research-institute-suffered-november-data-breach-592269"
       },
       {
@@ -9988,13 +10009,13 @@
       {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
-        "title": "Skin cancer study participants' Medicare numbers exposed in breach at survey processor Datatime",
+        "title": "QSkin survey provider incident",
         "url": "https://ausdatabreaches.com/breaches/2023/qimr-berghofer-qskin/",
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10410,7 +10431,7 @@
         "kind": "Media",
         "publisher": "cyberdaily.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2022-06-01",
         "url": "https://www.cyberdaily.au/security/7893-aussie-disability-scheme-recipients-details-leaked-after-ndis-hacked"
       },
       {
@@ -10421,8 +10442,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-14"
@@ -10490,7 +10511,7 @@
     "state": null,
     "states": [],
     "type": "Ransomware",
-    "incidentDate": "2021-10-01",
+    "incidentDate": "2021-10",
     "discovered": null,
     "disclosed": "2021-12-18",
     "status": "Contained",
@@ -10522,8 +10543,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10540,7 +10561,7 @@
       "ACT"
     ],
     "type": "Human error",
-    "incidentDate": "2018-05-01",
+    "incidentDate": "2018-05",
     "discovered": null,
     "disclosed": "2021-11-25",
     "status": "Contained",
@@ -10573,8 +10594,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10591,7 +10612,7 @@
       "SA"
     ],
     "type": "Lost device",
-    "incidentDate": "2021-07-01",
+    "incidentDate": "2021-07",
     "discovered": null,
     "disclosed": "2021-11-10",
     "status": "Contained",
@@ -10627,8 +10648,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10702,7 +10723,7 @@
     "state": null,
     "states": [],
     "type": "Data breach",
-    "incidentDate": "2019-01-01",
+    "incidentDate": "2019",
     "discovered": null,
     "disclosed": "2021-04-03",
     "status": "Contained",
@@ -10737,8 +10758,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10755,7 +10776,7 @@
       "NSW"
     ],
     "type": "Supply chain",
-    "incidentDate": "2020-12-01",
+    "incidentDate": "2020-12",
     "discovered": null,
     "disclosed": "2021-02-23",
     "status": "Contained",
@@ -10799,8 +10820,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10929,7 +10950,7 @@
       "TAS"
     ],
     "type": "Data breach",
-    "incidentDate": "2020-11-01",
+    "incidentDate": "2020-11",
     "discovered": null,
     "disclosed": "2021-01-08",
     "status": "Contained",
@@ -10963,8 +10984,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10979,9 +11000,9 @@
     "state": null,
     "states": [],
     "type": "Human error",
-    "incidentDate": "2020-12-01",
+    "incidentDate": "2020-12",
     "discovered": null,
-    "disclosed": "2020-12-01",
+    "disclosed": "2020-12-02",
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -11001,14 +11022,14 @@
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2020-12-02",
         "url": "https://www.itnews.com.au/news/btc-markets-exposes-customer-names-emails-in-botched-blast-send-558443"
       },
       {
         "kind": "Media",
         "publisher": "ia.acs.org.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2020-12-03",
         "url": "https://ia.acs.org.au/article/2020/australian-crypto-exchange-exposes-emails.html"
       },
       {
@@ -11019,8 +11040,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11035,7 +11056,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2020-09-01",
+    "incidentDate": "2020-09",
     "discovered": null,
     "disclosed": "2020-10-21",
     "status": "Contained",
@@ -11070,8 +11091,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11573,7 +11594,7 @@
     "type": "Phishing",
     "incidentDate": "2019-05-22",
     "discovered": null,
-    "disclosed": "2019-06-01",
+    "disclosed": "2019-06-18",
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -11594,7 +11615,7 @@
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2019-06-18",
         "url": "https://www.itnews.com.au/news/australian-catholic-university-breach-nets-staff-details-526849"
       },
       {
@@ -11605,8 +11626,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11621,7 +11642,7 @@
     "state": null,
     "states": [],
     "type": "Unauthorised access",
-    "incidentDate": "2018-11-01",
+    "incidentDate": "2018-11",
     "discovered": null,
     "disclosed": "2019-05-31",
     "status": "Resolved",
@@ -11661,8 +11682,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11786,9 +11807,9 @@
       "VIC"
     ],
     "type": "Ransomware",
-    "incidentDate": "2019-01-01",
+    "incidentDate": "2019",
     "discovered": null,
-    "disclosed": "2019-02-01",
+    "disclosed": "2019-02-21",
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Possible",
@@ -11808,7 +11829,7 @@
         "kind": "Media",
         "publisher": "ia.acs.org.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2019-02-21",
         "url": "https://ia.acs.org.au/article/2019/melbourne-hospital-hacked--15-000-files-impacted.html"
       },
       {
@@ -11819,8 +11840,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11839,7 +11860,7 @@
     "type": "Data breach",
     "incidentDate": "2018-12-22",
     "discovered": null,
-    "disclosed": "2019-01-01",
+    "disclosed": "2019-01-02",
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -11861,7 +11882,7 @@
         "kind": "Media",
         "publisher": "itnews.com.au",
         "title": "Incident reporting",
-        "date": null,
+        "date": "2019-01-02",
         "url": "https://www.itnews.com.au/news/vic-govt-employee-directory-accessed-by-unauthorised-party-517421"
       },
       {
@@ -11872,8 +11893,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -12092,7 +12113,7 @@
     "state": null,
     "states": [],
     "type": "Supply chain",
-    "incidentDate": "2017-09-01",
+    "incidentDate": "2017-09",
     "discovered": null,
     "disclosed": "2018-06-28",
     "status": "Resolved",
@@ -12131,8 +12152,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T07:48:39.501Z",
+    "updatedAt": "2026-12-18T07:48:39.501Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"

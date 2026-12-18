@@ -184,9 +184,9 @@ export function Details({ id }: { id: string }) {
           <h2>What happened</h2>
           <p>{row.summary}</p>
           {row.credit && (
-            <p className="source-title">
-              <External href={row.sources.at(-1)!.url}>{row.sources.at(-1)!.title}</External> · Aus Data
-              Breaches
+            <p className="note">
+              Adapted from <External href={row.sources.at(-1)!.url}>Aus Data Breaches</External>. See the
+              supporting reports below.
             </p>
           )}
           <h3>Potentially exposed information</h3>
