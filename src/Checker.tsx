@@ -82,7 +82,7 @@ function Results({ result }: { result: ExposureResult }) {
     </div>
   )
 }
-export function Checker({ compact = false }: { compact?: boolean }) {
+export function Checker({ homepage = false }: { homepage?: boolean }) {
   const [loading, setLoading] = useState(false)
   const [result, setResult] = useState<ExposureResult>()
   const controller = useRef<AbortController | null>(null)
@@ -119,15 +119,30 @@ export function Checker({ compact = false }: { compact?: boolean }) {
     }
   }
   return (
-    <section className={'panel checker ' + (compact ? 'compact' : '')}>
-      <ShieldCheck className="checker-icon" aria-hidden size={30} />
-      <h2>{compact ? 'Check my exposure' : 'Check your email address'}</h2>
-      <p>See if your email appears in known data breaches worldwide.</p>
+    <section className={homepage ? 'panel checker home-check' : 'panel checker'}>
+      {homepage ? (
+        <>
+          <div className="email-radar" aria-hidden="true">
+            <Mail size={72} strokeWidth={1.4} />
+            <ShieldCheck size={45} strokeWidth={1.8} />
+          </div>
+          <h1>Has your email appeared in a data breach?</h1>
+          <p>Enter your email address to check known breaches in Australia and worldwide.</p>
+        </>
+      ) : (
+        <>
+          <ShieldCheck className="checker-icon" aria-hidden size={30} />
+          <h2>Check your email address</h2>
+          <p>See if your email appears in known data breaches worldwide.</p>
+        </>
+      )}
       <form onSubmit={submit} autoComplete="off" noValidate>
         <label className="email">
           <Mail size={18} />
           <input
+            id="check-email"
             type="email"
+            enterKeyHint="search"
             ref={field}
             aria-label="Email address"
             placeholder="Enter your email address"
@@ -142,11 +157,11 @@ export function Checker({ compact = false }: { compact?: boolean }) {
         </label>
         <p id="privacy-notice" className="note">
           <LockKeyhole aria-hidden size={14} />
-          Your full address goes directly to <External href={service}>XposedOrNot</External>. BreachRadar
-          stores neither your address nor results. Only check your own email. <a href="#privacy">Privacy</a>
+          Only check your own email. <External href={service}>XposedOrNot</External> receives your full
+          address when you submit. We don’t save it or your results. <a href="#privacy">Privacy</a>
         </p>
         <button className="primary" disabled={loading}>
-          {loading ? 'Checking…' : 'Check exposure'}
+          {loading ? 'Checking…' : homepage ? 'Check my email' : 'Check exposure'}
           <ArrowRight size={17} />
         </button>
       </form>

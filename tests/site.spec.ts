@@ -5,6 +5,69 @@ import type { Incident } from '../src/register'
 const incidents: Incident[] = ['recent', 'history', 'catalogue'].flatMap((x) =>
   JSON.parse(readFileSync('src/data/' + x + '.json', 'utf8')),
 )
+test('homepage shows the email check immediately and submits once on Enter without saving results', async ({
+  page,
+}) => {
+  const address = 'homepage@example.invalid'
+  const calls: string[] = []
+  await page.route('https://api.xposedornot.com/**', async (route) => {
+    calls.push(route.request().url())
+    await route.fulfill({
+      json: {
+        ExposedBreaches: null,
+        BreachesSummary: { site: '' },
+        BreachMetrics: null,
+        ExposedPastes: null,
+        PasteMetrics: null,
+        PastesSummary: { cnt: 0, domain: '', tmpstmp: '' },
+      },
+    })
+  })
+  await page.goto('./')
+  const home = page.url()
+  const main = page.getByRole('main')
+  const heading = main.locator('h1')
+  const email = main.getByLabel('Email address', { exact: true })
+  const submit = main.getByRole('button', { name: 'Check my email', exact: true })
+  await expect(heading).toHaveText('Has your email appeared in a data breach?')
+  await page.waitForFunction(() => document.fonts.status === 'loaded')
+  for (const element of [heading, email, submit, main.locator('#privacy-notice')]) {
+    await expect(element).toBeVisible()
+    await expect(element).toBeInViewport({ ratio: 1 })
+  }
+  expect(await page.evaluate(() => window.scrollY)).toBe(0)
+  expect(calls).toEqual([])
+  const storage = async () => ({
+    persistent: await page.context().storageState({ indexedDB: true }),
+    session: await page.evaluate(() => Object.entries(sessionStorage)),
+  })
+  const before = await storage()
+  await page.locator('.tools').getByRole('link', { name: 'Check my exposure' }).click()
+  await expect(email).toBeFocused()
+  await expect(page).toHaveURL(home)
+  await email.pressSequentially(address)
+  await expect(email).toHaveValue(address)
+  expect(await storage()).toEqual(before)
+  expect(calls).toEqual([])
+  await email.press('Enter')
+  const result = main.getByRole('status').filter({ hasText: 'No public matches' })
+  await expect(result).toBeVisible()
+  await expect(page).toHaveURL(home)
+  await expect(email).toHaveValue('')
+  expect(await storage()).toEqual(before)
+  const clear = main.getByRole('button', { name: 'Clear results' })
+  await clear.click()
+  await expect(result).toHaveCount(0)
+  await expect(clear).toHaveCount(0)
+  await expect(email).toBeFocused()
+  await expect(email).toHaveValue('')
+  await expect(submit).toBeEnabled()
+  await expect(page).toHaveURL(home)
+  expect(await storage()).toEqual(before)
+  expect(calls).toEqual([
+    'https://api.xposedornot.com/v1/breach-analytics?email=' + encodeURIComponent(address),
+  ])
+})
 test('overview, interactive chart and geographic filters', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))

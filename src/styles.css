@@ -300,6 +300,10 @@ footer .wrap,
 .heading {
   margin-bottom: 25px;
 }
+.heading h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+}
 .heading p {
   color: var(--muted);
   margin-top: 5px;
@@ -608,6 +612,7 @@ a.table-row:hover,
   color: var(--muted);
 }
 .latest {
+  grid-column: 1 / -1;
   padding-bottom: 5px;
   align-self: start;
 }
@@ -655,6 +660,81 @@ a.table-row:hover,
 .checker .primary {
   width: 100%;
   min-height: 44px;
+}
+.home-check {
+  margin-bottom: 32px;
+  padding: 32px 36px;
+  background: linear-gradient(112deg, var(--panel) 25%, color-mix(in srgb, var(--blue) 14%, var(--panel)));
+}
+.home-check::before {
+  display: none;
+}
+.home-check .email-radar {
+  position: absolute;
+  top: 116px;
+  right: 15%;
+  transform: translate(50%, -50%);
+  width: 152px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--link);
+  background: color-mix(in srgb, var(--blue) 10%, var(--panel));
+  border: 1px solid color-mix(in srgb, var(--blue) 50%, transparent);
+  pointer-events: none;
+}
+.email-radar::before {
+  content: '';
+  position: absolute;
+  inset: -164px;
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0 37px,
+    color-mix(in srgb, var(--blue) 19%, transparent) 38px 39px
+  );
+  mask-image: radial-gradient(circle, transparent 76px, black 77px, transparent 240px);
+}
+.email-radar svg:last-child {
+  position: absolute;
+  left: 55%;
+  top: 49%;
+  color: var(--teal);
+  fill: var(--panel);
+}
+.home-check h1 {
+  text-wrap: balance;
+}
+.home-check > p {
+  max-width: none;
+  margin: 7px 0 21px;
+  font-size: 1rem;
+}
+.home-check form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  max-width: min(75%, 830px);
+}
+.home-check .primary {
+  grid-column: 2;
+  grid-row: 1;
+  padding-inline: 23px;
+  font-size: 0.96rem;
+}
+.home-check .email {
+  min-height: 52px;
+  padding-left: 16px;
+}
+.home-check input {
+  font-size: 1rem;
+}
+.home-check form .note {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.home-check .response {
+  max-width: 74ch;
 }
 .note,
 .checker .note,
@@ -995,8 +1075,22 @@ footer .wrap div {
   .checker {
     padding: 23px;
   }
+  .home-check .email-radar {
+    right: 12%;
+    top: 108px;
+    width: 128px;
+  }
+  .home-check h1 {
+    font-size: 1.8rem;
+  }
 }
 @media (max-width: 1023px) {
+  .home-check .email-radar {
+    display: none;
+  }
+  .home-check form {
+    max-width: none;
+  }
   .mobile-only {
     display: inline-flex;
   }
@@ -1114,6 +1208,29 @@ footer .wrap div {
   }
 }
 @media (max-width: 600px) {
+  .home-check {
+    padding: 21px 18px;
+    margin-bottom: 24px;
+  }
+  .home-check h1 {
+    font-size: 1.55rem;
+    line-height: 1.22;
+  }
+  .home-check > p {
+    font-size: 0.91rem;
+    margin: 10px 0 16px;
+  }
+  .home-check form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-check .primary {
+    grid-column: 1;
+    grid-row: auto;
+    min-height: 48px;
+  }
+  .heading h2 {
+    font-size: 1.32rem;
+  }
   .tools .primary {
     width: 36px;
     min-height: 36px;

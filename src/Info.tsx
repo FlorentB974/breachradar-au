@@ -92,7 +92,7 @@ export function Privacy() {
           preference is the only setting we store locally.
         </p>
         <p>
-          Only when you press Check exposure, your browser sends the full email address to XposedOrNot over
+          Only when you submit the form does your browser send the full email address to XposedOrNot over
           HTTPS in a request URL. The provider and its infrastructure receive that address and your IP. This
           is not an anonymous search. Only check an address you own.
         </p>

@@ -23,10 +23,12 @@ export function External({ href, children }: { href: string; children: React.Rea
   )
 }
 export function Heading({
+  as: Title = 'h1',
   title,
   children,
   action,
 }: {
+  as?: 'h1' | 'h2'
   title: string
   children?: React.ReactNode
   action?: React.ReactNode
@@ -34,7 +36,7 @@ export function Heading({
   return (
     <div className="heading">
       <div>
-        <h1>{title}</h1>
+        <Title>{title}</Title>
         {children && <p>{children}</p>}
       </div>
       {action}

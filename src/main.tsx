@@ -100,7 +100,9 @@ function Overview() {
   ]
   return (
     <>
+      <Checker homepage />
       <Heading
+        as="h2"
         title="Incident overview"
         action={
           <a href="#sources" className="fresh">
@@ -135,9 +137,8 @@ function Overview() {
               View all <ArrowRight size={16} />
             </a>
           </div>
-          <IncidentList rows={incidents.slice(0, 5)} />
+          <IncidentList full rows={incidents.slice(0, 5)} />
         </section>
-        <Checker compact />
       </div>
       <div className="stats-grid mt-5">
         <Ranking title="Most affected industries" field="industry" />
@@ -273,7 +274,19 @@ function App() {
               className="primary"
               aria-label="Check my exposure"
               href="#check"
-              onClick={() => setMenu(false)}
+              onClick={(event) => {
+                setMenu(false)
+                if (
+                  current === 'overview' &&
+                  !event.metaKey &&
+                  !event.ctrlKey &&
+                  !event.shiftKey &&
+                  !event.altKey
+                ) {
+                  event.preventDefault()
+                  document.getElementById('check-email')?.focus()
+                }
+              }}
             >
               <ShieldCheck size={18} />
               Check my exposure
