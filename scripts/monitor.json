@@ -198,6 +198,70 @@
       "success": "2026-12-18T08:49:28.504Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
+    },
+    {
+      "id": "adb-2026-regis-healthcare",
+      "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null,
+      "baseline": null,
+      "latest": null
+    },
+    {
+      "id": "adb-2026-st-vincents-hospital-melbourne",
+      "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
+      "latest": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b"
+    },
+    {
+      "id": "australia-post-2026",
+      "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
+      "latest": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c"
+    },
+    {
+      "id": "bendigo-health-2026",
+      "url": "https://www.bendigohealth.org.au/news/page/2849",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
+      "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
+    },
+    {
+      "id": "bunnings-2026",
+      "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null,
+      "baseline": null,
+      "latest": null
+    },
+    {
+      "id": "cabrini-health-2026",
+      "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7",
+      "latest": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7"
+    },
+    {
+      "id": "corrective-services-nsw-2026",
+      "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7",
+      "latest": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7"
+    },
+    {
+      "id": "crows-nest-soul-pattinson-2026",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": "2026-12-18T08:54:04.966Z",
+      "baseline": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d",
+      "latest": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d"
     }
   ]
 }
