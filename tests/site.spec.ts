@@ -55,6 +55,9 @@ test('homepage shows the email check immediately and submits once on Enter witho
   await email.press('Enter')
   const result = main.getByRole('status').filter({ hasText: 'No public matches' })
   await expect(result).toBeVisible()
+  await expect(
+    result.getByRole('link', { name: 'Search Australian reports by organisation' }),
+  ).toHaveAttribute('href', '#incidents')
   await expect(page).toHaveURL(home)
   await expect(email).toHaveValue('')
   expect(await storage()).toEqual(before)
@@ -72,6 +75,38 @@ test('homepage shows the email check immediately and submits once on Enter witho
   ])
   await privacy.click()
   await expect(page.getByRole('heading', { name: 'Privacy & security' })).toBeVisible()
+})
+test('a public register search stays separate from a personal email check', async ({ page }) => {
+  let calls = 0
+  await page.route('https://api.xposedornot.com/**', async (route) => {
+    calls++
+    await route.fulfill({
+      json: {
+        ExposedBreaches: { breaches_details: [{ searchable: true, breach: 'Example' }] },
+      },
+    })
+  })
+  await page.goto('./')
+  await page.getByLabel('Email address', { exact: true }).fill('example@example.invalid')
+  await page.getByRole('button', { name: 'Check my email' }).click()
+  await expect(page.getByRole('status')).toHaveText('1 public breach found')
+  await page.getByRole('link', { name: 'Search Australian reports by organisation' }).click()
+  await expect(page).toHaveURL(/#incidents$/)
+  const search = page.getByLabel('Search organisations and brands')
+  await expect(search).toHaveValue('')
+  await search.fill('Everyday Rewards')
+  const second = page.locator('a[href="#incident/woolworths-systems-2026"]')
+  await expect(second).toContainText('Unknown')
+  await expect(page.locator('a[href="#incident/woolworths-customer-database-2026"]')).toContainText(
+    'Confirmed',
+  )
+  await second.click()
+  await expect(page.getByRole('heading', { name: 'Other reports for Woolworths Group' })).toBeVisible()
+  await page.getByRole('link', { name: '4 Dec 2026 · Data breach' }).click()
+  await expect(page.getByText(/14 million records/)).toBeVisible()
+  await expect(page.locator('.response')).toHaveCount(0)
+  expect(page.url()).not.toContain('example')
+  expect(calls).toBe(1)
 })
 test('overview, interactive chart and geographic filters', async ({ page }) => {
   const errors: string[] = []

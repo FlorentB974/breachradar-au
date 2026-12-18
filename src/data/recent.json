@@ -37,6 +37,51 @@
     "updatedAt": "2026-12-18T07:28:41Z"
   },
   {
+    "id": "klevo-fly-wallet-2026",
+    "organisation": "Klevo Group (Fly Wallet)",
+    "website": "https://www.klevo.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "incidentDate": null,
+    "discovered": null,
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "statement": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03176087-6A1361116",
+    "verifiedAt": "2026-12-18T08:20:46Z",
+    "updatedAt": "2026-12-18T08:20:46Z",
+    "type": "Supply chain",
+    "disclosed": "2026-12-17",
+    "exposure": "Possible",
+    "data": [
+      "Contact details",
+      "Payment card tokens"
+    ],
+    "summary": "Klevo said an incident at a Fly Wallet service provider may have exposed contact details and card tokens for about 1,800 customers in Australia. The tokens were replaced. Klevo said the incident did not involve card numbers, PINs, passwords or identity documents.",
+    "actions": [
+      "Verify messages about replacement card tokens through your usual card provider.",
+      "Check recent transactions and report unfamiliar payments to your card provider."
+    ],
+    "sources": [
+      {
+        "title": "Notification of potential data breach",
+        "publisher": "Klevo Group",
+        "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03176087-6A1361116",
+        "date": "2026-12-17",
+        "kind": "Company"
+      },
+      {
+        "title": "Klevo Group and Fly Wallet in the Australian data breach tracker",
+        "publisher": "AMBR IT",
+        "url": "https://www.ambrit.com.au/resources/australian-data-breach-tracker",
+        "date": null,
+        "kind": "Research"
+      }
+    ]
+  },
+  {
     "id": "alliance-aviation-2026",
     "organisation": "Alliance Aviation Services",
     "website": "https://www.allianceairlines.com.au",
@@ -370,6 +415,138 @@
     "updatedAt": "2026-12-18T07:28:41Z"
   },
   {
+    "id": "afg-brokerengine-2026",
+    "organisation": "Australian Finance Group (AFG)",
+    "website": "https://afgonline.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "incidentDate": null,
+    "discovered": "2026-12-12",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "statement": "https://investors.afgonline.com.au/announcements/zX83vL-cyber-security-incident-brokerengine-platform",
+    "verifiedAt": "2026-12-18T08:20:46Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "type": "Other",
+    "disclosed": "2026-12-14",
+    "exposure": "No evidence",
+    "data": [],
+    "summary": "AFG took BrokerEngine offline after detecting suspicious activity on the loan application platform. Its investigation had found no evidence that anyone accessed or took personal information about brokers or their customers.",
+    "actions": [
+      "Contact your broker through a known phone number to check any change in how to submit loan documents."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident involving BrokerEngine",
+        "publisher": "Australian Finance Group",
+        "url": "https://investors.afgonline.com.au/announcements/zX83vL-cyber-security-incident-brokerengine-platform",
+        "date": "2026-12-14",
+        "kind": "Company"
+      },
+      {
+        "title": "AFG brokers respond to the platform outage",
+        "publisher": "Broker Daily",
+        "url": "https://www.brokerdaily.au/broker/22371-afg-brokers-adapt-amid-crm-outages",
+        "date": "2026-12-16",
+        "kind": "Media"
+      }
+    ],
+    "aliases": [
+      "BrokerEngine"
+    ]
+  },
+  {
+    "id": "teamm8-yotpo-2026",
+    "organisation": "TEAMM8",
+    "website": "https://www.teamm8.com/",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "discovered": null,
+    "verification": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "statement": null,
+    "verifiedAt": "2026-12-18T08:21:09Z",
+    "updatedAt": "2026-12-18T08:21:09Z",
+    "type": "Supply chain",
+    "incidentDate": null,
+    "disclosed": "2026-12-14",
+    "status": "Contained",
+    "exposure": "Confirmed",
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers"
+    ],
+    "summary": "TEAMM8 told customers that someone copied data from Yotpo, its former Club Rewards provider. The retailer said about 15% of customers were affected. The data included names, email addresses and some phone numbers. TEAMM8 said it had removed Yotpo’s access and that passwords and payment card details were excluded.",
+    "actions": [
+      "Check any unexpected points or rewards message by visiting the TEAMM8 website directly."
+    ],
+    "sources": [
+      {
+        "title": "TEAMM8 customer notice about the Yotpo incident",
+        "publisher": "Gay Sydney Daily",
+        "url": "https://gaysydneydaily.com.au/2026/12/14/teamm8-customers-yotpo-data-breach/",
+        "date": "2026-12-14",
+        "kind": "Media"
+      },
+      {
+        "title": "Australian trading entity",
+        "publisher": "TEAMM8 Australia",
+        "url": "https://www.teamm8.com/policies/contact-information",
+        "date": null,
+        "kind": "Company"
+      }
+    ]
+  },
+  {
+    "id": "afg-broker-websites-2026",
+    "organisation": "Australian Finance Group (AFG)",
+    "website": "https://afgonline.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "incidentDate": null,
+    "discovered": null,
+    "status": "Contained",
+    "verification": "Confirmed",
+    "affected": 13,
+    "australians": null,
+    "statement": null,
+    "verifiedAt": "2026-12-18T08:20:46Z",
+    "updatedAt": "2026-12-18T08:20:46Z",
+    "type": "Unauthorised access",
+    "disclosed": "2026-12-11",
+    "exposure": "Confirmed",
+    "data": [
+      "Broker form submissions"
+    ],
+    "summary": "AFG confirmed that someone accessed information submitted by 13 brokers through forms on two websites. AFG took both sites offline and said the incident did not expose customer information.",
+    "actions": [
+      "Check unexpected requests through your usual AFG contact. Never share passwords or verification codes in response to a call or message."
+    ],
+    "sources": [
+      {
+        "title": "AFG confirms broker data accessed in cyber breach",
+        "publisher": "Broker Daily",
+        "url": "https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
+        "date": "2026-12-11",
+        "kind": "Media"
+      },
+      {
+        "title": "AFG takes two websites offline after broker data breach",
+        "publisher": "The Adviser",
+        "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
+        "date": "2026-12-12",
+        "kind": "Media"
+      }
+    ]
+  },
+  {
     "id": "family-dispute-resolution-register-2026",
     "organisation": "Attorney-General’s Department",
     "website": "https://www.ag.gov.au",
@@ -462,6 +639,122 @@
     "updatedAt": "2026-12-18T07:28:41Z"
   },
   {
+    "id": "jb-hi-fi-commercial-education-2026",
+    "organisation": "JB Hi-Fi",
+    "website": "https://www.jbhifi.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-10",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Possible",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Addresses"
+    ],
+    "summary": "JB Hi-Fi took its Commercial and Education Portal offline after its hosting provider reported unauthorised activity. Customer contact and delivery details, including email addresses linked to PayPal, may have been exposed. Retail stores and the main shopping site were unaffected.",
+    "actions": [
+      "Check unexpected delivery or invoice messages directly with your usual JB Hi-Fi business or education contact.",
+      "If a message mentions a PayPal purchase, check the transaction through PayPal’s app or website."
+    ],
+    "statement": null,
+    "sources": [
+      {
+        "title": "Commercial and Education Portal incident in Australia’s December breach roundup",
+        "publisher": "SmartCompany",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+        "date": "2026-12-11",
+        "kind": "Media"
+      },
+      {
+        "title": "JB Hi-Fi and TFE Hotels notify customers of separate incidents",
+        "publisher": "Nine",
+        "url": "https://www.nine.com.au/business-news/woolworths-australia-post-hack-cybersecurity-incidents-australia-20261210-p61l6c.html?post=p5bl5k",
+        "date": "2026-12-10",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T08:20:52Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "aliases": [
+      "JB Hi-Fi Commercial",
+      "JB Hi-Fi Education"
+    ]
+  },
+  {
+    "id": "funraisin-donations-2026",
+    "organisation": "Funraisin",
+    "website": "https://www.funraisin.co/",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "discovered": null,
+    "verification": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "statement": null,
+    "verifiedAt": "2026-12-18T08:21:09Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "type": "Other",
+    "incidentDate": "2026-11",
+    "disclosed": "2026-12-10",
+    "status": "Investigating",
+    "exposure": "Possible",
+    "data": [
+      "Payment cards",
+      "Names",
+      "Phone numbers",
+      "Email addresses"
+    ],
+    "summary": "MS Plus said Funraisin confirmed unauthorised changes to donation software. Donations on affected pages between 20 and 29 November or 3 and 5 December may have exposed card and contact details. The Black Dog Institute, MS Plus and Children’s Cancer Institute warned supporters about the same provider incident. The total number of donors affected remains unknown.",
+    "actions": [
+      "If you donated through an affected page, check your statement and call your bank immediately about unfamiliar charges.",
+      "Use the charity’s official website to verify any request to repeat a donation."
+    ],
+    "sources": [
+      {
+        "title": "Update on donation software changes and possible donor impact",
+        "publisher": "MS Plus",
+        "url": "https://www.msplus.org.au/funraisin",
+        "date": null,
+        "kind": "Disclosure"
+      },
+      {
+        "title": "Third-party fundraising incident notice",
+        "publisher": "Children’s Cancer Institute",
+        "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
+        "date": "2026-12-11",
+        "kind": "Disclosure"
+      },
+      {
+        "title": "Black Dog Institute donor warning and reporting timeline",
+        "publisher": "Trust Nothing",
+        "url": "https://trustnothing.au/blog/black-dog-institute-funraisin-december-2026",
+        "date": "2026-12-12",
+        "kind": "Media"
+      },
+      {
+        "title": "Australian operating company and platform role",
+        "publisher": "Funraisin",
+        "url": "https://www.funraisin.co/privacy-policy",
+        "date": "2026-11-03",
+        "kind": "Company"
+      }
+    ],
+    "aliases": [
+      "Black Dog Institute",
+      "Meaningful Moments"
+    ]
+  },
+  {
     "id": "megaport-latitude-2026",
     "organisation": "Megaport",
     "website": "https://www.megaport.com",
@@ -537,7 +830,10 @@
     ],
     "statement": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
     "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "aliases": [
+      "NAB"
+    ]
   },
   {
     "id": "australia-post-2026",
@@ -579,7 +875,72 @@
     ],
     "statement": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
     "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "aliases": [
+      "AusPost"
+    ]
+  },
+  {
+    "id": "woolworths-systems-2026",
+    "organisation": "Woolworths Group",
+    "aliases": [
+      "Woolies",
+      "Everyday Rewards",
+      "BIG W",
+      "MILKRUN"
+    ],
+    "website": "https://www.woolworthsgroup.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": "2026-12-08",
+    "discovered": null,
+    "disclosed": "2026-12-08",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "After detecting activity in additional systems on 8 December, Woolworths suspended online shopping and Everyday Rewards services. The disruption affected Woolworths supermarkets, BIG W and MILKRUN, and also interrupted distribution to stores. Woolworths identified this as a second incident. It has not confirmed any additional personal data exposure beyond the customer database breach reported on 4 December.",
+    "actions": [
+      "Use Woolworths Group’s official service updates to check shopping and delivery options.",
+      "Verify unexpected refund or rewards offers through the retailer’s official channels before giving any details."
+    ],
+    "sources": [
+      {
+        "title": "Investigation of a further cyber security incident",
+        "publisher": "Woolworths Group",
+        "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+        "date": "2026-12-08",
+        "kind": "Company"
+      },
+      {
+        "title": "Update confirming two incidents and disruption to distribution",
+        "publisher": "Woolworths Group",
+        "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+        "date": "2026-12-14",
+        "kind": "Company"
+      },
+      {
+        "title": "Update on Australian stores and online services",
+        "publisher": "Woolworths Group",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/17-December-Update-on-Woolworths-Services-Australia.html",
+        "date": "2026-12-17",
+        "kind": "Company"
+      },
+      {
+        "title": "Woolworths suspends online shopping",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+        "date": "2026-12-08",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+    "verifiedAt": "2026-12-18T08:22:08.054Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z"
   },
   {
     "id": "woolworths-customer-database-2026",
@@ -605,7 +966,7 @@
       "Phone numbers",
       "Loyalty data"
     ],
-    "summary": "Woolworths restricted Everyday Rewards access after intruders accessed its Australian customer database. The database held about 14 million records. The company was still assessing how many people this affected and ruled out exposure of card payment details.",
+    "summary": "Woolworths confirmed unauthorised access to its Australian customer database, including Everyday Rewards card numbers and contact details. It held about 14 million records. Woolworths was still assessing how many people were affected. It said credit card information, bank details and passwords were unaffected.",
     "actions": [
       "Review your rewards activity through the official app when available.",
       "Ignore requests for passwords or banking details that claim to come from Everyday Rewards."
@@ -627,8 +988,66 @@
       }
     ],
     "statement": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "verifiedAt": "2026-12-18T08:22:08.054Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "aliases": [
+      "Woolies",
+      "Everyday Rewards"
+    ]
+  },
+  {
+    "id": "village-roadshow-theme-parks-accesso-2026",
+    "organisation": "Village Roadshow Theme Parks",
+    "website": "https://themeparks.com.au",
+    "industry": "Hospitality",
+    "country": "Australia",
+    "state": "QLD",
+    "type": "Supply chain",
+    "incidentDate": "2026-11-22",
+    "discovered": null,
+    "disclosed": "2026-12-04",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Names",
+      "Email addresses",
+      "Phone numbers",
+      "Gender",
+      "Dates of birth",
+      "Addresses",
+      "Ticket barcodes"
+    ],
+    "summary": "An intruder accessed online ticket orders held by accesso, the ticketing provider for Village Roadshow Theme Parks. Some orders included ticket barcodes. The provider reported no evidence of access to payment or banking information.",
+    "actions": [
+      "Village Roadshow said existing tickets remained valid and it would contact guests who needed replacement barcodes.",
+      "Use the official booking site to check ticket enquiries. Ignore messages requesting card details or extra payments."
+    ],
+    "statement": "https://themeparks.com.au/update/cyber-incident",
+    "sources": [
+      {
+        "title": "Guest information on the accesso ticketing incident",
+        "publisher": "Village Roadshow Theme Parks",
+        "url": "https://themeparks.com.au/update/cyber-incident",
+        "date": null,
+        "kind": "Company"
+      },
+      {
+        "title": "Village Roadshow confirms exposure of online ticket records",
+        "publisher": "Australasian Leisure Management",
+        "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+        "date": "2026-12-05",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T08:20:52Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "aliases": [
+      "VRTP",
+      "accesso"
+    ]
   },
   {
     "id": "monash-ivf-2026",

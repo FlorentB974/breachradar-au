@@ -28,6 +28,23 @@ test('filters combine and dates are inclusive', () => {
       ),
     ).toEqual([])
 })
+test('brand names find relevant reports without merging incidents or implying additional exposure', () => {
+  const reports = (q: string, extra = {}) =>
+    findIncidents(incidents, new URLSearchParams({ q, from: '2026-12-01', to: '2026-12-18', ...extra }))
+  for (const query of ['woolworth', 'Woolies', 'Everyday Rewards', 'everyday-rewards']) {
+    expect(reports(query).map((row) => row.id)).toEqual([
+      'woolworths-systems-2026',
+      'woolworths-customer-database-2026',
+    ])
+  }
+  expect(reports('everyday rewards', { exposure: 'Confirmed' })).toMatchObject([
+    { id: 'woolworths-customer-database-2026', affected: null },
+  ])
+  expect(reports('big w')).toMatchObject([{ id: 'woolworths-systems-2026', exposure: 'Unknown' }])
+  expect(reports('RipCurl').some((row) => row.organisation === 'KMD Brands')).toBe(true)
+  expect(reports('JB HiFi').some((row) => row.organisation === 'JB Hi-Fi')).toBe(true)
+  expect(reports('---')).toEqual([])
+})
 test('reported counts sort ahead of unknown population, without changing input', () => {
   const sorted = findIncidents(incidents, new URLSearchParams('sort=people'))
   expect(sorted.at(-1)?.affected).toBeNull()

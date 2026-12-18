@@ -5038,11 +5038,14 @@
       }
     ],
     "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-18"
-    }
+    },
+    "aliases": [
+      "ANMF"
+    ]
   },
   {
     "id": "adb-2026-decjuba",
@@ -5612,11 +5615,15 @@
       }
     ],
     "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-17"
-    }
+    },
+    "aliases": [
+      "Kathmandu",
+      "Rip Curl"
+    ]
   },
   {
     "id": "adb-2026-meaa",
@@ -5906,11 +5913,14 @@
       }
     ],
     "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "updatedAt": "2026-12-18T08:22:08.054Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-16"
-    }
+    },
+    "aliases": [
+      "ACNC"
+    ]
   },
   {
     "id": "adb-2026-austin-health",

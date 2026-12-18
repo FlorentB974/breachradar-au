@@ -38,7 +38,7 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
   return (
     <>
       <Heading title="Incident explorer">
-        Search {incidents.length} public incident reports by organisation and disclosure date.
+        Search {incidents.length} public reports by organisation, brand or disclosure date.
       </Heading>
       <section className="panel explorer">
         <div className="search-tools">
@@ -46,8 +46,8 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
             <Search size={18} />
             <input
               type="search"
-              aria-label="Search organisations"
-              placeholder="Search organisations"
+              aria-label="Search organisations and brands"
+              placeholder="Organisation or brand"
               {...control('q')}
             />
           </label>
@@ -136,6 +136,7 @@ export function Details({ id }: { id: string }) {
         <a href="#incidents">Browse all incidents</a>
       </Heading>
     )
+  const related = incidents.filter((r) => r.id !== row.id && r.organisation === row.organisation)
   const fields = [
     ['Incident type', row.type],
     ['Industry', row.industry],
@@ -248,6 +249,18 @@ export function Details({ id }: { id: string }) {
               </div>
             ))}
           </dl>
+          {related.length > 0 && (
+            <>
+              <h3>Other reports for {row.organisation}</h3>
+              {related.map((report) => (
+                <p key={report.id}>
+                  <a href={'#incident/' + report.id}>
+                    {displayDate(report.disclosed)} · {report.type}
+                  </a>
+                </p>
+              ))}
+            </>
+          )}
         </aside>
       </div>
     </>

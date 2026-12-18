@@ -55,6 +55,19 @@ function feed(kind, title = 'Notice') {
 }
 
 describe('collection safeguards', () => {
+  it('sends reports matching a known brand to review before publishing', async () => {
+    const existing = {
+      id: 'example',
+      organisation: 'Parent company',
+      aliases: ['Organisation New'],
+      sources: [],
+    }
+    const read = vi.fn()
+    const result = await reconcile(payload(row('new')), [existing], baseline, read, now)
+    expect(result.additions).toEqual([])
+    expect(result.pending).toMatchObject([{ id: '2025/new' }])
+    expect(read).not.toHaveBeenCalled()
+  })
   it('adds an eligible grade A report once with a verified direct regulator link and unknown exposure', async () => {
     const read = vi.fn().mockResolvedValue('<h1>ORGANISATION – New</h1>')
     const data = payload(row('new'), row('duplicate'), row('b', 'B'), row('c', 'C'))

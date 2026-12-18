@@ -2,6 +2,10 @@
 
 The [data commit history](https://github.com/FlorentB974/breachradar-au/commits/main/src/data) records changes and source updates.
 
+## 18 December 2026 · Woolworths Group
+
+The register originally covered only the [4 December customer database breach](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf) under `woolworths-customer-database-2026`. Woolworths identified a [second incident on 8 December](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf) and [confirmed the distinction on 14 December](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf). We added `woolworths-systems-2026` for that disruption. Additional personal data exposure remains unknown. The original database held about 14 million records, and the company had yet to establish how many people were affected. Neither report assigns a headcount.
+
 ## 18 December 2026 · Initial register review
 
 The [upstream data dictionary](https://ausdatabreaches.com/data/) uses the first day when only the month or year is known. We reduced the precision of 35 imported occurrence dates accordingly. Public report dates below use dated publications instead of first-day placeholders. The report date can be later than the original notice. Newly collected first-day disclosure dates require review.

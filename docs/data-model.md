@@ -10,6 +10,7 @@ The register concatenates `history.json` (curated disclosures through 2024), `re
 | --- | --- |
 | id | Stable, unique lower-case slug. The incident link is `#incident/<id>`. |
 | organisation, website, industry, country | Organisation or group, optional official HTTPS site, sector and country if supported. Australian relevance does not establish domicile. |
+| aliases | Optional alternative names, abbreviations and brands relevant to this specific report. Search ignores case, spaces and punctuation. An alias helps find the report without creating another incident or implying every customer of a brand was affected. |
 | state, states | Optional single jurisdiction and optional list of specifically reported Australian jurisdictions. Each specified state gets a map count. National and unspecified records contribute to totals only. |
 | type | Primary mechanism where identified, otherwise an event classification. The schema lists supported categories. |
 | incidentDate, discovered, disclosed | Occurrence, discovery and documented public disclosure or report. Only the report date is required. Use YYYY-MM-DD for precise days. For adapted occurrence dates, retain YYYY-MM or YYYY when upstream first-day placeholders make precision uncertain. Unknown dates stay null. Require a dated report before publishing an ambiguous disclosure day. |

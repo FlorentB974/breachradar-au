@@ -8,11 +8,19 @@ const messages = {
   invalid: 'Enter a full email address such as name@example.com.',
   unavailable: 'We couldn’t reach XposedOrNot. Try again later or check directly with the service.',
   unexpected: 'XposedOrNot returned a response we couldn’t verify. No conclusion is available.',
-  none: 'No public matches were found in the queried XposedOrNot dataset. Protected, recent or unknown breaches may be missing. This result does not guarantee your information is safe.',
+  none: 'No public matches were found for this address in XposedOrNot’s dataset. This does not guarantee your information is safe.',
   timeout: 'The check timed out. Try again later or use XposedOrNot directly.',
   restricted:
     'This result may require verification. Check directly with XposedOrNot to verify your identity.',
   aborted: 'The check was cancelled.',
+}
+function RegisterLink() {
+  return (
+    <p>
+      Recent Australian breaches may be missing from this email check.{' '}
+      <a href="#incidents">Search Australian reports by organisation</a> for official notices and advice.
+    </p>
+  )
 }
 function Results({ result }: { result: ExposureResult }) {
   if (result.status !== 'found')
@@ -25,6 +33,7 @@ function Results({ result }: { result: ExposureResult }) {
               ' seconds before trying again.'
             : messages[result.status]}
         </p>
+        {result.status === 'none' && <RegisterLink />}
         {result.status !== 'invalid' && <External href={service}>Check directly with XposedOrNot</External>}
       </div>
     )
@@ -59,6 +68,7 @@ function Results({ result }: { result: ExposureResult }) {
       <a className="text-link" href="#guide">
         Recovery steps by data type <ArrowRight size={16} />
       </a>
+      <RegisterLink />
       <h3>Exposure timeline</h3>
       {breaches
         .toSorted((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
@@ -127,7 +137,7 @@ export function Checker({ homepage = false }: { homepage?: boolean }) {
             <ShieldCheck size={45} strokeWidth={1.8} />
           </div>
           <h1>Has your email appeared in a data breach?</h1>
-          <p>Enter your email address to check known breaches in Australia and worldwide.</p>
+          <p>Enter your email address to check for matches in XposedOrNot’s global breach database.</p>
         </>
       ) : (
         <>

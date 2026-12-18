@@ -184,9 +184,9 @@ export function eligible(x, records) {
     x.incidentType !== 'unknown' &&
     !records.some(
       (r) =>
-        key(r.organisation).includes(key(x.organisation)) ||
-        key(x.organisation).includes(key(r.organisation)) ||
-        r.sources.some((s) => x.sources.includes(s.url)),
+        [r.organisation, ...(r.aliases ?? [])].some(
+          (name) => key(name).includes(key(x.organisation)) || key(x.organisation).includes(key(name)),
+        ) || r.sources.some((s) => x.sources.includes(s.url)),
     )
   )
 }

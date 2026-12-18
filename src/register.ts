@@ -7,6 +7,7 @@ export type Source = { title: string; publisher: string; url: string; date: stri
 export type Incident = {
   id: string
   organisation: string
+  aliases?: string[]
   website: string | null
   industry: string
   country: string | null
@@ -103,12 +104,20 @@ export function tally(items: string[]) {
   return [...counts].sort(([a, x], [b, y]) => y - x || a.localeCompare(b))
 }
 export const explore = (key: string, value: string) => '#incidents?' + new URLSearchParams({ [key]: value })
+function searchKey(name: string) {
+  return name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+}
 export function findIncidents(rows: Incident[], query: URLSearchParams) {
   const get = (key: string) => query.get(key) ?? ''
   const match = (key: string, value: string) => !get(key) || get(key) === value
+  const term = get('q').trim()
+  const key = searchKey(term)
+  if (term && !key) return []
   const list = rows.filter(
     (r) =>
-      r.organisation.toLowerCase().includes(get('q').trim().toLowerCase()) &&
+      (!key ||
+        searchKey(r.organisation).includes(key) ||
+        r.aliases?.some((name) => searchKey(name).includes(key))) &&
       match('industry', r.industry) &&
       match('type', r.type) &&
       match('verification', r.verification) &&

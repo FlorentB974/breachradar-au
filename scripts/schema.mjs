@@ -69,7 +69,12 @@ const record = {
   updatedAt: timestamp,
 }
 export const incidentSchema = object(
-  { ...record, states: array(state), credit: object({ grade: anyOf('A', 'B'), reviewed: date }) },
+  {
+    ...record,
+    aliases: array(string, 1),
+    states: array(state),
+    credit: object({ grade: anyOf('A', 'B'), reviewed: date }),
+  },
   Object.keys(record),
 )
 const status = object({
