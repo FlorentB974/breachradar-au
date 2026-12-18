@@ -12,7 +12,7 @@ import {
 } from 'recharts'
 import { ArrowRight, MapPin } from 'lucide-react'
 import { outlines } from './states'
-import { incidents, regions, explore, tally, series, isoToday, number } from './register'
+import { incidents, groupedCount, regions, explore, tally, series, isoToday, number } from './register'
 import { External, Heading } from './ui'
 import oaic from './data/oaic.json'
 
@@ -33,7 +33,7 @@ export function StateMap() {
   return (
     <section className="panel map-panel">
       <div className="panel-head">
-        <h2>Incidents by state</h2>
+        <h2>Reports by state</h2>
         <MapPin size={18} aria-hidden />
       </div>
       <div className="map-stage">
@@ -83,7 +83,7 @@ export function StateMap() {
             key={state}
             href={explore('state', state)}
             className="pin"
-            aria-label={state + ', ' + (counts.get(state) ?? 0) + ' tracked incidents'}
+            aria-label={state + ', ' + (counts.get(state) ?? 0) + ' reports'}
             onFocus={() => setSelected(state)}
             onBlur={() => setSelected('')}
             onMouseEnter={() => setSelected(state)}
@@ -95,7 +95,7 @@ export function StateMap() {
           </a>
         ))}
       </div>
-      <p className="map-caption">{total} incidents specify a state or territory</p>
+      <p className="map-caption">{total} reports name one or more states or territories</p>
     </section>
   )
 }
@@ -112,13 +112,13 @@ export function Activity({ stats = false }: { stats?: boolean }) {
   const [visible, setVisible] = useState([true, true])
   const points = series(incidents, range, isoToday())
   const curves = [
-    { key: 'total', name: 'All incidents', color: 'var(--blue)' },
-    { key: 'confirmed', name: 'Confirmed breaches', color: 'var(--teal)' },
+    { key: 'total', name: 'All incidents reported', color: 'var(--blue)' },
+    { key: 'confirmed', name: 'Confirmed exposure', color: 'var(--teal)' },
   ]
   return (
     <section className="panel activity">
       <div className="panel-head">
-        <h2>Incident activity</h2>
+        <h2>Incident reports</h2>
         <div className="segments" aria-label="Chart period" role="group">
           {[6, 12, 0].map((n) => (
             <button key={n} aria-pressed={n === range} onClick={() => setRange(n)}>
@@ -198,8 +198,8 @@ export function Activity({ stats = false }: { stats?: boolean }) {
             <thead>
               <tr>
                 <th>Reported</th>
-                <th>All incidents</th>
-                <th>Confirmed breaches</th>
+                <th>All reports</th>
+                <th>Confirmed exposure</th>
               </tr>
             </thead>
             <tbody>
@@ -223,24 +223,11 @@ export function Ranking({
   full = false,
 }: {
   title: string
-  field: 'industry' | 'type' | 'data' | 'affected'
+  field: 'industry' | 'type' | 'data'
   full?: boolean
 }) {
   const [all, setAll] = useState(false)
-  const counts: [string, number, string][] =
-    field === 'affected'
-      ? incidents
-          .filter((r) => r.affected != null)
-          .map(
-            (r) =>
-              [
-                r.organisation + ' · ' + r.disclosed.slice(0, 4),
-                r.affected as number,
-                '#incident/' + r.id,
-              ] as [string, number, string],
-          )
-          .sort((a, b) => b[1] - a[1])
-      : tally(incidents.flatMap((x) => x[field])).map(([k, n]) => [k, n, explore(field, k)])
+  const counts = tally(incidents.flatMap((x) => x[field]))
   return (
     <section className="panel ranking">
       <div className="panel-head">
@@ -251,8 +238,11 @@ export function Ranking({
           </a>
         )}
       </div>
-      {counts.slice(0, all ? undefined : full ? 8 : 5).map(([name, n, href]) => (
-        <a className="rank" key={href} href={href}>
+      {field === 'data' && (
+        <p className="note mt-3">A report can mention several data types. Exposure may vary by person.</p>
+      )}
+      {counts.slice(0, all ? undefined : full ? 8 : 5).map(([name, n]) => (
+        <a className="rank" key={name} href={explore(field, name)}>
           <span>{name}</span>
           <b>{number(n)}</b>
           <i>
@@ -268,38 +258,80 @@ export function Ranking({
     </section>
   )
 }
+function Population() {
+  const [scope, setScope] = useState<'affected' | 'australians'>('affected')
+  const [all, setAll] = useState(false)
+  const estimates = incidents
+    .flatMap((row) => {
+      const people = row[scope]
+      return people == null ? [] : [{ row, people }]
+    })
+    .sort((a, b) => b.people - a.people)
+  return (
+    <section className="panel">
+      <h2>People affected per report</h2>
+      <div className="segments mt-3" role="group" aria-label="Population estimates">
+        {(['affected', 'australians'] as const).map((key) => (
+          <button
+            key={key}
+            aria-pressed={key === scope}
+            onClick={() => {
+              setScope(key)
+              setAll(false)
+            }}
+          >
+            {key === 'affected' ? 'Report totals' : 'Australians'}
+          </button>
+        ))}
+      </div>
+      <p className="note mt-3" aria-live="polite">
+        {estimates.length} of {incidents.length} reports give an estimate{' '}
+        {scope === 'affected'
+          ? 'of people affected, including people overseas where reported.'
+          : 'specifically for Australians.'}{' '}
+        The same person can appear in several reports.
+      </p>
+      {estimates.slice(0, all ? undefined : 8).map(({ row, people }) => (
+        <a key={row.id} className="rank" href={'#incident/' + row.id}>
+          <span>
+            {row.organisation} · {row.disclosed.slice(0, 4)}
+          </span>
+          <b>{number(people)}</b>
+        </a>
+      ))}
+      {estimates.length > 8 && (
+        <button className="text-link mt-5" aria-expanded={all} onClick={() => setAll(!all)}>
+          {all ? 'Show fewer' : 'Show all (' + estimates.length + ')'}
+        </button>
+      )}
+      <p className="note mt-3">
+        In the <a href={explore('event', 'simpology-2026')}>Simpology reports</a>, AMP Bank’s estimate covers
+        its own home loan customers. The total across lenders is unknown.
+      </p>
+    </section>
+  )
+}
 export function Statistics() {
   return (
     <>
       <Heading title="Statistics & trends">
-        Public disclosures by reporting date. The current period is incomplete.
+        <strong>{number(incidents.length)} public reports</strong> cover {number(groupedCount(incidents))}{' '}
+        events after grouping known links. One event can affect several organisations. Reports include
+        accidents and service disruptions, so neither figure measures the number of attacks.{' '}
+        <a href="#quality">Data quality</a>
       </Heading>
       <Activity stats />
       <p className="note mt-3">
-        Coverage varies over time. A rise in entries can reflect more public reporting or broader source
-        coverage. Zero means no matching entries in this register.
+        Charts count reports by disclosure date. Confirmed exposure means evidence of access to, loss of or
+        disclosure of personal data. The current period is incomplete. Coverage varies over time and zero
+        means we found no matching reports.
       </p>
       <div className="stats-grid mt-5">
-        {(['industry', 'type', 'data', 'affected'] as const).map((field, i) => (
-          <Ranking
-            key={field}
-            full
-            field={field}
-            title={
-              [
-                'Industries',
-                'Incident categories',
-                'Potentially exposed information',
-                'Reported people affected',
-              ][i]
-            }
-          />
-        ))}
+        <Ranking full field="industry" title="Reports by industry" />
+        <Ranking full field="type" title="Reports by incident type" />
+        <Ranking full field="data" title="Reports by data type" />
+        <Population />
       </div>
-      <p className="note mt-3">
-        An incident may involve multiple data types. Population estimates include international figures where
-        reported. Unknown counts are omitted and individuals may overlap.
-      </p>
       <section className="panel oaic mt-7">
         <h2>OAIC breach notifications</h2>
         <p>

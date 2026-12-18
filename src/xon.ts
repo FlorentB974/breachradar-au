@@ -7,6 +7,7 @@ export interface Breach {
   passwords: boolean
   passwordRisk: string | null
   australian: boolean
+  unverified?: boolean
   url: string | null
 }
 
@@ -116,6 +117,7 @@ function publicBreach(row: Record<string, unknown>, name: string): Breach {
     passwords: passwordRisk !== null || dataTypes.some((type) => /\bpasswords?\b/i.test(type)),
     passwordRisk,
     australian: domain?.endsWith('.au') ?? false,
+    ...(row.verified != null && row.verified !== true && row.verified !== 'Yes' ? { unverified: true } : {}),
     // Never follow arbitrary API-supplied references or fetch third-party logos.
     url: /^[a-z0-9][a-z0-9._-]*$/i.test(name) ? `https://xposedornot.com/breach/${name}` : null,
   }

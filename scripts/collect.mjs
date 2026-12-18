@@ -11,8 +11,8 @@ import {
   eligible,
   fingerprint,
   idFor,
-  regulator,
 } from './catalogue.mjs'
+import { sourceKind, supportsNotice } from './evidence.mjs'
 import { validate, validateRegister } from './schema.mjs'
 
 const agent = 'BreachRadarAU/1.0'
@@ -130,24 +130,6 @@ export function oaicHash(payload) {
   return fingerprint([data.id, data.license_id, data.metadata_modified, resources])
 }
 
-// Only simple article paths on exact approved regulator hosts can trigger a request.
-function directSource(url) {
-  return (
-    typeof url === 'string' &&
-    regulator(url) &&
-    /^https:\/\/[a-z.]+\/[a-z0-9-]+\/[a-z0-9_-]+(?:\/[a-z0-9_-]+)*(?:\.pdf)?\/?$/i.test(url)
-  )
-}
-
-function mentionsOrganisation(document, organisation) {
-  const key = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
-  const text = document
-    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<[^<>]*>/g, ' ')
-    .replace(/&(?:nbsp|amp|apos|quot|#39);/gi, ' ')
-  return !!key(organisation) && key(text).includes(key(organisation))
-}
-
 export async function reconcile(payload, records, baseline, read, now, preview = false) {
   const incoming = checkCatalogue(payload)
   const known = new Set(records.map((r) => r.id))
@@ -156,6 +138,7 @@ export async function reconcile(payload, records, baseline, read, now, preview =
   const additions = []
   const accepted = {}
   let checks = 0
+  let failed = 0
   for (const item of incoming) {
     const { id } = item
     if (typeof id !== 'string' || id.length > 180) throw new Error('Unexpected catalogue ID')
@@ -171,19 +154,46 @@ export async function reconcile(payload, records, baseline, read, now, preview =
       typeof item.organisation === 'string' &&
       eligible(item, [...records, ...additions])
     ) {
-      const url = item.sources.find(directSource)
+      const url = item.sources.find((url) => {
+        const kind = sourceKind(url, item.organisation)
+        return item.incidentType === 'third_party' ? kind === 'Company' : kind
+      })
       if (url) {
         checks++
         try {
-          const record = convert(item, 'Unknown', [url], now)
+          // Publish the minimum verified facts. Exposure, dates of occurrence and impact need review.
+          const kind = sourceKind(url, item.organisation)
+          const record = convert(
+            {
+              ...item,
+              occurred: null,
+              affectedBest: null,
+              dataTypes: [],
+              status: 'unknown',
+              incidentType: 'unknown',
+            },
+            'Unknown',
+            [url],
+            now,
+          )
+          record.sources[0].kind = kind
+          record.sources[0].title = 'Primary incident notice'
+          record.sources[1].title = 'Aus Data Breaches catalogue entry'
+          record.needsImpactReview = true
+          if (kind === 'Company') record.statement = url
+          record.summary =
+            'A public notice reports a cyber incident involving ' +
+            record.organisation +
+            '. The extent of personal information exposure has yet to be verified.'
           validate('incident', record)
-          if (!mentionsOrganisation(await read(url), record.organisation))
-            throw new Error('Unrelated regulator page')
+          if (!supportsNotice(await read(url), item)) throw new Error('Evidence requires review')
+          if (item.incidentType === 'third_party') record.type = 'Supply chain'
           additions.push(record)
           accepted[id] = hash
           continue
         } catch {
-          console.warn('Regulator evidence requires review for ' + id)
+          failed++
+          console.warn('Primary evidence requires review for ' + id)
         }
       }
     }
@@ -193,7 +203,12 @@ export async function reconcile(payload, records, baseline, read, now, preview =
     if (id !== 'oaic' && !seen.has(id)) pending.push({ id, reason: 'missing' })
   }
   if (additions.length) validateRegister([...records, ...additions])
-  return { additions, accepted, pending }
+  return {
+    additions,
+    accepted,
+    pending,
+    metrics: { entries: incoming.length, checked: checks, failed, published: additions.length },
+  }
 }
 
 export async function collect({
@@ -209,6 +224,7 @@ export async function collect({
   const pending = []
   let additions = []
   let accepted = {}
+  let metrics = null
   let complete = true
   for (const [name, url] of sources) {
     const checked = new Date().toISOString()
@@ -222,6 +238,7 @@ export async function collect({
     try {
       if (url === catalogue) {
         const result = await reconcile(JSON.parse(await read(url)), records, baseline, read, checked, preview)
+        metrics = result.metrics
         additions = result.additions
         accepted = result.accepted
         pending.push(...result.pending)
@@ -250,7 +267,7 @@ export async function collect({
   validate('alerts', alerts)
   validate('collection', collection)
   const review = { complete, pending: pending.sort((a, b) => a.id.localeCompare(b.id)) }
-  return { alerts, collection, additions, accepted, review }
+  return { alerts, collection, additions, accepted, review, metrics }
 }
 
 if (import.meta.main) {
@@ -267,19 +284,37 @@ if (import.meta.main) {
     ...current,
   ]
   validateRegister(records)
-  const { alerts, collection, additions, accepted, review } = await collect({
+  const read = createReader()
+  const core = await collect({
+    read,
     records,
     baseline,
     alerts: optional('alerts'),
     previous: optional('collection'),
     preview,
   })
+  const { alerts, collection, additions, accepted } = core
+  const { monitor } = await import('./monitor.mjs')
+  const previous = existsSync('scripts/monitor.json') ? load('scripts/monitor.json') : undefined
+  const { state, review, quality, status } = await monitor({
+    core,
+    records: [...additions, ...records],
+    previous,
+    checks: optional('collection'),
+    read,
+  })
+  if (!preview) {
+    save('scripts/monitor.json', state)
+    save(path('quality'), quality)
+  }
   if (additions.length) {
     save(path('catalogue'), [...additions, ...current])
     save('scripts/fingerprints.json', { ...baseline, ...accepted })
   }
-  save(path('alerts'), alerts)
-  save(path('collection'), collection)
+  if (!preview) {
+    save(path('alerts'), alerts)
+    save(path('collection'), [...collection, ...status])
+  }
   save('.review.json', review)
   console.log(
     alerts.length,

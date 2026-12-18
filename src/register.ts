@@ -2,6 +2,7 @@ import history from './data/history.json'
 import recent from './data/recent.json'
 import catalogue from './data/catalogue.json'
 import collection from './data/collection.json'
+import events from './data/events.json'
 
 export type Source = { title: string; publisher: string; url: string; date: string | null; kind: string }
 export type Incident = {
@@ -30,12 +31,32 @@ export type Incident = {
   verifiedAt: string
   updatedAt: string
   credit?: { grade: string; reviewed: string }
+  needsImpactReview?: boolean
 }
 export const repo = 'https://github.com/FlorentB974/breachradar-au'
 export const ausData = 'https://ausdatabreaches.com/data/'
 export const incidents: Incident[] = [...recent, ...history, ...catalogue].sort((a, b) =>
   b.disclosed.localeCompare(a.disclosed),
 )
+export const sharedEvents = events
+const eventIndex = new Map(events.flatMap((event) => event.reports.map((id) => [id, event] as const)))
+export const eventFor = (row: Incident) => eventIndex.get(row.id)
+export const groupedCount = (rows: Incident[]) => new Set(rows.map((row) => eventFor(row)?.id ?? row.id)).size
+export const sensitiveSearch = (value: string) => /@|%(?:25)*40|＠/.test(value)
+
+// Remove even a hand-pasted address from the current history entry before rendering a shared filter.
+export function cleanRoute(hash: string) {
+  if (!hash.startsWith('#incidents?')) return hash
+  const params = new URLSearchParams(hash.slice(hash.indexOf('?') + 1))
+  let dirty = false
+  for (const [key, value] of [...params]) {
+    if (sensitiveSearch(key) || sensitiveSearch(value)) {
+      params.delete(key)
+      dirty = true
+    }
+  }
+  return dirty ? '#incidents' + (params.size ? '?' + params : '') : hash
+}
 export const checks = collection as {
   name: string
   url: string
@@ -44,6 +65,11 @@ export const checks = collection as {
   error: string | null
 }[]
 export const updated = checks.find((s) => s.url.includes('breaches.json'))?.success
+export function overdue(timestamp: string | null | undefined, hours = 12, now = Date.now()) {
+  return (
+    !timestamp || !Number.isFinite(Date.parse(timestamp)) || now - Date.parse(timestamp) > hours * 3600000
+  )
+}
 export const states = ['ACT', 'NSW', 'NT', 'QLD', 'SA', 'TAS', 'VIC', 'WA']
 export const regions = (r: Incident) => (r.states?.length ? r.states : r.state ? [r.state] : [])
 export const number = (n: number | null) => (n == null ? 'Not reported' : n.toLocaleString('en-AU'))
@@ -113,11 +139,14 @@ export function findIncidents(rows: Incident[], query: URLSearchParams) {
   const term = get('q').trim()
   const key = searchKey(term)
   if (term && !key) return []
-  const list = rows.filter(
-    (r) =>
+  const list = rows.filter((r) => {
+    const event = eventFor(r)
+    return (
+      match('event', event?.id ?? '') &&
       (!key ||
-        searchKey(r.organisation).includes(key) ||
-        r.aliases?.some((name) => searchKey(name).includes(key))) &&
+        [r.organisation, ...(r.aliases ?? []), ...(event ? [event.supplier, event.service] : [])].some(
+          (name) => searchKey(name).includes(key),
+        )) &&
       match('industry', r.industry) &&
       match('type', r.type) &&
       match('verification', r.verification) &&
@@ -125,8 +154,9 @@ export function findIncidents(rows: Incident[], query: URLSearchParams) {
       (!get('state') || regions(r).includes(get('state'))) &&
       (!get('data') || r.data.includes(get('data'))) &&
       r.disclosed >= get('from') &&
-      (!get('to') || r.disclosed <= get('to')),
-  )
+      (!get('to') || r.disclosed <= get('to'))
+    )
+  })
   switch (get('sort')) {
     case 'oldest':
       return list.sort((a, b) => a.disclosed.localeCompare(b.disclosed))

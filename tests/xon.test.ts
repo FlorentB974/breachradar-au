@@ -41,6 +41,23 @@ afterEach(() => {
 })
 
 describe('public email checks', () => {
+  it('flags explicitly unverified entries without inferring any Australian location from the name', async () => {
+    fetchMock.mockResolvedValue(
+      Response.json(
+        matches({
+          breach: 'ExampleAustralia',
+          verified: 'No',
+          searchable: 'Yes',
+          domain: 'example.invalid',
+        }),
+      ),
+    )
+    expect(await xon.checkExposure(address)).toMatchObject({
+      status: 'found',
+      breaches: [{ unverified: true, australian: false }],
+    })
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+  })
   it('rejects malformed addresses locally', async () => {
     const invalid = [
       '',

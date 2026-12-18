@@ -2,29 +2,71 @@
   {
     "name": "Aus Data Breaches",
     "url": "https://ausdatabreaches.com/data/breaches.json",
-    "checked": "2026-12-18T07:48:11.692Z",
-    "success": "2026-12-18T07:48:11.692Z",
+    "checked": "2026-12-18T08:49:25.894Z",
+    "success": "2026-12-18T08:49:25.894Z",
     "error": null
   },
   {
     "name": "OAIC dataset metadata",
     "url": "https://data.gov.au/data/api/3/action/package_show?id=notifiable-data-breaches-ndb-scheme",
-    "checked": "2026-12-18T07:48:12.326Z",
-    "success": "2026-12-18T07:48:12.326Z",
+    "checked": "2026-12-18T08:49:26.543Z",
+    "success": "2026-12-18T08:49:26.543Z",
     "error": null
   },
   {
     "name": "ACSC alerts",
     "url": "https://www.cyber.gov.au/rss/alerts",
-    "checked": "2026-12-18T07:48:12.984Z",
-    "success": "2026-12-18T07:48:12.984Z",
+    "checked": "2026-12-18T08:49:27.343Z",
+    "success": "2026-12-18T08:49:27.343Z",
     "error": null
   },
   {
     "name": "ACSC advisories",
     "url": "https://www.cyber.gov.au/rss/advisories",
-    "checked": "2026-12-18T07:48:13.615Z",
-    "success": "2026-12-18T07:48:13.615Z",
+    "checked": "2026-12-18T08:49:27.972Z",
+    "success": "2026-12-18T08:49:27.972Z",
+    "error": null
+  },
+  {
+    "name": "Alliance Aviation ASX announcements",
+    "url": "https://www.allianceairlines.com.au/investor-centre/investor-centre",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
+    "error": null
+  },
+  {
+    "name": "Qantas newsroom",
+    "url": "https://news.qantas.com/sitemap.xml",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
+    "error": null
+  },
+  {
+    "name": "NSW Information and Privacy Commission statements",
+    "url": "https://www.ipc.nsw.gov.au/sitemap.xml",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
+    "error": null
+  },
+  {
+    "name": "Attorney-General’s Department publications",
+    "url": "https://www.ag.gov.au/sitemap.xml",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
+    "error": null
+  },
+  {
+    "name": "iTnews Security",
+    "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
+    "error": null
+  },
+  {
+    "name": "SmartCompany Technology",
+    "url": "https://www.smartcompany.com.au/information-technology/feed/",
+    "checked": "2026-12-18T08:49:28.504Z",
+    "success": "2026-12-18T08:49:28.504Z",
     "error": null
   }
 ]

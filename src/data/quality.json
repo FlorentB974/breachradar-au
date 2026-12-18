@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-18T08:49:28.504Z",
+  "catalogue": {
+    "entries": 329,
+    "checked": 0,
+    "failed": 0,
+    "published": 0
+  },
+  "queue": {
+    "catalogue": 9,
+    "discovery": 2,
+    "followup": 0,
+    "impact": 0,
+    "metadata": 0
+  },
+  "watches": {
+    "monitored": 36,
+    "checked": 8,
+    "failed": 0
+  },
+  "feeds": [
+    {
+      "url": "https://www.allianceairlines.com.au/investor-centre/investor-centre",
+      "kind": "ASX",
+      "matched": 1,
+      "pending": 0
+    },
+    {
+      "url": "https://news.qantas.com/sitemap.xml",
+      "kind": "Company",
+      "matched": 5,
+      "pending": 0
+    },
+    {
+      "url": "https://www.ipc.nsw.gov.au/sitemap.xml",
+      "kind": "Government",
+      "matched": 14,
+      "pending": 1
+    },
+    {
+      "url": "https://www.ag.gov.au/sitemap.xml",
+      "kind": "Government",
+      "matched": 1,
+      "pending": 0
+    },
+    {
+      "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+      "kind": "Media",
+      "matched": 8,
+      "pending": 1
+    },
+    {
+      "url": "https://www.smartcompany.com.au/information-technology/feed/",
+      "kind": "Media",
+      "matched": 6,
+      "pending": 0
+    }
+  ]
+}

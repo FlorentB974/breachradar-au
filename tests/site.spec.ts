@@ -108,6 +108,62 @@ test('a public register search stays separate from a personal email check', asyn
   expect(page.url()).not.toContain('example')
   expect(calls).toBe(1)
 })
+test('organisation filters reject pasted and encoded email addresses without a provider request', async ({
+  page,
+}) => {
+  const calls: string[] = []
+  await page.route('https://api.xposedornot.com/**', async (route) => {
+    calls.push(route.request().url())
+    await route.abort()
+  })
+  await page.goto('./#incidents?state=VIC&q=private%40example.invalid')
+  await expect(page).toHaveURL(/#incidents\?state=VIC$/)
+  const input = page.getByLabel('Search organisations')
+  const before = await page.context().storageState()
+  await input.fill('private@example.invalid')
+  await expect(input).toHaveValue('')
+  await expect(page.getByRole('alert')).toContainText('email checker')
+  await expect(page).toHaveURL(/#incidents\?state=VIC$/)
+  expect(await page.context().storageState()).toEqual(before)
+  expect(calls).toEqual([])
+})
+test('data quality links to reviewed listings and related supplier reports', async ({ page }) => {
+  const queue = JSON.parse(readFileSync('src/data/quality.json', 'utf8')).queue as Record<string, number>
+  const coverage = JSON.parse(readFileSync('src/data/coverage.json', 'utf8'))
+  const groups = JSON.parse(readFileSync('src/data/events.json', 'utf8')) as {
+    supplier: string
+    reports: string[]
+  }[]
+  const linkedCount = (supplier: string) => groups.find((g) => g.supplier === supplier)!.reports.length
+  await page.goto('./#quality')
+  await expect(page.getByText(/items? awaiting review/)).toContainText(
+    String(Object.values(queue).reduce((a, b) => a + b, 0)),
+  )
+  await expect(page.getByRole('heading', { name: 'Source freshness' })).toBeVisible()
+  await page.getByRole('link', { name: /Searchable listing/ }).click()
+  const listed = coverage.unavailable ? 0 : coverage.listed.length
+  await expect(page.getByRole('status')).toContainText(listed + ' matching')
+  if (listed) {
+    await page.locator('a.table-row').first().click()
+    await expect(page.getByText(/listed this incident for public search/)).toBeVisible()
+  }
+  await page.goto('./#quality')
+  await page.getByRole('link', { name: /Yotpo/ }).click()
+  await expect(page.getByRole('status')).toContainText(
+    linkedCount('Yotpo') + ' matching reports · 1 after grouping',
+  )
+  await page.getByRole('button', { name: 'Reset filters' }).click()
+  await page.getByLabel('Search organisations').fill('Loanapp')
+  await expect(page.getByRole('status')).toContainText(linkedCount('Simpology') + ' matching reports')
+  await page.locator('a[href="#incident/amp-bank-simpology-2026"]').click()
+  await page.getByRole('link', { name: /reports linked to Simpology/ }).click()
+  await expect(page.getByLabel('Shared event')).toHaveValue('simpology-2026')
+  await page.goto('./#statistics')
+  await page.getByRole('button', { name: 'Australians', exact: true }).click()
+  await expect(page.getByText(/specifically for Australians/)).toContainText(
+    incidents.filter((i) => i.australians !== null).length + ' of ' + incidents.length,
+  )
+})
 test('overview, interactive chart and geographic filters', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))
@@ -243,6 +299,7 @@ test('routes fit viewport and pass automated WCAG checks', async ({ page, isMobi
     'incident/qantas-2025',
     'check',
     'statistics',
+    'quality',
     'guide',
     'alerts',
     'sources',

@@ -1,5 +1,37 @@
 import { expect, test } from 'vitest'
-import { findIncidents, incidents, isoToday, startDate, series, regions } from '../src/register'
+import {
+  findIncidents,
+  incidents,
+  isoToday,
+  startDate,
+  series,
+  regions,
+  cleanRoute,
+  overdue,
+  groupedCount,
+} from '../src/register'
+test('shared links remove email-like keys and values, including repeat and encoded fields', () => {
+  for (const unsafe of ['a@b.invalid', 'a%40b.invalid', 'a%2540b.invalid', 'a＠b.invalid']) {
+    expect(cleanRoute('#incidents?q=keep&q=' + unsafe + '&type=Other&' + unsafe + '=value')).toBe(
+      '#incidents?type=Other',
+    )
+  }
+  expect(cleanRoute('#incidents?q=Qantas')).toBe('#incidents?q=Qantas')
+})
+test('supplier lookup retains separate reports and distinct events', () => {
+  const group = findIncidents(incidents, new URLSearchParams({ q: 'Yotpo' }))
+  expect(groupedCount(group)).toBe(1)
+  expect(group.length).toBeGreaterThan(1)
+  expect(
+    groupedCount(findIncidents(incidents, new URLSearchParams({ q: 'Woolworths' }))),
+  ).toBeGreaterThanOrEqual(2)
+})
+test('freshness flags overdue and missing snapshots', () => {
+  const date = '2026-12-12T10:00:00Z'
+  expect(overdue(date, 12, Date.parse(date) + 11 * 3600000)).toBe(false)
+  expect(overdue(date, 12, Date.parse(date) + 13 * 3600000)).toBe(true)
+  expect(overdue(null)).toBe(true)
+})
 test('Sydney date boundaries include leap years and the current day', () => {
   expect(isoToday(new Date('2026-01-01T13:30:00Z'))).toBe('2026-01-02')
   expect(startDate('2024-02-29', 'year')).toBe('2023-03-01')

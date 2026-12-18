@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { BellRing, ArrowUpRight, ChevronDown } from 'lucide-react'
 import { Heading, External } from './ui'
 import { checks, repo, ausData, displayDate, incidents } from './register'
+import { checkedAt } from './coverage'
 import alerts from './data/alerts.json'
 import { guide } from './guide'
 export function Alerts() {
@@ -91,15 +92,25 @@ export function Privacy() {
           for security. We run no analytics, advertising, tracking pixels or visitor database. Your colour
           preference is the only setting we store locally.
         </p>
+        <h3>Organisation searches</h3>
         <p>
-          Only when you submit the form does your browser send the full email address to XposedOrNot over
-          HTTPS in a request URL. The provider and its infrastructure receive that address and your IP. This
-          is not an anonymous search. Only check an address you own.
+          The <a href="#incidents">incident explorer</a> filters public reports on your device. Search terms
+          and filters appear in the page address so you can share a search. They may remain in browser
+          history. We reject searches containing @ and strip filters containing @ from shared links when you
+          open them. Keep personal information out of this search.
+        </p>
+        <h3>Email checks</h3>
+        <p>
+          Only check an address you own. When you submit a valid address to the{' '}
+          <a href="#check">email checker</a>, your browser sends the full address directly to XposedOrNot in
+          an HTTPS request URL. The provider and its infrastructure receive your email and IP address. Your
+          email stays out of the page address and the public register.
         </p>
         <p>
           BreachRadar does not log or save addresses or results. The app asks the browser to bypass caching.
           The provider controls upstream caching and retention. Results stay in this page’s memory until
           cleared or you leave it. Network inspection tools, extensions and managed devices may see requests.
+          Our scheduled checks of public sources and catalogue listings use no visitor input.
         </p>
         <p>
           <External href="https://xposedornot.com/privacy">XposedOrNot privacy</External> ·{' '}
@@ -135,9 +146,10 @@ export function Sources() {
             all attacks or everyone affected in Australia.
           </p>
           <p>
-            One entry represents one incident at an organisation or group. We merge duplicate reporting.
-            Several organisations may disclose impacts from the same supplier, each with its own response.
-            Separate events at one organisation can appear more than once.
+            We combine coverage of the same event at one organisation into a single report. Several
+            organisations can disclose different impacts from the same supplier incident. We retain each
+            report and link them when the evidence supports a shared event.{' '}
+            <a href="#statistics">Statistics</a> show how grouping those reports changes the count.
           </p>
           <h3>How we check reports</h3>
           <p>
@@ -166,19 +178,18 @@ export function Sources() {
             check, with the upstream review date listed separately.
           </p>
           <p>
-            The map counts an incident in each specifically identified jurisdiction. National and unspecified
-            cases have no pin. We omit missing population estimates, account counts and file counts from
-            comparisons. A person can appear in several incidents.
+            The map counts a report once in each named state or territory. National and unspecified cases have
+            no pin. We show estimates of people separately for all locations and for Australians. We exclude
+            unknown figures and counts of accounts, files or records. We never add estimates across reports
+            because the same person may appear in several.
           </p>
           <p>
             Official{' '}
             <External href="https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breach-statistics-dashboard">
               OAIC statistics
             </External>{' '}
-            are a separate series of notifications. See <a href="#statistics">statistics</a> for the
-            publication behind each period. Email checks use{' '}
-            <External href="https://xposedornot.com/api_doc">XposedOrNot</External> and are never added to the
-            register.
+            count notifications under the Notifiable Data Breaches scheme. The{' '}
+            <a href="#statistics">separate notifications chart</a> links to the publication for each period.
           </p>
           <details>
             <summary>Browse sources for every incident</summary>
@@ -201,10 +212,38 @@ export function Sources() {
         <aside className="panel prose">
           <h2>Collection status</h2>
           <p>
-            GitHub Actions checks feeds every six hours. Only qualifying structured records can publish
-            automatically. New candidates and revisions go to review. Failed checks retain the last valid
-            data. OAIC reporting periods are reviewed manually.
+            GitHub Actions is scheduled to check public sources every six hours. A successful check means a
+            source was readable. If a check fails, we keep the last valid data. See{' '}
+            <a href="#quality">data quality</a> for coverage and review status.
           </p>
+          <h3>Finding and checking reports</h3>
+          <p>
+            We check public indexes from Alliance Aviation, Qantas, the NSW Information and Privacy
+            Commission, the Attorney-General’s Department, iTnews and SmartCompany. Matching links go to
+            review. The <External href={repo + '/blob/main/docs/discovery.md'}>index checks</External> can
+            miss short-lived notices and links without recognisable incident terms.
+          </p>
+          <p>
+            Only new grade A catalogue reports can publish automatically. Checks look for duplicates and
+            require a notice on an approved company, government or regulator website. The notice must include
+            the report date and name the organisation near a description of the incident. Personal data
+            exposure and affected populations stay unknown pending review.
+          </p>
+          <p>
+            We recheck a rotating selection of recent official notices. Changes to the text go to review
+            alongside catalogue revisions. We check OAIC totals manually and publish ACSC warnings on the{' '}
+            <a href="#alerts">alerts page</a>.
+          </p>
+          <h3>Email check coverage</h3>
+          <p>
+            A daily check compares reports with the public{' '}
+            <External href="https://xposedornot.com/api_doc">XposedOrNot catalogue</External>. A reviewer must
+            link the event before we show a searchable listing. We then check the identifier, domain and year.
+            A missing listing can mean the provider used a different name. Unclear matches and failed checks
+            leave coverage unverified. These checks cannot tell you whether your address was involved.
+          </p>
+          <p className="note">Last successful catalogue comparison · {displayDate(checkedAt, true)}</p>
+          <h3>Source checks</h3>
           {checks.map((s) => (
             <div key={s.name} className="source">
               <External href={s.url}>{s.name}</External>
@@ -231,7 +270,7 @@ export function Sources() {
           </p>
           <p className="note">
             ACSC warnings link to ASD publications. Map outlines adapted from public-domain Natural Earth.
-            Third-party material retains its original rights. <a href="#privacy">Privacy & security</a>
+            Third-party material retains its original rights.
           </p>
         </aside>
       </div>

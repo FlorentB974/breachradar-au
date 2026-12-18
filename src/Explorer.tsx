@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, Copy, Search, SlidersHorizontal } from 'lucide-react'
 import { incidents, displayDate, findIncidents, states, regions, number, repo, ausData } from './register'
 import { Heading, IncidentList, External } from './ui'
+import { eventFor, explore, groupedCount, sharedEvents, sensitiveSearch } from './register'
+import { IncidentCoverage, coverageStatus } from './coverage'
 const unique = (values: string[]) => [...new Set(values)].sort()
 const options: Record<string, [string, string[]]> = {
   industry: ['Industry', unique(incidents.map((x) => x.industry))],
@@ -13,9 +15,17 @@ const options: Record<string, [string, string[]]> = {
 }
 const pageSize = 12
 export function Explorer({ query, onChange }: { query: URLSearchParams; onChange: (hash: string) => void }) {
-  const [show, setShow] = useState(() => [...Object.keys(options), 'from', 'to'].some((k) => query.has(k)))
+  const [blocked, setBlocked] = useState(false)
+  const [show, setShow] = useState(() =>
+    [...Object.keys(options), 'from', 'to', 'event', 'coverage'].some((k) => query.has(k)),
+  )
   function update(key: string, value: string) {
     const q = new URLSearchParams(query)
+    if (key === 'q') {
+      const reject = sensitiveSearch(value)
+      setBlocked(reject)
+      if (reject) value = ''
+    }
     if (value) q.set(key, value)
     else q.delete(key)
     if (key !== 'page') q.delete('page')
@@ -27,18 +37,22 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
       onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => update(key, e.target.value),
     }
   }
-  const filtered = findIncidents(incidents, query)
+  const filtered = findIncidents(incidents, query).filter(
+    (r) => !query.get('coverage') || coverageStatus(r) === query.get('coverage'),
+  )
   const pages = Math.ceil(filtered.length / pageSize)
   const page = Math.max(1, Math.min(pages, Math.floor(Number(query.get('page')) || 1)))
   const changePage = (n: number) => {
     update('page', String(n))
     window.scrollTo(0, 0)
   }
-  const active = [...Object.keys(options), 'from', 'to'].filter((k) => query.has(k)).length
+  const active = [...Object.keys(options), 'from', 'to', 'event', 'coverage'].filter((k) =>
+    query.has(k),
+  ).length
   return (
     <>
       <Heading title="Incident explorer">
-        Search {incidents.length} public reports by organisation, brand or disclosure date.
+        Search {incidents.length} public reports by organisation, brand, supplier or disclosure date.
       </Heading>
       <section className="panel explorer">
         <div className="search-tools">
@@ -46,8 +60,10 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
             <Search size={18} />
             <input
               type="search"
-              aria-label="Search organisations and brands"
-              placeholder="Organisation or brand"
+              aria-label="Search organisations and brands or suppliers"
+              placeholder="Brand or supplier"
+              autoComplete="off"
+              spellCheck={false}
               {...control('q')}
             />
           </label>
@@ -62,8 +78,33 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
             <option value="people">Most people affected</option>
           </select>
         </div>
+        {blocked && (
+          <p className="mt-4" role="alert">
+            Search by organisation here. To check your own email, use the <a href="#check">email checker</a>.
+          </p>
+        )}
         {show && (
           <div className="filters">
+            <label>
+              Shared event
+              <select {...control('event')}>
+                <option value="">All</option>
+                {sharedEvents.map((event) => (
+                  <option key={event.id} value={event.id}>
+                    {event.supplier}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Email check coverage
+              <select {...control('coverage')}>
+                <option value="">All</option>
+                <option value="listed">Searchable listing</option>
+                <option value="unlisted">No listing found</option>
+                <option value="unknown">Unverified</option>
+              </select>
+            </label>
             {Object.entries(options).map(([key, [label, items]]) => (
               <label key={key}>
                 {label}
@@ -85,12 +126,20 @@ export function Explorer({ query, onChange }: { query: URLSearchParams; onChange
             </label>
           </div>
         )}
-        <div className="flex justify-between gap-3 my-5 items-center">
+        <div className="flex flex-wrap justify-between gap-3 my-5 items-center">
           <span className="note" role="status">
-            {filtered.length} matching {filtered.length === 1 ? 'incident' : 'incidents'}
+            {filtered.length} matching {filtered.length === 1 ? 'report' : 'reports'}
+            {groupedCount(filtered) < filtered.length &&
+              ' · ' + groupedCount(filtered) + ' after grouping linked reports'}
           </span>
           {query.size > 0 && (
-            <button className="text-link" onClick={() => onChange('#incidents')}>
+            <button
+              className="text-link"
+              onClick={() => {
+                setBlocked(false)
+                onChange('#incidents')
+              }}
+            >
               Reset filters
             </button>
           )}
@@ -137,6 +186,7 @@ export function Details({ id }: { id: string }) {
       </Heading>
     )
   const related = incidents.filter((r) => r.id !== row.id && r.organisation === row.organisation)
+  const shared = eventFor(row)
   const fields = [
     ['Incident type', row.type],
     ['Industry', row.industry],
@@ -184,6 +234,21 @@ export function Details({ id }: { id: string }) {
         <section className="panel prose">
           <h2>What happened</h2>
           <p>{row.summary}</p>
+          {row.needsImpactReview && (
+            <p className="note">
+              This report was added automatically from a primary disclosure. An editor still needs to check
+              the impact.
+            </p>
+          )}
+          {shared && (
+            <p>
+              <a href={explore('event', shared.id)}>
+                View all {shared.reports.length} reports linked to {shared.supplier}
+              </a>{' '}
+              · {shared.service}. Each organisation reports its own impact.{' '}
+              <External href={shared.source}>Shared incident source</External>
+            </p>
+          )}
           {row.credit && (
             <p className="note">
               Adapted from <External href={row.sources.at(-1)!.url}>Aus Data Breaches</External>. See the
@@ -192,6 +257,7 @@ export function Details({ id }: { id: string }) {
           )}
           <h3>Potentially exposed information</h3>
           <p>{row.data.join(', ') || 'No specific data categories confirmed.'}</p>
+          <IncidentCoverage row={row} />
           <h3>What you can do</h3>
           <ul>
             {row.actions.map((action) => (

@@ -1,10 +1,12 @@
 import { describe, expect, it, vi } from 'vitest'
 import { catalogue, ckan, feeds, fingerprint } from '../scripts/catalogue.mjs'
 import { collect, createReader, oaicHash, parseFeed, reconcile } from '../scripts/collect.mjs'
+import { supportsNotice } from '../scripts/evidence.mjs'
 import { issueBody, planReview } from '../scripts/review.mjs'
 
 const now = '2026-12-01T00:00:00Z'
 const direct = 'https://www.oaic.gov.au/news/notice'
+const issuer = 'https://news.qantas.com/notice/'
 function row(slug, confidence = 'A') {
   const id = '2025/' + slug
   return {
@@ -55,6 +57,98 @@ function feed(kind, title = 'Notice') {
 }
 
 describe('collection safeguards', () => {
+  it('accepts a matched issuer without copying unverified counts, dates or impact', async () => {
+    const item = {
+      ...row('issuer'),
+      organisation: 'Qantas',
+      sources: [direct, issuer],
+      incidentType: 'third_party',
+      occurred: '2025-03-20',
+      affectedBest: 10000,
+      affectedBasis: 'people',
+      affectedStatus: 'confirmed_by_org',
+    }
+    const read = vi
+      .fn()
+      .mockResolvedValue(
+        '<main><h1>Qantas</h1><time>Published 2 Apr 2025</time>We confirmed a cyber incident at a service provider. We have no evidence of misuse.</main>',
+      )
+    const result = await reconcile(payload(item), [], baseline, read, now)
+    expect(read).toHaveBeenCalledExactlyOnceWith(issuer)
+    expect(result.additions).toMatchObject([
+      {
+        type: 'Supply chain',
+        statement: issuer,
+        exposure: 'Unknown',
+        status: 'Unknown',
+        affected: null,
+        australians: null,
+        incidentDate: null,
+        data: [],
+        sources: [
+          { kind: 'Company', url: issuer },
+          { kind: 'Research', url: item.url },
+        ],
+      },
+    ])
+    expect(result.pending).toEqual([])
+  })
+
+  it.each([
+    '3 April 2025. Qantas confirmed a cyber incident.',
+    'Published on 3 April 2025. Qantas confirmed a cyber incident occurred on 2 April 2025.',
+    '2025-04-020. Qantas confirmed a cyber incident.',
+    '102/04/2025. Qantas confirmed a cyber incident.',
+    '2 April 2025. Qantas confirmed that no data breach occurred.',
+    '2 April 2025. Qantas has not confirmed a cyber incident.',
+    '2 April 2025. Qantas hasn&#39;t confirmed a cyber incident.',
+    '2 April 2025. Qantas denied reports of a cyber incident.',
+    '2 April 2025. Qantas is investigating whether a cyber incident occurred.',
+    '2 April 2025. QantasLink confirmed a cyber incident.',
+    '<head><title>Qantas</title></head>2 April 2025. Another company confirmed a cyber incident.',
+    '<footer>2 April 2025</footer>Qantas confirmed a cyber incident.',
+    '2 April 2025 ' + 'Unrelated text. '.repeat(25) + 'Qantas confirmed a cyber incident.',
+  ])('rejects mismatched or ambiguous notices, case %#', (html) => {
+    expect(supportsNotice(html, { ...row('issuer'), organisation: 'Qantas' })).toBe(false)
+  })
+
+  it('does not fetch issuer lookalikes, invalid hosts or another company’s notice', async () => {
+    const read = vi.fn()
+    const candidates = [
+      'https://news.qantas.com.example.invalid/notice',
+      'https://news.qantas.com@example.invalid/notice',
+      'https://example.invalid/news.qantas.com/notice',
+      'https://127.999.999.999/notice',
+      'https://www.telstra.com.au/notice',
+    ].map((url, i) => ({ ...row('fake-' + i), organisation: 'Qantas', sources: [url] }))
+    const result = await reconcile(payload(...candidates), [], baseline, read, now)
+    expect(result.pending).toHaveLength(candidates.length)
+    expect(read).not.toHaveBeenCalled()
+  })
+
+  it('requires both an actual calendar day and supplier evidence for a third-party report', () => {
+    const item = { ...row('issuer'), organisation: 'Qantas', incidentType: 'third_party' }
+    const notice = '2 April 2025. Qantas reported a cyber incident.'
+    expect(supportsNotice(notice, item)).toBe(false)
+    expect(
+      supportsNotice('29 February 2025. Qantas reported a cyber incident at a vendor.', {
+        ...item,
+        disclosed: '2025-02-29',
+      }),
+    ).toBe(false)
+  })
+
+  it('queues duplicate evidence even with tracking parameters, a fragment or a trailing slash', async () => {
+    const read = vi.fn()
+    const prior = {
+      id: 'prior',
+      organisation: 'Different name',
+      sources: [{ url: direct.replace('www.', '') + '/?utm_source=media#notice' }],
+    }
+    const result = await reconcile(payload(row('new')), [prior], baseline, read, now)
+    expect(result.pending).toMatchObject([{ id: '2025/new' }])
+    expect(read).not.toHaveBeenCalled()
+  })
   it('sends reports matching a known brand to review before publishing', async () => {
     const existing = {
       id: 'example',
@@ -69,7 +163,9 @@ describe('collection safeguards', () => {
     expect(read).not.toHaveBeenCalled()
   })
   it('adds an eligible grade A report once with a verified direct regulator link and unknown exposure', async () => {
-    const read = vi.fn().mockResolvedValue('<h1>ORGANISATION – New</h1>')
+    const read = vi
+      .fn()
+      .mockResolvedValue('<h1>ORGANISATION – New</h1><p>2 April 2025. We have confirmed a data breach.</p>')
     const data = payload(row('new'), row('duplicate'), row('b', 'B'), row('c', 'C'))
     const result = await reconcile(data, [], baseline, read, now)
     expect(read).toHaveBeenCalledTimes(1)

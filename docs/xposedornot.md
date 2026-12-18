@@ -35,6 +35,23 @@ On 18 December 2026 Chromium loaded [the public Pages site](https://florentb974.
 
 Only the documented empty analytics response means **no public match found**. Privacy Shield can produce that same response. Unreported breaches, sensitive data and geographic or legal restrictions further limit coverage. No result can establish that an address is safe.
 
-Only searchable public entries are eligible. The client discards raw descriptions, paste contents, references and logos. Where possible it builds a link to the [provider’s breach directory](https://xposedornot.com/xposed) using a safe identifier. The date is usually a year. Data categories and password indicators describe the incident and may vary by individual. The risk label comes from XposedOrNot and is suppressed when rows are withheld. An Australian indicator means the listed domain ends in `.au`. It cannot establish an individual's location, citizenship or inclusion in an Australian report.
+Only searchable public entries are eligible. The client discards raw descriptions, paste contents, references and logos. Where possible it builds a link to the [provider’s breach directory](https://xposedornot.com/xposed) using a safe identifier. The date is usually a year. Data categories and password indicators describe the incident and may vary by individual. The risk label comes from XposedOrNot and is suppressed when rows are withheld. **Australian domain** means a domain ending in `.au`. **Australian register** means a reviewed event link. Neither label can establish a person’s location or citizenship.
 
-Run `npm test -- tests/xon.test.ts` to exercise the response, privacy and rate-limit cases offline.
+## Comparing public incidents with the email check
+
+The scheduled task runs `node scripts/coverage.mjs` separately from personal checks. It makes one direct, credential-free request to the [documented public catalogue API](https://xposedornot.com/api_doc). This is a non-commercial API integration under [section 5 of the terms](https://xposedornot.com/terms). It does not crawl the API host, follow links, export a copy of the catalogue or transmit any user input. The [snapshot](../src/data/coverage.json) contains a check time, availability flag, reviewed linking keys and local IDs with no identified candidate. The provider may cache catalogue responses. The timestamp records the last successful comparison.
+
+| Status | What the comparison establishes |
+| --- | --- |
+| Listed | A reviewer matched this event against the register’s sources. The public catalogue confirms its exact ID, domain and year, marks it searchable and verified, and does not flag it as sensitive. |
+| No listing found | No candidate matched the normalised organisation, its known aliases or website domain against catalogue identifiers and domains. Different names, suppliers or combined datasets can hide a connection. |
+| Unknown | A potential match is unresolved, the report was added after the comparison, the public listing changed or a check failed. |
+
+All three describe incidents. None establishes who is in a dataset or whether a personal lookup would succeed. A failed or malformed response retains the previous snapshot and date, marks the check unavailable and disables result links until the next successful refresh. Never promote a name match automatically. Review the external event and its date against the register’s cited sources before updating the [mapping list](../scripts/coverage.mjs).
+
+The browser compares each public email result with the bundled mappings. Only an exact breach ID, domain and year can reveal a local report alongside the provider’s result. Explicitly unverified rows cannot link. This comparison runs locally without an extra request. Australian report categories and actions appear separately and may add precautions to the general guidance.
+
+- [XposedOrNot’s Canva listing](https://xposedornot.com/breach/Canva) uses `canva.com`. Its structured categories omit password hashes. [Canva’s 2019 incident notice](https://www.canva.com/help/incident-may24/) confirms that password hashes were accessed for accounts using password sign-in. A match to this event includes password reuse advice. It has no link to the separate 2026 feedback-tool incident.
+- [DoorDash’s Australian disclosure](https://help.doordash.com/en-au/dashers/article/dx-november-2026-security-incident) confirms November discovery of an incident involving AI tools. [XposedOrNot’s 2026 listing](https://xposedornot.com/breach/Doordash-2026) describes the same event and estimates an October start. The comparison uses the year and leaves the register’s exact occurrence date unknown.
+
+Run `npm test -- tests/xon.test.ts tests/coverage.test.mjs` to exercise the lookup, comparison, privacy and failure cases offline.

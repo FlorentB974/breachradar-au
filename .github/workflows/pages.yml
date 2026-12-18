@@ -38,6 +38,11 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run collect
+      - name: Check searchable public listings once a day or on request
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || "$(date -u +%H)" == 0[0-5] ]]; then
+            node scripts/coverage.mjs
+          fi
       - run: npm run validate && npm test
       - id: save
         name: Record checked public data
@@ -45,6 +50,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/alerts.json src/data/collection.json src/data/catalogue.json scripts/fingerprints.json
+          git add src/data/quality.json src/data/coverage.json scripts/monitor.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public feeds and record source availability"
             git push origin HEAD:main

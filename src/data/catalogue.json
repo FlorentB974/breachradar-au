@@ -1064,7 +1064,7 @@
       "Email addresses",
       "Phone numbers"
     ],
-    "summary": "A breach of Kinatico’s older Cited platform exposed identity and contact information for 320 people.",
+    "summary": "Kinatico reported that an intruder accessed information about 320 people on its older Cited platform. For 19 people, this included a passport number, a driver licence number or both.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Contact the issuing agency to discuss protection or replacement of affected identity documents."
@@ -1086,8 +1086,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.004Z",
-    "updatedAt": "2026-12-18T07:28:23.004Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -1642,6 +1642,13 @@
         "url": "https://statements.qld.gov.au/statements/105035"
       },
       {
+        "title": "Commissioner’s response to the Canvas incident",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-canvas-cyber-incident",
+        "date": "2026-05-12",
+        "kind": "Regulator"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Global Canvas breach reaches Queensland state school students and staff and Australian universities",
@@ -1649,8 +1656,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -2068,7 +2075,7 @@
     ],
     "type": "Unauthorised access",
     "incidentDate": "2025-01-28",
-    "discovered": null,
+    "discovered": "2025-02-08",
     "disclosed": "2025-04-10",
     "status": "Unknown",
     "verification": "Confirmed",
@@ -2085,7 +2092,7 @@
       "Visas",
       "Tax file numbers"
     ],
-    "summary": "An intruder accessed information about 10,000 students through Western Sydney University’s single sign-on service.",
+    "summary": "An intruder accessed information about roughly 10,000 people through Western Sydney University’s single sign-on service. Most were current or former students.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Contact the issuing agency to discuss protection or replacement of affected identity documents."
@@ -2114,8 +2121,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.005Z",
-    "updatedAt": "2026-12-18T07:28:23.005Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -2531,7 +2538,7 @@
     "status": "Investigating",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 7500,
+    "affected": null,
     "australians": null,
     "data": [
       "Names",
@@ -2545,7 +2552,7 @@
       "Bank accounts",
       "Financial information"
     ],
-    "summary": "Intruders had access to university email, SharePoint and file storage for several months. The information exposed included health, employment and financial records.",
+    "summary": "The university notified about 7,500 people after the Office 365 intrusion. It later confirmed access to health and financial information in its Isilon file storage system. The total number of people affected remains unclear.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Review recent transactions. Report unfamiliar activity to your bank immediately.",
@@ -2568,6 +2575,13 @@
         "url": "https://www.itnews.com.au/news/western-sydney-uni-attackers-accessed-isilon-storage-directories-over-eight-months-610256"
       },
       {
+        "title": "University update on ISILON storage",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-update-western-sydney-universitys-cyber-investigation",
+        "date": "2024-07-31",
+        "kind": "Regulator"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Months-long intrusion at Western Sydney University reached email, SharePoint and 580TB of stored files",
@@ -2575,8 +2589,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -3039,7 +3053,7 @@
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 100000,
+    "affected": null,
     "australians": null,
     "data": [
       "Medicare numbers",
@@ -3050,7 +3064,7 @@
       "Employment information",
       "Dates of birth"
     ],
-    "summary": "A breach affected Nissan’s vehicle and finance operations in Australia and New Zealand. Nissan expected to contact about 100,000 people.",
+    "summary": "A breach affected Nissan’s vehicle and finance operations in Australia and New Zealand. Nissan expected to notify about 100,000 people before removing duplicate names from its list.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Review recent transactions. Report unfamiliar activity to your bank immediately.",
@@ -3080,8 +3094,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -3256,7 +3270,7 @@
     "status": "Unknown",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 18000,
+    "affected": null,
     "australians": null,
     "data": [
       "Names",
@@ -3267,7 +3281,7 @@
       "Bank accounts",
       "Tax file numbers"
     ],
-    "summary": "A breach at FIIG Securities exposed identity and financial information, including bank details and tax file numbers. The firm was later ordered to pay a penalty over its security practices.",
+    "summary": "Attackers stole client information from FIIG Securities, including bank details and tax file numbers. FIIG notified about 18,000 clients that their information might have been compromised.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Review recent transactions. Report unfamiliar activity to your bank immediately.",
@@ -3283,6 +3297,13 @@
         "url": "https://itwire.com/business-it-news/security/financial-services-firm-fiig-hit-by-cyber-attack,-alphv-claims-credit"
       },
       {
+        "title": "ASIC enforcement outcome for FIIG Securities",
+        "publisher": "ASIC",
+        "kind": "Regulator",
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-021mr-asic-action-sees-fiig-securities-ordered-to-pay-25-million-over-cyber-security-failures",
+        "date": null
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "FIIG Securities ordered to pay $2.5 million over cyber security failures behind a 2023 breach",
@@ -3290,8 +3311,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-14"
@@ -3688,6 +3709,13 @@
         "url": "https://www.itnews.com.au/news/nsw-education-says-cyber-attack-may-have-compromised-contact-data-568046"
       },
       {
+        "title": "Commissioner’s statement on the education department incident",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/privacy-commissioner-statement-nsw-department-education-cyber-incident",
+        "date": "2021-07-09",
+        "kind": "Regulator"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Attack on a login system forced a shutdown and led to the theft of names and email addresses",
@@ -3695,8 +3723,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -3831,11 +3859,11 @@
     "data": [
       "Employment information"
     ],
-    "summary": "The breach of Accellion’s file transfer service gave an intruder access to research material and the résumés of two institute employees.",
+    "summary": "The Accellion investigation identified two staff résumés among the files accessed. QIMR Berghofer confirmed that none of the files identified clinical trial participants.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution."
     ],
-    "statement": null,
+    "statement": "https://www.qimrb.edu.au/whats-on/news/update%3A-accellion-data-breach",
     "sources": [
       {
         "kind": "Disclosure",
@@ -3852,6 +3880,13 @@
         "url": "https://www.itnews.com.au/news/qimr-berghofer-medical-research-institute-singtel-caught-up-in-accellion-breach-560947"
       },
       {
+        "title": "Forensic review of Accellion incident",
+        "publisher": "QIMR Berghofer Medical Research Institute",
+        "kind": "Company",
+        "url": "https://www.qimrb.edu.au/whats-on/news/update%3A-accellion-data-breach",
+        "date": "2021-03-15"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Research documents and two staff CVs accessed through the Accellion file-sharing attack",
@@ -3859,8 +3894,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.006Z",
-    "updatedAt": "2026-12-18T07:28:23.006Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -4245,7 +4280,7 @@
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution."
     ],
-    "statement": null,
+    "statement": "https://www.perthmint.com/news/media-announcements/corporate/visitor-information-unlawfully-gained/",
     "sources": [
       {
         "kind": "Disclosure",
@@ -4255,6 +4290,13 @@
         "url": "https://www.businessnews.com.au/article/Perth-Mint-discloses-second-major-data-breach"
       },
       {
+        "title": "Visitor information unlawfully gained",
+        "publisher": "The Perth Mint",
+        "kind": "Company",
+        "url": "https://www.perthmint.com/news/media-announcements/corporate/visitor-information-unlawfully-gained/",
+        "date": "2020-01-31"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Phishing at survey firm Metrix Consulting exposes contact details of 1,480 Perth Mint visitors",
@@ -4262,8 +4304,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "A",
       "reviewed": "2026-12-13"
@@ -5753,6 +5795,13 @@
         "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
       },
       {
+        "title": "Universal Store disclosure in December incident roundup",
+        "publisher": "SmartCompany",
+        "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-16/",
+        "date": "2026-12-16",
+        "kind": "Media"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Universal Store says an outside party accessed a database of customer and employee information",
@@ -5760,8 +5809,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.007Z",
-    "updatedAt": "2026-12-18T07:28:23.007Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-17"
@@ -9865,7 +9914,7 @@
     "status": "Contained",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 1889,
+    "affected": null,
     "australians": null,
     "data": [
       "Names",
@@ -9874,7 +9923,7 @@
       "Tax file numbers",
       "Employment information"
     ],
-    "summary": "Meriton Suites notified guests and employees after someone took files from its systems. The information involved included health and financial details.",
+    "summary": "Meriton reported the theft of files from its hotel business. It notified nearly 1,900 guests and employees who may have been affected. Its guest database was unaffected.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Review recent transactions. Report unfamiliar activity to your bank immediately.",
@@ -9897,6 +9946,13 @@
         "url": "https://www.cyberdaily.au/security/8860-meriton-systems-accessed-by-threat-actors-1-889-guests-plus-staff-affected"
       },
       {
+        "title": "Meriton warns staff and guests of personal data at risk",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-03-29/australian-hotel-chain-meriton-hit-by-data-breach-hack/102141880",
+        "date": "2023-03-29",
+        "kind": "Media"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "About 36GB taken from Meriton Suites systems; about 1,900 guests and staff notified",
@@ -9904,8 +9960,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T08:38:00.939Z",
+    "updatedAt": "2026-12-18T08:38:00.939Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10055,7 +10111,7 @@
       "Bank accounts",
       "Tax file numbers"
     ],
-    "summary": "Ransomware at the university exposed bank details and tax file numbers. The incident affected 11,405 people, including past and present students and employees.",
+    "summary": "QUT said a ransomware attack affected 11,405 current and former employees and students. It confirmed that 3,820 people had their tax file numbers exposed.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
       "Review recent transactions. Report unfamiliar activity to your bank immediately.",
@@ -10078,6 +10134,13 @@
         "url": "https://ia.acs.org.au/article/2023/qut-attack-leaves-students-without-centrelink-payments-.html"
       },
       {
+        "title": "QUT confirms revised staff and student figures",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "url": "https://www.abc.net.au/news/2023-02-03/qut-cyber-attack-university-staff-students-affected/101929302",
+        "date": "2023-02-03"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "Ransomware attack on QUT exposes bank and tax file numbers of 11,405 current and former staff and students",
@@ -10085,8 +10148,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T08:38:00.939Z",
+    "updatedAt": "2026-12-18T08:38:00.939Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10367,22 +10430,21 @@
       "NSW"
     ],
     "type": "Human error",
-    "incidentDate": "2022-05-06",
+    "incidentDate": "2022-05",
     "discovered": null,
     "disclosed": "2022-06-02",
     "status": "Unknown",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 192000,
+    "affected": 193000,
     "australians": null,
     "data": [
-      "Health information",
-      "Financial information"
+      "Workers’ compensation claims",
+      "Insurance policy numbers"
     ],
-    "summary": "Employers received reports from icare about workers’ compensation claims that should have gone to other employers. The reports covered approximately 192,000 injured workers.",
+    "summary": "icare sent workers’ compensation reports to the wrong employers or brokers. The insurer said the reports covered about 193,000 workers and included policy numbers and claim costs.",
     "actions": [
-      "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution.",
-      "Review recent transactions. Report unfamiliar activity to your bank immediately."
+      "Verify unexpected questions about your claim with your insurer or claims manager using a known number."
     ],
     "statement": null,
     "sources": [
@@ -10401,8 +10463,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.009Z",
-    "updatedAt": "2026-12-18T07:28:23.009Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -10916,12 +10978,12 @@
     "status": "Resolved",
     "verification": "Confirmed",
     "exposure": "Confirmed",
-    "affected": 1200,
+    "affected": null,
     "australians": null,
     "data": [
       "Email addresses"
     ],
-    "summary": "A message from Queensland Police disclosed email addresses belonging to around 1,200 people with firearms licences.",
+    "summary": "Queensland Police exposed more than 1,200 email addresses in a message about firearms security sent to licensed gun owners in the Moreton region.",
     "actions": [
       "Verify any notice using the organisation’s usual website or app. Treat unexpected calls about the incident with caution."
     ],
@@ -10942,8 +11004,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11124,7 +11186,7 @@
     "verification": "Confirmed",
     "exposure": "Confirmed",
     "affected": 2727,
-    "australians": null,
+    "australians": 2727,
     "data": [
       "Email addresses"
     ],
@@ -11149,6 +11211,13 @@
         "url": "https://www.sbs.com.au/news/article/email-bungle-sees-dfat-share-email-addresses-of-more-than-2-700-australians-stranded-abroad/k9vkvw2oe"
       },
       {
+        "title": "DFAT confirms number of Australians affected",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "url": "https://www.abc.net.au/news/2020-10-01/dfat-email-fail-addresses-australians-overseas-coronavirus/12719804",
+        "date": "2020-10-01"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "DFAT email reveals addresses of 2,727 Australians stranded overseas by COVID-19",
@@ -11156,8 +11225,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T08:35:50.355Z",
+    "updatedAt": "2026-12-18T08:35:50.355Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"
@@ -11264,6 +11333,13 @@
         "url": "https://www.itnews.com.au/news/nsw-privacy-watchdog-asked-to-investigate-drivers-licence-data-leak-552715"
       },
       {
+        "title": "Commercial source of the exposed licence scans",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-nsw-privacy-commissioner-about-reports-data-breach-involving-scanned-copies-nsw-drivers-licences",
+        "date": "2020-09-03",
+        "kind": "Regulator"
+      },
+      {
         "kind": "Research",
         "publisher": "Aus Data Breaches",
         "title": "More than 54,000 scanned NSW driver's licences found in an open cloud storage bucket",
@@ -11271,8 +11347,8 @@
         "date": null
       }
     ],
-    "verifiedAt": "2026-12-18T07:28:23.010Z",
-    "updatedAt": "2026-12-18T07:28:23.010Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "credit": {
       "grade": "B",
       "reviewed": "2026-12-13"

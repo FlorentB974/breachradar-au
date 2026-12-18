@@ -1,0 +1,67 @@
+[
+  {
+    "id": "simpology-2026",
+    "supplier": "Simpology",
+    "service": "Loanapp",
+    "reports": ["amp-bank-simpology-2026", "simpology-loanapp-2026"],
+    "source": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+  },
+  {
+    "id": "yotpo-2026",
+    "supplier": "Yotpo",
+    "service": "Reviews and loyalty platform",
+    "reports": [
+      "adb-2026-alpha-h",
+      "adb-2026-antler-australia",
+      "adb-2026-decjuba",
+      "adb-2026-huxbaby",
+      "adb-2026-jag",
+      "adb-2026-kikki-k",
+      "adb-2026-kmd-brands",
+      "adb-2026-lskd",
+      "adb-2026-mode-mischief",
+      "adb-2026-mr-vitamins",
+      "adb-2026-muscle-nation",
+      "adb-2026-pe-nation",
+      "adb-2026-purebaby",
+      "adb-2026-saba",
+      "adb-2026-selfie-leslie",
+      "adb-2026-sportscraft",
+      "adb-2026-volcom",
+      "quad-lock-yotpo-2026",
+      "teamm8-yotpo-2026"
+    ],
+    "source": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+  },
+  {
+    "id": "funraisin-2026",
+    "supplier": "Funraisin",
+    "service": "Donation pages",
+    "reports": [
+      "adb-2026-childrens-cancer-institute",
+      "adb-2026-ms-plus",
+      "funraisin-donations-2026"
+    ],
+    "source": "https://www.msplus.org.au/funraisin"
+  },
+  {
+    "id": "rms-2026",
+    "supplier": "RMS Cloud",
+    "service": "Guest reservations",
+    "reports": [
+      "adb-2026-rms-cloud",
+      "quest-rms-october-2026"
+    ],
+    "source": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026"
+  },
+  {
+    "id": "canvas-2026",
+    "supplier": "Instructure",
+    "service": "Canvas learning platform",
+    "reports": [
+      "adb-2026-instructure-canvas",
+      "tastafe-canvas-2026"
+    ],
+    "source": "https://www.tastafe.tas.edu.au/news-folder/canvas-cyber-incident-involvingtastafedata"
+  }
+]

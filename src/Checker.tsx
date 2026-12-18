@@ -3,6 +3,7 @@ import { ArrowRight, Mail, ShieldCheck } from 'lucide-react'
 import { checkExposure, type ExposureResult } from './xon'
 import { External, Heading } from './ui'
 import { displayDate } from './register'
+import { linkedIncident } from './coverage'
 const service = 'https://xposedornot.com/'
 const messages = {
   invalid: 'Enter a full email address such as name@example.com.',
@@ -17,12 +18,13 @@ const messages = {
 function RegisterLink() {
   return (
     <p>
-      Recent Australian breaches may be missing from this email check.{' '}
-      <a href="#incidents">Search Australian reports by organisation</a> for official notices and advice.
+      This check may miss Australian breaches, including older incidents and private listings.{' '}
+      <a href="#incidents">Search Australian reports by organisation</a> for official notices and advice.{' '}
+      <a href="#quality">See which reports are searchable by email</a>.
     </p>
   )
 }
-function Results({ result }: { result: ExposureResult }) {
+export function Results({ result }: { result: ExposureResult }) {
   if (result.status !== 'found')
     return (
       <div className="response" role="status">
@@ -38,16 +40,25 @@ function Results({ result }: { result: ExposureResult }) {
       </div>
     )
   const { breaches, risk } = result
-  const password = breaches.some((b) => b.passwords)
-  const types = breaches.flatMap((b) => b.dataTypes).join(' ')
-  const bank = /bank|card|transaction|financial/i.test(types)
+  const results = breaches
+    .toSorted((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
+    .map((breach) => ({ breach, report: linkedIncident(breach) }))
+  const types = results
+    .flatMap(({ breach, report }) => [...breach.dataTypes, ...(report?.data ?? [])])
+    .join(' ')
+  const password = breaches.some((b) => b.passwords) || /\bpasswords?\b/i.test(types)
+  const bank = /bank|(?:credit|debit|payment) cards?|transaction|financial/i.test(types)
   const identity = /passport|driver|licen[cs]e|government id|tax file|medicare/i.test(types)
+  const phone = /phone|mobile/i.test(types)
   return (
     <div className="response">
       <h2 role="status">
         {breaches.length} public {breaches.length === 1 ? 'breach' : 'breaches'} found
       </h2>
       <p>XposedOrNot risk assessment · {risk ?? 'Unavailable'}</p>
+      <p>
+        Data types and advice describe the incidents. Your individual record may have contained fewer details.
+      </p>
       <p>
         {password
           ? 'Passwords were reported in one or more breaches. Change any affected and reused passwords now.'
@@ -65,29 +76,48 @@ function Results({ result }: { result: ExposureResult }) {
           Contact the issuing agency to ask about fraud protections or replacing affected identity documents.
         </p>
       )}
+      {phone && (
+        <p>
+          Be wary of unexpected calls and texts. If you suddenly lose mobile service, ask your telco to check
+          for a SIM swap or number transfer.
+        </p>
+      )}
       <a className="text-link" href="#guide">
         Recovery steps by data type <ArrowRight size={16} />
       </a>
       <RegisterLink />
       <h3>Exposure timeline</h3>
-      {breaches
-        .toSorted((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
-        .map((b, i) => (
-          <article className={'breach' + (b.australian ? ' local' : '')} key={i}>
-            <small>
-              {displayDate(b.date)}
-              {b.australian ? ' · Australian domain' : ''}
-            </small>
-            <h4>{b.url ? <External href={b.url}>{b.name}</External> : b.name}</h4>
-            {b.domain && <span>{b.domain}</span>}
-            <p>Potentially exposed · {b.dataTypes.join(', ') || 'Not specified'}</p>
-            <p>Passwords · {b.passwords ? (b.passwordRisk ?? 'Reported, protection unknown') : 'Unknown'}</p>
-          </article>
-        ))}
+      {results.map(({ breach: b, report }, i) => (
+        <article className={'breach' + (b.australian || report ? ' local' : '')} key={i}>
+          <small>
+            {displayDate(b.date)}
+            {report ? ' · Australian register' : b.australian ? ' · Australian domain' : ''}
+            {b.unverified && ' · Unverified by XposedOrNot'}
+          </small>
+          <h4>{b.url ? <External href={b.url}>{b.name}</External> : b.name}</h4>
+          {b.domain && <span>{b.domain}</span>}
+          <p>Potentially exposed · {b.dataTypes.join(', ') || 'Not specified'}</p>
+          <p>
+            XposedOrNot password details ·{' '}
+            {b.passwords ? (b.passwordRisk ?? 'Reported, protection unknown') : 'Unknown'}
+          </p>
+          {report && (
+            <>
+              <a className="text-link" href={'#incident/' + report.id}>
+                Australian report · {report.organisation} ({report.disclosed.slice(0, 4)}){' '}
+                <ArrowRight size={16} />
+              </a>
+              <p>Reported categories · {report.data.join(', ') || 'Not specified'}</p>
+              {report.actions.map((action) => (
+                <p key={action}>{action}</p>
+              ))}
+            </>
+          )}
+        </article>
+      ))}
       <p className="note">
-        Dates and breach details are provided by <External href={service}>XposedOrNot</External>. Australian
-        labels use .au domains and may miss Australian organisations with other domains. Only public entries
-        are shown.
+        Public matches come from <External href={service}>XposedOrNot</External>. Linked Australian reports
+        show separately reviewed information. A .au domain alone does not establish where people live.
       </p>
     </div>
   )
@@ -202,7 +232,8 @@ export function CheckPage() {
           </p>
           <p>
             Results come from XposedOrNot’s global catalogue, which differs from our Australian register.
-            Private entries may require verification on the provider’s site.
+            Private entries may require verification on the provider’s site.{' '}
+            <a href="#quality">Check Australian coverage</a>.
           </p>
           <h3>Before you search</h3>
           <p>

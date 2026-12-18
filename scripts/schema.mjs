@@ -71,6 +71,7 @@ const record = {
 export const incidentSchema = object(
   {
     ...record,
+    needsImpactReview: { const: true },
     aliases: array(string, 1),
     states: array(state),
     credit: object({ grade: anyOf('A', 'B'), reviewed: date }),
@@ -84,8 +85,51 @@ const status = object({
   success: optional(timestamp),
   error: optional(string),
 })
+const total = { type: 'integer', minimum: 0, maximum: Number.MAX_SAFE_INTEGER }
+const linkId = { type: 'string', pattern: '^link-[0-9a-f]{64}$' }
+const discovery = object({ id: linkId, reason: anyOf('discovery'), source: url, url, date: optional(date) })
+const pending = object(
+  {
+    id: { type: 'string', pattern: '^(?:20[0-9]{2}/[a-z0-9-]{1,175}|oaic)$' },
+    reason: anyOf('A', 'B', 'C', 'changed', 'missing', 'metadata'),
+    hash,
+  },
+  ['id', 'reason'],
+)
 export const schemas = {
   incident: incidentSchema,
+  events: array(
+    object({ id: record.id, supplier: string, service: string, source: url, reports: array(record.id, 2) }),
+  ),
+  monitor: object({
+    dismissed: array(linkId),
+    links: array(discovery),
+    core: array(pending),
+    statements: array(
+      object({
+        id: record.id,
+        url,
+        checked: timestamp,
+        success: optional(timestamp),
+        baseline: optional(hash),
+        latest: optional(hash),
+      }),
+    ),
+  }),
+  quality: object({
+    checkedAt: timestamp,
+    catalogue: optional(object({ entries: total, checked: total, failed: total, published: total })),
+    queue: object({ catalogue: total, discovery: total, followup: total, metadata: total, impact: total }),
+    watches: object({ monitored: total, checked: total, failed: total }),
+    feeds: array(
+      object({
+        url,
+        kind: anyOf('Company', 'ASX', 'Government', 'Media'),
+        matched: optional(total),
+        pending: total,
+      }),
+    ),
+  }),
   oaic: array(object({ period: string, start: date, end: date, notifications: count, url }), 1),
   alerts: array(object({ title: string, date, url, kind: anyOf('Alert', 'Advisory') }), 1),
   collection: array(status, 1),
@@ -109,6 +153,11 @@ export function validate(name, data) {
     if (data.exposure === 'Confirmed' && data.verification !== 'Confirmed')
       throw Error('Inconsistent verification ' + data.id)
     if (
+      data.needsImpactReview &&
+      (data.exposure !== 'Unknown' || data.affected || data.australians || data.data.length)
+    )
+      throw Error('Review impact before publishing exposure details ' + data.id)
+    if (
       data.incidentDate &&
       (data.incidentDate > data.disclosed || (data.discovered && data.incidentDate > data.discovered))
     )
@@ -128,4 +177,15 @@ export function validateRegister(register) {
     pairs.add(pair)
   }
   if (!ids.size) throw Error('Empty register')
+}
+export function validateEvents(events, records) {
+  validate('events', events)
+  const reports = new Set(records.map((r) => r.id))
+  const groups = new Set()
+  for (const event of events) {
+    if (groups.has(event.id) || records.some((r) => r.id === event.id))
+      throw Error('Duplicate event ' + event.id)
+    groups.add(event.id)
+    for (const id of event.reports) if (!reports.delete(id)) throw Error('Unknown or repeated report ' + id)
+  }
 }

@@ -12,7 +12,7 @@ import {
   Shield,
   Users,
 } from 'lucide-react'
-import { displayDate, number, type Incident } from './register'
+import { displayDate, number, eventFor, type Incident } from './register'
 
 export function External({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -92,6 +92,7 @@ export function IncidentList({ rows, full = false }: { rows: Incident[]; full?: 
                 {row.organisation}
                 <small>
                   {row.industry}
+                  {eventFor(row) && ' · ' + eventFor(row)?.supplier}
                   {row.verification !== 'Confirmed' ? ' · ' + row.verification : ''}
                 </small>
               </span>

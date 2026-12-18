@@ -22,10 +22,16 @@ The register concatenates `history.json` (curated disclosures through 2024), `re
 | statement, sources | Optional direct notice and at least one object containing title, publisher, HTTPS url, publication date or null, and kind. Disclosure identifies supporting documents of unspecified publisher category. |
 | verifiedAt, updatedAt | Latest evidence or catalogue verification and record revision. For imported records these describe local review and transformation. |
 | credit | Optional grade and source review date for Aus Data Breaches. A means the upstream editor found organisation or regulator confirmation. B means reporting with an official statement. Source titles retain original attribution. |
+| needsImpactReview | Present and true for automatic additions until an editor checks the impact. Exposure must remain unknown and population and data categories empty during this stage. |
 
 The unit is a reportable organisation and event pair. Merge duplicate coverage across different dates, spellings and publishers. Automated checks reject duplicate IDs and matching organisation and disclosure dates. Human review handles aliases, affiliated companies, multi-stage attacks and supplier overlap.
 
 ## Other datasets
+
+- `events.json` links a supplier and service to a stable event ID, a source URL and at least two report IDs. The validator rejects dangling references and double membership. Search includes supplier and service names. For a filtered selection, each linked set counts once, even if only one of its reports matches. Unlinked reports count individually. Further overlap is possible.
+- `coverage.json` describes [reviewed XposedOrNot mappings](xposedornot.md), report IDs without a named match and the last successful comparison. Remaining IDs have unknown coverage. A failed run suppresses links. No query addresses, results or provider catalogue dump are stored.
+- `quality.json` holds per-index scan totals, numbers awaiting review, checks of primary evidence and rotating statement counts. A failed scan has a null result. Coverage bars use all register reports as their denominator. A separate Australian estimate may overlap the overall estimate. Different source domains may cite the same original.
+- `scripts/monitor.json` keeps unresolved links, reviewed exclusions, pending catalogue items and statement hashes. This file stays outside the browser bundle. See [collection](collection.md) for how to reconcile it with the public counts.
 
 - `alerts.json` holds the kind, original title, date and URL for each ACSC feed item.
 - `oaic.json` stores the period label, inclusive start and end dates, number of notifications and publication URL. Six-month periods begin with July–December 2019. They track notifications to the OAIC across causes, including errors. They do not estimate named incidents or individuals. The latest launch period is [January–June 2026](https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise%2C-latest-oaic-statistics-reveal).

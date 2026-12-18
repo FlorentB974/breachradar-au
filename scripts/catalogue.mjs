@@ -1,3 +1,4 @@
+import { sourceKind } from './evidence.mjs'
 import { createHash } from 'node:crypto'
 export const fingerprint = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex')
 export const catalogue = 'https://ausdatabreaches.com/data/breaches.json'
@@ -172,21 +173,32 @@ export function convert(x, exposure, urls, now) {
   }
 }
 export function eligible(x, records) {
+  if (!Array.isArray(x.sources) || typeof x.organisation !== 'string') return false
   const key = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
+  // Treat campaign parameters, fragments and a trailing slash as the same evidence.
+  const documentKey = (url) =>
+    url
+      .split(/[?#]/, 1)[0]
+      .replace(/\/$/, '')
+      .toLowerCase()
+      .replace(/^https:\/\/www\./, 'https://')
+  const documents = new Set(x.sources.filter((url) => typeof url === 'string').map(documentKey))
   return (
     x.confidence === 'A' &&
     typeof x.disclosed === 'string' &&
     !x.disclosed.endsWith('-01') &&
-    x.sources.some(regulator) &&
-    x.status !== 'developing' &&
+    x.sources.some((url) => sourceKind(url, x.organisation)) &&
+    ['contained', 'resolved', 'investigating'].includes(x.status) &&
     x.affectedStatus !== 'attacker_claim' &&
-    x.incidentType !== 'third_party' &&
-    x.incidentType !== 'unknown' &&
+    (x.incidentType !== 'third_party' ||
+      x.sources.some((url) => sourceKind(url, x.organisation) === 'Company')) &&
     !records.some(
       (r) =>
         [r.organisation, ...(r.aliases ?? [])].some(
           (name) => key(name).includes(key(x.organisation)) || key(x.organisation).includes(key(name)),
-        ) || r.sources.some((s) => x.sources.includes(s.url)),
+        ) ||
+        (r.statement && documents.has(documentKey(r.statement))) ||
+        r.sources.some((s) => documents.has(documentKey(s.url))),
     )
   )
 }

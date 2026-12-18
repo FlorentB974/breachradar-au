@@ -26,6 +26,8 @@ import {
   explore,
   series,
   checks,
+  cleanRoute,
+  overdue,
   ausData,
 } from './register'
 import { Heading, IncidentList, External } from './ui'
@@ -33,6 +35,7 @@ import { Statistics, Ranking, Activity, StateMap } from './Charts'
 import { Explorer, Details } from './Explorer'
 import { Checker, CheckPage } from './Checker'
 import { Alerts, Guide, Privacy, Sources } from './Info'
+import { Quality } from './Quality'
 
 function Spark({ values }: { values: number[] }) {
   const path = values
@@ -66,7 +69,7 @@ function Overview() {
   )
   const metrics = [
     {
-      label: 'Tracked incidents',
+      label: 'Incident reports',
       value: incidents.length,
       icon: Radio,
       href: '#incidents',
@@ -90,7 +93,7 @@ function Overview() {
       period: 'by calendar month',
     },
     {
-      label: 'Confirmed breaches',
+      label: 'Confirmed exposure',
       value: incidents.filter((r) => r.exposure === 'Confirmed').length,
       icon: ShieldAlert,
       href: explore('exposure', 'Confirmed'),
@@ -105,13 +108,18 @@ function Overview() {
         as="h2"
         title="Incident overview"
         action={
-          <a href="#sources" className="fresh">
-            <RefreshCw size={14} /> {checks.some((s) => s.error) ? 'Partial update' : 'Updated'}{' '}
+          <a href="#quality" className="fresh">
+            <RefreshCw size={14} />{' '}
+            {overdue(updated)
+              ? 'Last catalogue check'
+              : checks.some((s) => s.error)
+                ? 'Partial update'
+                : 'Catalogue checked'}{' '}
             {displayDate(updated, true)}
           </a>
         }
       >
-        Publicly reported cyber incidents affecting Australians.
+        Public reports affecting Australians. One incident can involve several organisations.
       </Heading>
       <div className="metrics">
         {metrics.map(({ label, value, icon: Icon, href, values, period }) => (
@@ -141,8 +149,8 @@ function Overview() {
         </section>
       </div>
       <div className="stats-grid mt-5">
-        <Ranking title="Most affected industries" field="industry" />
-        <Ranking title="Common incident types" field="type" />
+        <Ranking title="Reports by industry" field="industry" />
+        <Ranking title="Reports by incident type" field="type" />
       </div>
       <p className="note mt-5">
         Coverage depends on public reporting. This register does not include every cyberattack in Australia.{' '}
@@ -157,6 +165,7 @@ const tabs = {
   statistics: 'Statistics',
   alerts: 'Alerts',
   guide: 'Protection guide',
+  quality: 'Data quality',
 }
 const names: Record<string, string> = {
   ...tabs,
@@ -164,6 +173,11 @@ const names: Record<string, string> = {
   check: 'Check my exposure',
   sources: 'Sources & methodology',
   privacy: 'Privacy & security',
+}
+function currentRoute() {
+  const hash = cleanRoute(location.hash)
+  if (hash !== location.hash) history.replaceState(null, '', hash)
+  return hash
 }
 function App() {
   const [hash, setHash] = useState(location.hash)
@@ -188,7 +202,7 @@ function App() {
   }, [light])
   useEffect(() => {
     const navigate = () => {
-      setHash(location.hash)
+      setHash(currentRoute())
       setMenu(false)
       window.scrollTo(0, 0)
       document.querySelector('main')?.focus({ preventScroll: true })
@@ -212,13 +226,15 @@ function App() {
       <Explorer
         query={new URLSearchParams(params)}
         onChange={(next) => {
-          history.replaceState(null, '', next)
-          setHash(next)
+          const safe = cleanRoute(next)
+          history.replaceState(null, '', safe)
+          setHash(safe)
         }}
       />
     ),
     incident: <Details id={id} key={id} />,
     statistics: <Statistics />,
+    quality: <Quality />,
     check: <CheckPage />,
     guide: <Guide />,
     privacy: <Privacy />,
@@ -319,6 +335,7 @@ function App() {
             4.0)
           </span>
           <div>
+            <a href="#quality">Data quality</a>
             <a href="#sources">Sources & methodology</a>
             <a href="#privacy">Privacy</a>
             <External href={repo}>GitHub</External>
@@ -328,4 +345,5 @@ function App() {
     </>
   )
 }
+currentRoute()
 createRoot(document.getElementById('root')!).render(<App />)

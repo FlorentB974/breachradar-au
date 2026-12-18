@@ -1,0 +1,203 @@
+{
+  "dismissed": [
+    "link-4e5cf5ca221e170e17d5b3625e794992fad0a80418a400da736220b1ffc3916c",
+    "link-64beb8e6922f94a65a3532311454dee07bc428bce5eb55eacba4e1b98cb457d1",
+    "link-c9d60a44b9b451fc5a4b2ebcc20d774356aa4cc76db71701af3a53c8ed0bd0a2",
+    "link-1fafff6b8e4d5e201038792cc1eeb2da95a2904b0b877df09e647926a673cca0",
+    "link-8829c6badd384341194a2ff1709549d8fb70d95457aea572e517b87029632e39",
+    "link-a8970cb354cb74e305f279179e9f54d6e8c5ad9483d34405aa73c49a094b1061"
+  ],
+  "core": [
+    {
+      "id": "2019/neoclinical",
+      "hash": "71b3d74164513cf5fd5ddc5751cbf32e44a95d46dcd39fa26acc20098d7b2ae6",
+      "reason": "C"
+    },
+    {
+      "id": "2025/sydney-tools",
+      "hash": "cb565d34e34439bacf3b986b48a5fff10b8d69676ef46799fd537234ff5389de",
+      "reason": "C"
+    },
+    {
+      "id": "2026/bazaarvoice",
+      "hash": "c346660c75294e37bc56391615db70b5b41138521d898fa28a4098aa56ddeb8b",
+      "reason": "C"
+    },
+    {
+      "id": "2026/billabong",
+      "hash": "ea058c94f2507b85281e76312405d89c657b12b208cb750557b0754ac462286d",
+      "reason": "C"
+    },
+    {
+      "id": "2026/bonds",
+      "hash": "bd07c9c5e2074f62710c67619f20454cce7f9ee72663aff1f2d414e0a4782563",
+      "reason": "C"
+    },
+    {
+      "id": "2026/meshki",
+      "hash": "f5ff34c00e38fd50b2b067614387324296df2e08521ac616bbdd57c5aee35d3a",
+      "reason": "C"
+    },
+    {
+      "id": "2026/optimizely",
+      "hash": "e3fb866035b0b35babf47440123966ea0e6b53f823883c9f7c003e1246795ad2",
+      "reason": "C"
+    },
+    {
+      "id": "2026/sheet-society",
+      "hash": "25bd1b882797475e494f2c9c797ee5f670e47d2a1f41b6d6163fa45bac424cb4",
+      "reason": "C"
+    },
+    {
+      "id": "2026/smile-team-orthodontics",
+      "hash": "1aa0d5b5cf449604db8a42decd7e7d066061a362f40801a22c3f1463cdcd7f12",
+      "reason": "C"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-health-cyber-incident",
+      "date": null,
+      "id": "link-406ba44efb3a5a6efb12cf6714fa43ab5f88c0732910ee61d07cd6738aac7699",
+      "source": "https://www.ipc.nsw.gov.au/sitemap.xml",
+      "reason": "discovery"
+    },
+    {
+      "url": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157",
+      "date": "2026-12-16",
+      "id": "link-25e00452182995e415ee69a48c4e797d7c13c8fd401f2b0be0e4233d14319222",
+      "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+      "reason": "discovery"
+    }
+  ],
+  "statements": [
+    {
+      "id": "adb-2026-4wd-supacentre",
+      "url": "https://www.4wdsupacentre.com.au/pages/announcements",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
+      "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
+    },
+    {
+      "id": "adb-2026-albury-wodonga-health",
+      "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
+      "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
+    },
+    {
+      "id": "adb-2026-childrens-cancer-institute",
+      "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
+      "latest": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5"
+    },
+    {
+      "id": "adb-2026-chung-wah-community-care",
+      "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
+      "latest": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7"
+    },
+    {
+      "id": "adb-2026-crown-resorts",
+      "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d",
+      "latest": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d"
+    },
+    {
+      "id": "adb-2026-david-jones",
+      "url": "https://www.davidjones.com/information/privacy-and-security/cyber-security-notice",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade",
+      "latest": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade"
+    },
+    {
+      "id": "adb-2026-forhealth",
+      "url": "https://www.forhealth.com.au/notification-of-cyber-incident/",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56",
+      "latest": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56"
+    },
+    {
+      "id": "adb-2026-instructure-canvas",
+      "url": "https://statements.qld.gov.au/statements/105035",
+      "checked": "2026-12-18T08:45:52.848Z",
+      "success": "2026-12-18T08:45:52.848Z",
+      "baseline": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c",
+      "latest": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c"
+    },
+    {
+      "id": "adb-2026-latrobe-community-health-service",
+      "url": "https://www.lchs.com.au/updates/",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e",
+      "latest": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e"
+    },
+    {
+      "id": "adb-2026-maytronics-australia",
+      "url": "https://www.maytronics.com.au/public-notice-dec-2026/",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed",
+      "latest": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed"
+    },
+    {
+      "id": "adb-2026-mosman-council",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/mosman-council-cyber-incident",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465",
+      "latest": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465"
+    },
+    {
+      "id": "adb-2026-mr-vitamins",
+      "url": "https://www.mrvitamins.com.au/pages/notice",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f",
+      "latest": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f"
+    },
+    {
+      "id": "adb-2026-ms-plus",
+      "url": "https://www.msplus.org.au/funraisin",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434",
+      "latest": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434"
+    },
+    {
+      "id": "adb-2026-petsure",
+      "url": "https://petsure.com.au/petsure-cyber-incident/",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9",
+      "latest": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9"
+    },
+    {
+      "id": "adb-2026-queensland-department-of-justice",
+      "url": "https://statements.qld.gov.au/statements/106626",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
+      "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
+    },
+    {
+      "id": "adb-2026-regional-australia-bank",
+      "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
+      "checked": "2026-12-18T08:49:28.504Z",
+      "success": "2026-12-18T08:49:28.504Z",
+      "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
+      "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
+    }
+  ]
+}

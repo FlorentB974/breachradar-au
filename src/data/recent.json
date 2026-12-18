@@ -1,5 +1,90 @@
 [
   {
+    "id": "amp-bank-simpology-2026",
+    "organisation": "AMP Bank",
+    "website": "https://www.amp.com.au",
+    "industry": "Finance",
+    "country": "Australia",
+    "state": null,
+    "type": "Supply chain",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-18",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": 4950,
+    "australians": null,
+    "data": [
+      "Identity documents",
+      "Mortgage application records",
+      "Personal information"
+    ],
+    "summary": "AMP Bank said an incident at its mortgage technology provider Simpology exposed home loan information for about 4,950 people. The bank said savings and transaction account information was unaffected.",
+    "actions": [
+      "Contact AMP through your usual banking channel about any unexpected request for identity documents."
+    ],
+    "sources": [
+      {
+        "title": "AMP confirms unauthorised access to home loan information through Simpology",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "date": "2026-12-18",
+        "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+      }
+    ],
+    "statement": null,
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
+  },
+  {
+    "id": "simpology-loanapp-2026",
+    "organisation": "Simpology",
+    "website": "https://simpology.com.au",
+    "industry": "Technology",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-18",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Confirmed",
+    "affected": null,
+    "australians": null,
+    "data": [
+      "Mortgage application records",
+      "Identity documents"
+    ],
+    "summary": "Simpology temporarily suspended some Loanapp services after detecting unauthorised activity. AMP Bank confirmed access to its customers’ home loan information. The number affected across all lenders remains unknown.",
+    "actions": [
+      "Check with your broker before using another method to submit home loan documents."
+    ],
+    "sources": [
+      {
+        "title": "Loan application platform suspended during investigation",
+        "publisher": "Broker Daily",
+        "kind": "Media",
+        "url": "https://www.brokerdaily.au/technology/22394-major-loan-application-platform-shut-down-after-cyber-breach",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "AMP confirms unauthorised access to home loan information through Simpology",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "date": "2026-12-18",
+        "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+      }
+    ],
+    "statement": null,
+    "aliases": [
+      "Loanapp"
+    ],
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
+  },
+  {
     "id": "cabrini-health-2026",
     "organisation": "Cabrini Health",
     "website": "https://www.cabrini.com.au",
@@ -233,6 +318,47 @@
     "statement": null,
     "verifiedAt": "2026-12-18T07:28:41Z",
     "updatedAt": "2026-12-18T07:28:41Z"
+  },
+  {
+    "id": "berri-barmera-council-2026",
+    "organisation": "Berri Barmera Council",
+    "website": "https://www.berribarmera.sa.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "SA",
+    "type": "Ransomware",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-16",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Berri Barmera Council confirmed that attackers accessed files during a ransomware incident. Its privacy assessment found no risk to individuals. The council did not identify the contents of the files.",
+    "actions": [
+      "Check unexpected requests about council services directly with the council."
+    ],
+    "sources": [
+      {
+        "title": "Important update regarding cyber incident",
+        "publisher": "Berri Barmera Council",
+        "kind": "Government",
+        "url": "https://www.berribarmera.sa.gov.au/your-council/latest-news/important-update-regarding-cyber-incident",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Riverland local news briefing on the council ransomware incident",
+        "publisher": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-16/riverland-local-news-briefing/107504874",
+        "date": "2026-12-16",
+        "kind": "Media"
+      }
+    ],
+    "statement": "https://www.berribarmera.sa.gov.au/your-council/latest-news/important-update-regarding-cyber-incident",
+    "verifiedAt": "2026-12-18T08:38:00.853Z",
+    "updatedAt": "2026-12-18T08:38:00.853Z"
   },
   {
     "id": "legal-aid-nsw-2026",
@@ -504,6 +630,91 @@
     ]
   },
   {
+    "id": "tasmania-legal-aid-2026",
+    "organisation": "Tasmania Legal Aid",
+    "website": "https://www.legalaid.tas.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "TAS",
+    "type": "Other",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-14",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Tasmania Legal Aid took its eLodge grant application service offline after detecting attempted unauthorised access. The state government said investigators had found no evidence that client information was compromised.",
+    "actions": [
+      "Contact Tasmania Legal Aid directly about any urgent application or unexpected request for case information."
+    ],
+    "sources": [
+      {
+        "title": "Ministerial statement on the eLodge incident",
+        "publisher": "Tasmanian Government",
+        "kind": "Government",
+        "url": "https://www.premier.tas.gov.au/latest-news/2026/december/statement-from-the-minister-for-innovation%2C-science-and-the-digital-economy",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Online lodgement service taken offline during investigation",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862",
+        "date": "2026-12-14"
+      }
+    ],
+    "statement": "https://www.premier.tas.gov.au/latest-news/2026/december/statement-from-the-minister-for-innovation%2C-science-and-the-digital-economy",
+    "aliases": [
+      "eLodge"
+    ],
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
+  },
+  {
+    "id": "tasmanian-government-ict-2026",
+    "organisation": "Tasmanian Government",
+    "website": "https://www.tas.gov.au",
+    "industry": "Government",
+    "country": "Australia",
+    "state": "TAS",
+    "type": "Other",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2026-12-12",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Tasmania isolated an internal system after detecting a security incident. A government spokesperson said no personal data was compromised. Public services continued without disruption.",
+    "actions": [
+      "Use official Tasmanian Government channels to check any message claiming you need to take action."
+    ],
+    "sources": [
+      {
+        "title": "Tasmanian Government reports internal IT incident",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Cybersecurity incident confirmed overnight",
+        "publisher": "Tasmanian Government",
+        "kind": "Government",
+        "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
+        "date": "2026-12-16"
+      }
+    ],
+    "statement": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
+  },
+  {
     "id": "afg-broker-websites-2026",
     "organisation": "Australian Finance Group (AFG)",
     "website": "https://afgonline.com.au",
@@ -577,11 +788,18 @@
         "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
         "date": "2026-12-10",
         "kind": "Government"
+      },
+      {
+        "title": "Report on the practitioner register breach",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/a-gs-dept-reveals-breach-of-practitioner-register-631056",
+        "date": "2026-12-11",
+        "kind": "Media"
       }
     ],
     "statement": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "bunnings-2026",
@@ -632,11 +850,18 @@
         "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf",
         "date": "2026-12-10",
         "kind": "Company"
+      },
+      {
+        "title": "Update on affected ecommerce systems",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099",
+        "date": "2026-12-14",
+        "kind": "Media"
       }
     ],
     "statement": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "jb-hi-fi-commercial-education-2026",
@@ -755,6 +980,44 @@
     ]
   },
   {
+    "id": "mcphersons-2026",
+    "organisation": "McPherson’s Limited",
+    "website": "https://www.mcphersons.com.au",
+    "industry": "Retail",
+    "country": "Australia",
+    "state": null,
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": "2026-12-09",
+    "disclosed": "2026-12-10",
+    "status": "Contained",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Unauthorised access to company systems prevented McPherson’s from fulfilling orders placed from 9 December. The company reported containment the following morning and was restoring services. Its notice did not establish whether personal information was involved.",
+    "actions": [
+      "Verify any change to order or payment instructions with your usual McPherson’s contact."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident announcement",
+        "publisher": "McPherson’s Limited",
+        "kind": "Company",
+        "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf",
+        "date": "2026-12-10"
+      }
+    ],
+    "statement": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf",
+    "aliases": [
+      "McPherson's",
+      "McPhersons"
+    ],
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
+  },
+  {
     "id": "megaport-latitude-2026",
     "organisation": "Megaport",
     "website": "https://www.megaport.com",
@@ -871,11 +1134,18 @@
         "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
         "date": "2026-12-08",
         "kind": "Company"
+      },
+      {
+        "title": "Customer and employee notifications",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/australia-post-says-data-accessed-in-cyber-incident-630976",
+        "date": "2026-12-08",
+        "kind": "Media"
       }
     ],
     "statement": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T08:22:08.054Z",
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z",
     "aliases": [
       "AusPost"
     ]
@@ -936,11 +1206,66 @@
         "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
         "date": "2026-12-08",
         "kind": "Media"
+      },
+      {
+        "title": "Impact on Australian growers and distribution",
+        "publisher": "SmartCompany",
+        "url": "https://www.smartcompany.com.au/economy/killing-us-farmers-count-cost-of-woolworths-cyber-attack/",
+        "date": "2026-12-18",
+        "kind": "Media"
+      },
+      {
+        "title": "Woolworths suspends online services",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/woolworths-shuts-off-web-properties-as-second-cyber-incident-detected-630975",
+        "date": "2026-12-08",
+        "kind": "Media"
       }
     ],
     "statement": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
-    "verifiedAt": "2026-12-18T08:22:08.054Z",
-    "updatedAt": "2026-12-18T08:22:08.054Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
+  },
+  {
+    "id": "bendigo-health-2026",
+    "organisation": "Bendigo Health",
+    "website": "https://www.bendigohealth.org.au",
+    "industry": "Healthcare",
+    "country": "Australia",
+    "state": "VIC",
+    "type": "Unauthorised access",
+    "incidentDate": null,
+    "discovered": "2026-12-03",
+    "disclosed": "2026-12-07",
+    "status": "Investigating",
+    "verification": "Confirmed",
+    "exposure": "Unknown",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "Bendigo Health confirmed unauthorised access to internal information and began investigating whose details might be involved. It reported no interruption to patient care or appointments.",
+    "actions": [
+      "Confirm unexpected enquiries about your appointment or personal details directly with Bendigo Health."
+    ],
+    "sources": [
+      {
+        "title": "Cyber security incident at Bendigo Health",
+        "publisher": "Bendigo Health",
+        "kind": "Government",
+        "url": "https://www.bendigohealth.org.au/news/page/2849",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Victorian health services report cyber incidents",
+        "publisher": "ABC News",
+        "kind": "Media",
+        "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898",
+        "date": "2026-12-17"
+      }
+    ],
+    "statement": "https://www.bendigohealth.org.au/news/page/2849",
+    "verifiedAt": "2026-12-18T08:36:25.236Z",
+    "updatedAt": "2026-12-18T08:36:25.236Z"
   },
   {
     "id": "woolworths-customer-database-2026",
@@ -2514,11 +2839,18 @@
         "url": "https://news.qantas.com/qantas-responds/2025/update-on-july-cyber-incident",
         "date": null,
         "kind": "Company"
+      },
+      {
+        "title": "Customer support and court order update",
+        "publisher": "Qantas",
+        "url": "https://news.qantas.com/qantas-responds/2025/update-on-qantas-cyber-incident-thursday-17-july-2025",
+        "date": "2025-07-17",
+        "kind": "Company"
       }
     ],
     "statement": "https://news.qantas.com/media-releases/2025/qantas-cyber-incident",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "australiansuper-2025",
@@ -2700,11 +3032,18 @@
         "url": "https://www.abc.net.au/news/2025-03-26/nsw-court-website-major-data-breach-documents-leaked/105100678",
         "date": "2025-03-26",
         "kind": "Media"
+      },
+      {
+        "title": "NSW Online Registry incident statement",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-online-registry-website-data-breach",
+        "date": "2025-03-27",
+        "kind": "Regulator"
       }
     ],
     "statement": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
-    "verifiedAt": "2026-12-18T07:28:41Z",
-    "updatedAt": "2026-12-18T07:28:41Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "lawson-medical-practice-2025",

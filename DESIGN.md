@@ -1,6 +1,6 @@
 # BreachRadar AU interface
 
-The register is designed for two tasks. Readers investigate a reported incident or check an address and decide what to do next. Keep the public record and the personal check visibly distinct. Place a plain-language explanation of data handling before the submit button.
+The register is designed for two tasks. Readers investigate a reported incident or check an address and decide what to do next. Keep the public record and the personal check visibly distinct. Identify XposedOrNot at the homepage prompt. Keep the Privacy link in the footer. Explain data handling on the privacy and exposure pages.
 
 ## Visual system
 
@@ -20,6 +20,6 @@ Use the circular sweep in the [radar mark](public/radar.svg) and the geographic 
 
 ## Layout and interaction
 
-The desktop canvas tops out at 1296px. A narrow navigation layout starts at 1023px. Below 801px the dashboard stacks charts and details, with two metrics per row. At compact widths the register switches from a table layout to labelled link rows. Keep status text visible in both colour modes and use red or amber only as redundant cues.
+The desktop canvas tops out at 1296px. A narrow navigation layout starts at 1119px. Below 801px the dashboard stacks charts and details, with two metrics per row. At compact widths the register switches from a table layout to labelled link rows. Keep status text visible in both colour modes and use red or amber only as redundant cues.
 
 Provide keyboard focus rings, labelled controls, reduced motion, a skip link and persistent routes. Sensitive input and results are excluded from share links. Verify at desktop, tablet and phone sizes after changing the map, chart or register. Check long organisation names, the unknown state, empty filters and denied requests.

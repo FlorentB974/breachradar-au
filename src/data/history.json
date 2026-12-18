@@ -1294,9 +1294,9 @@
     "country": "Australia",
     "state": "NSW",
     "type": "Unauthorised access",
-    "incidentDate": null,
+    "incidentDate": "2020-03",
     "discovered": null,
-    "disclosed": "2020-05-28",
+    "disclosed": "2020-05-14",
     "status": "Unknown",
     "verification": "Confirmed",
     "exposure": "Confirmed",
@@ -1307,9 +1307,12 @@
       "Email addresses",
       "Identity documents",
       "Bank accounts",
-      "Police checks"
+      "Police checks",
+      "Tax file numbers",
+      "Employment information",
+      "Passports"
     ],
-    "summary": "An attacker compromised 47 employee email accounts and took documents relating to up to 186,000 customers. Service NSW reported no evidence of access to its licence databases.",
+    "summary": "Attackers compromised 47 staff email accounts in March 2020. Service NSW later revised the estimate of customers whose data was stolen from up to 186,000 to about 104,000. Staff and former staff were also affected. The overall number of people remains unknown.",
     "actions": [
       "Contact the issuing authority if you receive a notice that your identity document was exposed.",
       "Check your statements and report unfamiliar transactions to your bank."
@@ -1322,10 +1325,31 @@
         "url": "https://www.service.nsw.gov.au/services/cyber-security/service-nsw-cyber-incident",
         "date": "2020-05-28",
         "kind": "Government"
+      },
+      {
+        "title": "Initial public notice of the Service NSW breach",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-nsw-privacy-commissioner-service-nsw-privacy-breach",
+        "date": "2020-05-14",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Report on the 47 compromised staff accounts",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/service-nsw-hit-by-email-compromise-attack-548134",
+        "date": "2020-05-14",
+        "kind": "Media"
+      },
+      {
+        "title": "Revised scope and notification errors",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/privacy-commissioner-statement-service-nsw-cyber-incident-december-2020",
+        "date": "2020-12-17",
+        "kind": "Regulator"
       }
     ],
-    "verifiedAt": "2026-12-18T07:29:19Z",
-    "updatedAt": "2026-12-18T07:29:19Z"
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "bluescope-2020",
@@ -1721,6 +1745,58 @@
     ],
     "verifiedAt": "2026-12-18T07:29:19Z",
     "updatedAt": "2026-12-18T07:29:19Z"
+  },
+  {
+    "id": "nsw-trainlink-bookings-2016",
+    "organisation": "NSW TrainLink",
+    "aliases": [
+      "Transport for NSW",
+      "NSW TrainLink reservations"
+    ],
+    "website": "https://transportnsw.info",
+    "industry": "Transport & travel",
+    "country": "Australia",
+    "state": "NSW",
+    "type": "Other",
+    "incidentDate": null,
+    "discovered": null,
+    "disclosed": "2016-05-27",
+    "status": "Unknown",
+    "verification": "Confirmed",
+    "exposure": "No evidence",
+    "affected": null,
+    "australians": null,
+    "data": [],
+    "summary": "NSW TrainLink suspended online reservations after a security incident. Transport for NSW initially warned customers about possible access. On 2 June it reported that investigators found no evidence of customer data compromise and that protections appeared to have prevented access to the reservation database.",
+    "actions": [
+      "Verify unexpected requests about train bookings through official Transport for NSW channels."
+    ],
+    "statement": "https://www.transport.nsw.gov.au/sites/default/files/media/documents/2017/160527-nsw-trainlink-investigates-security-compromise.pdf",
+    "sources": [
+      {
+        "title": "NSW TrainLink investigates a security incident in online reservations",
+        "publisher": "Transport for NSW",
+        "url": "https://www.transport.nsw.gov.au/sites/default/files/media/documents/2017/160527-nsw-trainlink-investigates-security-compromise.pdf",
+        "date": "2016-05-27",
+        "kind": "Government"
+      },
+      {
+        "title": "Precautionary warning about possible exposure",
+        "publisher": "NSW Information and Privacy Commission",
+        "url": "https://www.ipc.nsw.gov.au/news-events/statements/transport-nsw-investigate-possible-breach-and-privacy-commissioner-urges-people-be-vigilant",
+        "date": "2016-05-30",
+        "kind": "Regulator"
+      },
+      {
+        "title": "Transport for NSW reports the investigation outcome",
+        "publisher": "iTnews",
+        "url": "https://www.itnews.com.au/news/no-data-stolen-in-hack-nsw-transport-420376",
+        "date": "2016-06-02",
+        "kind": "Media"
+      }
+    ],
+    "verifiedAt": "2026-12-18T08:49:19.058Z",
+    "updatedAt": "2026-12-18T08:49:19.058Z"
   },
   {
     "id": "ashley-madison-2015",
