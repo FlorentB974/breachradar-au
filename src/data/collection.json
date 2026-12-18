@@ -2,29 +2,29 @@
   {
     "name": "Aus Data Breaches",
     "url": "https://ausdatabreaches.com/data/breaches.json",
-    "checked": "2026-12-18T07:33:23.440Z",
-    "success": "2026-12-18T07:33:23.440Z",
+    "checked": "2026-12-18T07:43:22.348Z",
+    "success": "2026-12-18T07:43:22.348Z",
     "error": null
   },
   {
     "name": "OAIC dataset metadata",
     "url": "https://data.gov.au/data/api/3/action/package_show?id=notifiable-data-breaches-ndb-scheme",
-    "checked": "2026-12-18T07:33:24.111Z",
-    "success": "2026-12-18T07:33:24.111Z",
+    "checked": "2026-12-18T07:43:23.049Z",
+    "success": "2026-12-18T07:43:23.049Z",
     "error": null
   },
   {
     "name": "ACSC alerts",
     "url": "https://www.cyber.gov.au/rss/alerts",
-    "checked": "2026-12-18T07:33:24.782Z",
-    "success": "2026-12-18T07:33:24.782Z",
+    "checked": "2026-12-18T07:43:24.058Z",
+    "success": "2026-12-18T07:43:24.058Z",
     "error": null
   },
   {
     "name": "ACSC advisories",
     "url": "https://www.cyber.gov.au/rss/advisories",
-    "checked": "2026-12-18T07:33:25.410Z",
-    "success": "2026-12-18T07:33:25.410Z",
+    "checked": "2026-12-18T07:43:24.710Z",
+    "success": "2026-12-18T07:43:24.710Z",
     "error": null
   }
 ]
