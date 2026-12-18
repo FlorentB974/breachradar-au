@@ -46,7 +46,7 @@ describe('incident-level catalogue comparison', () => {
       )
     const markup = render(breach)
     expect(markup).toContain('#incident/canva-2019')
-    expect(markup).toContain('XposedOrNot password details · Unknown')
+    expect(markup).toContain('Password details · Unknown')
     expect(markup).toContain('Hashed passwords')
     expect(markup).toContain('Change any affected and reused passwords')
     expect(render({ ...breach, date: '2026' })).not.toContain('#incident/')

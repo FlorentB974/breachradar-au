@@ -29,18 +29,23 @@ export function linkedIncident(breach: Breach): Incident | undefined {
 export function IncidentCoverage({ row }: { row: Incident }) {
   const status = coverageStatus(row)
   const match = status === 'listed' && linked.get(row.id)
-  const url = match ? 'https://xposedornot.com/breach/' + match.breachID : 'https://xposedornot.com/xposed'
   return (
     <p className="note">
-      <strong>Email check coverage</strong> · <External href={url}>XposedOrNot</External>{' '}
+      <strong>Email check coverage</strong> ·{' '}
       {data.unavailable
-        ? 'catalogue check unavailable.'
+        ? 'We couldn’t verify coverage on the last check.'
         : status === 'listed'
-          ? 'listed this incident for public search. A listing cannot tell you whether your address was included.'
+          ? 'This incident is searchable by email. Some affected addresses may be missing.'
           : status === 'unlisted'
-            ? 'had no listing we could find under this organisation’s name, aliases or known domain. An email check may miss this incident.'
-            : 'coverage is unverified for this incident. Check the original disclosure for guidance.'}
-      {checkedAt && ' Last successful catalogue check on ' + displayDate(checkedAt) + '.'}
+            ? 'We found no listing under this organisation’s name, aliases or known domain. An email check may miss this incident.'
+            : 'Coverage is unverified for this incident. Check the original disclosure for guidance.'}
+      {checkedAt && ' Last checked on ' + displayDate(checkedAt) + '.'}
+      {match && (
+        <>
+          {' '}
+          <External href={'https://xposedornot.com/breach/' + match.breachID}>View breach listing</External>
+        </>
+      )}
     </p>
   )
 }

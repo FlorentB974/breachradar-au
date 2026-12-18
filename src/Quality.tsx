@@ -58,7 +58,7 @@ const categories: Record<string, string> = {
 const sources = [
   ...checks.map((s) => ({ ...s, feed: feeds.find((f) => f.url === s.url), hours: 12 })),
   {
-    name: 'XposedOrNot public catalogue',
+    name: 'Email check listings',
     url: 'https://xposedornot.com/api_doc',
     success: checkedAt,
     error: coverage.unavailable ? 'Catalogue check unavailable' : null,
@@ -201,7 +201,7 @@ export function Quality() {
             </a>
           </div>
           <p className="quality-number">
-            <strong>{coverageRows[0].count}</strong> of {incidents.length} linked to XposedOrNot
+            <strong>{coverageRows[0].count}</strong> of {incidents.length} reports searchable by email
           </p>
           <div className="coverage-strip" aria-hidden>
             {coverageRows.map((row) => (
@@ -216,8 +216,8 @@ export function Quality() {
             </a>
           ))}
           <p className="note">
-            A searchable listing means we matched a public breach to this report. The provider may hold only
-            some affected addresses. No listing means we found no match by name, brand or known domain.
+            A searchable breach may include only some affected addresses. No listing means we found no match
+            by name, brand or known domain.
           </p>
           <p className="note">
             {coverage.unavailable ? 'Latest check failed. ' : ''}Last successful comparison on{' '}

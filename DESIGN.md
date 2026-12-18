@@ -1,6 +1,6 @@
 # BreachRadar AU interface
 
-The register is designed for two tasks. Readers investigate a reported incident or check an address and decide what to do next. Keep the public record and the personal check visibly distinct. Identify XposedOrNot at the homepage prompt. Keep the Privacy link in the footer. Explain data handling on the privacy and exposure pages.
+The register is designed for two tasks. Readers investigate a reported incident or check an address and decide what to do next. Keep the public record and the personal check visibly distinct. Use a direct email prompt on the homepage and keep the Privacy link in the footer. Name the service on the privacy page and credit the source once below any returned breach data.
 
 ## Visual system
 

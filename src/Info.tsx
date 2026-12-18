@@ -236,11 +236,10 @@ export function Sources() {
           </p>
           <h3>Email check coverage</h3>
           <p>
-            A daily check compares reports with the public{' '}
-            <External href="https://xposedornot.com/api_doc">XposedOrNot catalogue</External>. A reviewer must
-            link the event before we show a searchable listing. We then check the identifier, domain and year.
-            A missing listing can mean the provider used a different name. Unclear matches and failed checks
-            leave coverage unverified. These checks cannot tell you whether your address was involved.
+            Each day we compare our reports with the breaches available for email searches. A reviewer
+            confirms that the records describe the same incident. We then check the identifier, domain and
+            year. A breach listed under a different name may be missed. Coverage stays unverified if a match
+            is unclear or a check fails.
           </p>
           <p className="note">Last successful catalogue comparison · {displayDate(checkedAt, true)}</p>
           <h3>Source checks</h3>

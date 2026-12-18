@@ -55,6 +55,7 @@ test('homepage shows the email check immediately and submits once on Enter witho
   await email.press('Enter')
   const result = main.getByRole('status').filter({ hasText: 'No public matches' })
   await expect(result).toBeVisible()
+  await expect(main).not.toContainText(/xposedornot/i)
   await expect(
     result.getByRole('link', { name: 'Search Australian reports by organisation' }),
   ).toHaveAttribute('href', '#incidents')
@@ -145,7 +146,8 @@ test('data quality links to reviewed listings and related supplier reports', asy
   await expect(page.getByRole('status')).toContainText(listed + ' matching')
   if (listed) {
     await page.locator('a.table-row').first().click()
-    await expect(page.getByText(/listed this incident for public search/)).toBeVisible()
+    await expect(page.getByText(/This incident is searchable by email/)).toBeVisible()
+    await expect(page.getByRole('main')).not.toContainText(/xposedornot/i)
   }
   await page.goto('./#quality')
   await page.getByRole('link', { name: /Yotpo/ }).click()
@@ -248,6 +250,8 @@ test('only user-triggered checks send one request and public results clear on na
   await email.fill('test@example.invalid')
   await button.click()
   await expect(page.getByRole('status')).toContainText('2 public')
+  await expect(page.locator('.response').getByText(/XposedOrNot/)).toBeVisible()
+  expect((await page.locator('body').innerText()).match(/xposedornot/gi)).toHaveLength(1)
   await expect(page.getByText(/2024 · Australian domain/)).toBeVisible()
   await expect(page.getByText('International', { exact: true })).toBeVisible()
   await expect(page.getByText('HiddenEntry')).toHaveCount(0)
@@ -270,6 +274,7 @@ test('rate limits provide an official fallback', async ({ page }) => {
   await page.getByLabel('Email address', { exact: true }).fill('synthetic@example.invalid')
   await page.getByRole('button', { name: 'Check exposure' }).click()
   await expect(page.getByRole('status')).toContainText('Request limit')
+  await expect(page.getByRole('main')).not.toContainText(/xposedornot/i)
   await expect(page.locator('.response a')).toHaveAttribute('href', 'https://xposedornot.com/')
 })
 test('keyboard navigation, theme, chart tables and public warnings', async ({ page, isMobile }) => {
@@ -307,6 +312,8 @@ test('routes fit viewport and pass automated WCAG checks', async ({ page, isMobi
   ]) {
     await page.goto('./#' + route)
     await expect(page.locator('main h1')).toBeVisible()
+    if (route === 'privacy') await expect(page.getByRole('main')).toContainText('XposedOrNot')
+    else await expect(page.locator('body')).not.toContainText(/xposedornot/i)
     await page.waitForFunction(() => document.fonts.status === 'loaded')
     if (isMobile && route === 'overview') await page.getByLabel('Use light mode').click()
     await expect

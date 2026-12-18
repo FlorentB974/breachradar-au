@@ -7,12 +7,11 @@ import { linkedIncident } from './coverage'
 const service = 'https://xposedornot.com/'
 const messages = {
   invalid: 'Enter a full email address such as name@example.com.',
-  unavailable: 'We couldn’t reach XposedOrNot. Try again later or check directly with the service.',
-  unexpected: 'XposedOrNot returned a response we couldn’t verify. No conclusion is available.',
-  none: 'No public matches were found for this address in XposedOrNot’s dataset. This does not guarantee your information is safe.',
-  timeout: 'The check timed out. Try again later or use XposedOrNot directly.',
-  restricted:
-    'This result may require verification. Check directly with XposedOrNot to verify your identity.',
+  unavailable: 'The email checker is unavailable. Please try again later.',
+  unexpected: 'We couldn’t verify the response. Please try again later.',
+  none: 'No public matches were found for this address in the records checked. This does not guarantee your information is safe.',
+  timeout: 'The check timed out. Please try again later.',
+  restricted: 'You may need to verify your identity on the provider’s website to see this result.',
   aborted: 'The check was cancelled.',
 }
 function RegisterLink() {
@@ -36,7 +35,7 @@ export function Results({ result }: { result: ExposureResult }) {
             : messages[result.status]}
         </p>
         {result.status === 'none' && <RegisterLink />}
-        {result.status !== 'invalid' && <External href={service}>Check directly with XposedOrNot</External>}
+        {result.status !== 'invalid' && <External href={service}>Check on the provider’s website</External>}
       </div>
     )
   const { breaches, risk } = result
@@ -55,7 +54,7 @@ export function Results({ result }: { result: ExposureResult }) {
       <h2 role="status">
         {breaches.length} public {breaches.length === 1 ? 'breach' : 'breaches'} found
       </h2>
-      <p>XposedOrNot risk assessment · {risk ?? 'Unavailable'}</p>
+      <p>Risk assessment · {risk ?? 'Unavailable'}</p>
       <p>
         Data types and advice describe the incidents. Your individual record may have contained fewer details.
       </p>
@@ -92,14 +91,13 @@ export function Results({ result }: { result: ExposureResult }) {
           <small>
             {displayDate(b.date)}
             {report ? ' · Australian register' : b.australian ? ' · Australian domain' : ''}
-            {b.unverified && ' · Unverified by XposedOrNot'}
+            {b.unverified && ' · Unverified report'}
           </small>
           <h4>{b.url ? <External href={b.url}>{b.name}</External> : b.name}</h4>
           {b.domain && <span>{b.domain}</span>}
           <p>Potentially exposed · {b.dataTypes.join(', ') || 'Not specified'}</p>
           <p>
-            XposedOrNot password details ·{' '}
-            {b.passwords ? (b.passwordRisk ?? 'Reported, protection unknown') : 'Unknown'}
+            Password details · {b.passwords ? (b.passwordRisk ?? 'Reported, protection unknown') : 'Unknown'}
           </p>
           {report && (
             <>
@@ -116,8 +114,8 @@ export function Results({ result }: { result: ExposureResult }) {
         </article>
       ))}
       <p className="note">
-        Public matches come from <External href={service}>XposedOrNot</External>. Linked Australian reports
-        show separately reviewed information. A .au domain alone does not establish where people live.
+        Email matches from <External href={service}>XposedOrNot</External>. We review Australian reports
+        separately. A .au domain alone does not establish where people live.
       </p>
     </div>
   )
@@ -167,7 +165,7 @@ export function Checker({ homepage = false }: { homepage?: boolean }) {
             <ShieldCheck size={45} strokeWidth={1.8} />
           </div>
           <h1>Has your email appeared in a data breach?</h1>
-          <p>Enter your email address to check for matches in XposedOrNot’s global breach database.</p>
+          <p>Enter your email address to check for known breaches in Australia and overseas.</p>
         </>
       ) : (
         <>
@@ -231,16 +229,15 @@ export function CheckPage() {
             Your individual record may have contained fewer details.
           </p>
           <p>
-            Results come from XposedOrNot’s global catalogue, which differs from our Australian register.
-            Private entries may require verification on the provider’s site.{' '}
-            <a href="#quality">Check Australian coverage</a>.
+            The email check covers breaches worldwide. Some incidents in our Australian register aren’t
+            searchable by email. <a href="#quality">Check Australian coverage</a>.
           </p>
           <h3>Before you search</h3>
           <p>
-            This check sends the address in a request URL to XposedOrNot. The provider and its infrastructure
-            can process the address and your IP. This search is not anonymous.
+            Your browser sends your full email address directly to an external service. It can also see your
+            IP address.
           </p>
-          <External href={service}>Use XposedOrNot directly</External>
+          <External href={service}>Check on the provider’s website</External>
         </aside>
       </div>
     </>
