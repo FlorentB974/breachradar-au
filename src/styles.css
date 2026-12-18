@@ -1090,6 +1090,9 @@ a.quality-row:hover span {
 .source-checks ul {
   margin-top: 20px;
 }
+.watch-failures {
+  margin-top: 24px;
+}
 .source-checks li {
   display: grid;
   align-items: center;
@@ -1120,10 +1123,10 @@ a.quality-row:hover span {
     text-align: left;
     font-size: 0.76rem;
   }
-  .source-checks li > div:last-child small {
+  .source-checks > ul li > div:last-child small {
     display: none;
   }
-  .source-checks li > div:last-child::before {
+  .source-checks > ul li > div:last-child::before {
     content: 'Last success · ';
     color: var(--muted);
   }

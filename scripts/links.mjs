@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { setTimeout as wait } from 'node:timers/promises'
 import robotsParser from 'robots-parser'
+import { manualOnly } from './access.mjs'
 const agent = 'BreachRadarAU/1.0'
 const file = '.cache/links.json'
 mkdirSync('.cache', { recursive: true })
@@ -28,6 +29,7 @@ async function fetchUrl(url, method = 'GET') {
   })
   return res
 }
+for (const url of links) if (manualOnly(url)) results[url] = 'manual review'
 const queue = Object.entries(
   Object.groupBy(
     [...links].filter((x) => !results[x]),

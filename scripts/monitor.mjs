@@ -8,6 +8,10 @@ const digest = (text) => createHash('sha256').update(text).digest('hex')
 const key = (url) => url.split(/[?#]/, 1)[0].replace('https://www.', 'https://').replace(/\/$/, '')
 const linkId = (url) => 'link-' + digest(url)
 const changed = (s) => s.latest && s.latest !== s.baseline
+export const unavailableStatements = (statements) =>
+  statements
+    .filter((s) => s.checked !== s.success)
+    .map(({ id, checked, success }) => ({ id, checked, success }))
 function queueCounts(state, records) {
   const metadata = state.core.filter((item) => item.reason === 'metadata').length
   return {
@@ -21,6 +25,17 @@ function queueCounts(state, records) {
 export function validateMonitor(state, quality, records) {
   validate('monitor', state)
   validate('quality', quality)
+  const unavailable = unavailableStatements(state.statements)
+  if (
+    unavailable.length !== quality.unavailableStatements.length ||
+    unavailable.some(
+      ({ id, checked, success }) =>
+        !quality.unavailableStatements.some(
+          (item) => item.id === id && item.checked === checked && item.success === success,
+        ),
+    )
+  )
+    throw Error('Incorrect statement availability')
   const links = new Set(state.dismissed)
   for (const item of state.links) {
     if (!isDiscoveryLink(item.source, item.url) || item.id !== linkId(item.url) || links.has(item.id))
@@ -170,6 +185,7 @@ export async function monitor({
     catalogue: core.metrics,
     queue: queueCounts(state, records),
     watches,
+    unavailableStatements: unavailableStatements(statements),
     feeds,
   }
   validate('collection', status)

@@ -51,6 +51,7 @@ test('queue survives outages and feed rollover, and drops cited or dismissed lin
     review: { complete: false, pending: [] },
   }
   const outage = await run({
+    now: '2026-12-18T06:00:00.000Z',
     previous: first.state,
     checks: first.status,
     core: failed,
@@ -65,6 +66,9 @@ test('queue survives outages and feed rollover, and drops cited or dismissed lin
   })
   expect(outage.quality.feeds.find((s) => s.url === feed.url)).toMatchObject({ matched: null, pending: 1 })
   expect(outage.quality.watches.failed).toBe(1)
+  expect(outage.quality.unavailableStatements).toEqual([
+    { id: row.id, checked: '2026-12-18T06:00:00.000Z', success: now },
+  ])
   expect((await run({ core: failed })).review.complete).toBe(false)
   const rolled = await run({
     previous: first.state,

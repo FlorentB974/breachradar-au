@@ -15,6 +15,8 @@ The [ASX terms](https://www.asx.com.au/legals/terms-of-use.html) restrict automa
 
 ## Scope and failure handling
 
+The [manual review list](../scripts/access.mjs) excludes restricted hosts from both automated source reading and the link checker, even when a URL appears in a citation. Maintain it when reviewing new publishers. The dashboard reports feed health separately from any individual disclosures awaiting a successful recheck.
+
 Each adapter calls the shared reader once for its fixed index. The reader checks robots rules, delays requests, refuses redirects and caps time and response size. Discovery limits the response to 512 KiB and rejects XML with entity declarations or a document type. A candidate must match its publisher’s exact HTTPS host and path pattern. Query strings, fragments and path traversal are excluded. The iTnews index itself has a fixed category selector.
 
 The scanner matches incident terms in the article address or filename and deduplicates matching URLs. It discards titles, descriptions and other feed fields. It never fetches candidate pages, submits email addresses or processes breach records. A valid index with no incident links yields an empty list. An unreadable index or one with no recognisable publisher links reports a failure.

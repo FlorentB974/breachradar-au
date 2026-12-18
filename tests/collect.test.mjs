@@ -223,6 +223,14 @@ describe('collection safeguards', () => {
       .mockResolvedValueOnce(new Response('User-agent: *\nDisallow: /private'))
       .mockResolvedValueOnce(new Response('', { status: 302 }))
     const load = createReader(request, async () => {})
+    for (const url of [
+      'https://announcements.asx.com.au/notice',
+      'https://www.woolworthsgroup.com.au/news',
+      'https://investors.afgonline.com.au/announcements',
+    ]) {
+      await expect(load(url)).rejects.toThrow('Manual review')
+    }
+    expect(request).not.toHaveBeenCalled()
     await expect(load('https://www.oaic.gov.au/private/page')).rejects.toThrow('Excluded')
     await expect(load(direct)).rejects.toThrow('302')
     expect(request).toHaveBeenCalledTimes(2)

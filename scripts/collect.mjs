@@ -14,6 +14,7 @@ import {
 } from './catalogue.mjs'
 import { sourceKind, supportsNotice } from './evidence.mjs'
 import { validate, validateRegister } from './schema.mjs'
+import { manualOnly } from './access.mjs'
 
 const agent = 'BreachRadarAU/1.0'
 const feedsLimit = 512 * 1024
@@ -51,6 +52,7 @@ export function createReader(request = fetch, sleep = wait) {
       signal: AbortSignal.timeout(15_000),
     })
   return async (url, limit = 4 * 1024 * 1024) => {
+    if (manualOnly(url)) throw new SourceError('Manual review only')
     const origin = new URL(url).origin
     if (!policies.has(origin)) {
       const robotsUrl = origin + '/robots.txt'

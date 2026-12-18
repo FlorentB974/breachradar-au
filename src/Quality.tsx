@@ -16,6 +16,7 @@ import coverage from './data/coverage.json'
 import snapshot from './data/quality.json'
 
 const { queue, watches, feeds } = snapshot
+const unavailable: { id: string; checked: string; success: string | null }[] = snapshot.unavailableStatements
 const catalogue: { entries: number; checked: number; failed: number; published: number } | null =
   snapshot.catalogue
 const outstanding = Object.values(queue).reduce((sum, n) => sum + n, 0)
@@ -73,7 +74,7 @@ function SourceChecks() {
       <div className="panel-head">
         <h2>Source freshness</h2>
         <span>
-          {fresh} of {sources.length} current
+          {fresh} of {sources.length} feeds current
         </span>
       </div>
       <p className="note">
@@ -117,6 +118,32 @@ function SourceChecks() {
           )
         })}
       </ul>
+      {unavailable.length > 0 && (
+        <div className="watch-failures">
+          <h3>Disclosures awaiting a successful recheck</h3>
+          <p className="note">
+            These individual pages could not be verified on the last attempt. Their published reports remain
+            available.
+          </p>
+          <ul>
+            {unavailable.map(({ id, checked, success }) => (
+              <li key={id}>
+                <a className="text-link" href={'#incident/' + id}>
+                  {incidents.find((r) => r.id === id)?.organisation} <ArrowRight size={15} />
+                </a>
+                <span className="needs-check">
+                  <CircleAlert size={16} aria-hidden />
+                  Unavailable
+                </span>
+                <div>
+                  <small>Attempted {displayDate(checked, true)}</small>
+                  {success ? 'Last success ' + displayDate(success, true) : 'No successful recheck'}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <p className="note">
         The ASX scan covers only the issuers listed here. We retain previous data when a source fails.{' '}
         <a href="#sources">Sources and methods</a>

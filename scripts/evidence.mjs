@@ -20,7 +20,6 @@ const issuers = new Map(
     'www.nab.com.au': 'National Australia Bank',
     'www.telstra.com.au': 'Telstra',
     'www.optus.com.au': 'Optus',
-    'www.medibank.com.au': 'Medibank',
     'www.sydney.edu.au': 'University of Sydney',
     'www.westernsydney.edu.au': 'Western Sydney University',
     'www.anu.edu.au': 'Australian National University',

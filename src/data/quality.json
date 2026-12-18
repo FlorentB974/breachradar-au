@@ -55,5 +55,17 @@
       "matched": 6,
       "pending": 0
     }
+  ],
+  "unavailableStatements": [
+    {
+      "id": "adb-2026-regis-healthcare",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null
+    },
+    {
+      "id": "bunnings-2026",
+      "checked": "2026-12-18T08:54:04.966Z",
+      "success": null
+    }
   ]
 }

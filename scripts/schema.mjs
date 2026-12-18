@@ -121,6 +121,7 @@ export const schemas = {
     catalogue: optional(object({ entries: total, checked: total, failed: total, published: total })),
     queue: object({ catalogue: total, discovery: total, followup: total, metadata: total, impact: total }),
     watches: object({ monitored: total, checked: total, failed: total }),
+    unavailableStatements: array(object({ id: record.id, checked: timestamp, success: optional(timestamp) })),
     feeds: array(
       object({
         url,
