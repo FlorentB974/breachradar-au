@@ -731,10 +731,6 @@ a.table-row:hover,
 .home-check input {
   font-size: 1rem;
 }
-.checker form .note {
-  grid-column: 1 / -1;
-  margin: 0;
-}
 .home-check .response {
   max-width: 74ch;
 }

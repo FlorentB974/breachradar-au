@@ -29,12 +29,12 @@ test('homepage shows the email check immediately and submits once on Enter witho
   const heading = main.locator('h1')
   const email = main.getByLabel('Email address', { exact: true })
   const submit = main.getByRole('button', { name: 'Check my email', exact: true })
-  const privacy = main.locator('form').getByRole('link', { name: 'Privacy', exact: true })
+  const privacy = page.getByRole('contentinfo').getByRole('link', { name: 'Privacy', exact: true })
   await expect(privacy).toHaveAttribute('href', '#privacy')
-  await expect(main.locator('form .note')).toHaveText('Privacy')
+  await expect(page.locator('a[href="#privacy"]')).toHaveCount(1)
   await expect(heading).toHaveText('Has your email appeared in a data breach?')
   await page.waitForFunction(() => document.fonts.status === 'loaded')
-  for (const element of [heading, email, submit, privacy]) {
+  for (const element of [heading, email, submit]) {
     await expect(element).toBeVisible()
     await expect(element).toBeInViewport({ ratio: 1 })
   }
@@ -146,7 +146,8 @@ test('only user-triggered checks send one request and public results clear on na
     })
   })
   await page.goto('./#check')
-  await expect(page.locator('form .note')).toHaveText('Privacy')
+  await expect(page.locator('a[href="#privacy"]')).toHaveCount(1)
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Privacy' })).toBeVisible()
   const email = page.getByLabel('Email address', { exact: true })
   const button = page.getByRole('button', { name: 'Check exposure' })
   await email.fill('invalid')

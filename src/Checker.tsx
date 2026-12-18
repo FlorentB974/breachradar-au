@@ -158,9 +158,6 @@ export function Checker({ homepage = false }: { homepage?: boolean }) {
           {loading ? 'Checking…' : homepage ? 'Check my email' : 'Check exposure'}
           <ArrowRight size={17} />
         </button>
-        <p className="note">
-          <a href="#privacy">Privacy</a>
-        </p>
       </form>
       {result && (
         <>
