@@ -29,9 +29,12 @@ test('homepage shows the email check immediately and submits once on Enter witho
   const heading = main.locator('h1')
   const email = main.getByLabel('Email address', { exact: true })
   const submit = main.getByRole('button', { name: 'Check my email', exact: true })
+  const privacy = main.locator('form').getByRole('link', { name: 'Privacy', exact: true })
+  await expect(privacy).toHaveAttribute('href', '#privacy')
+  await expect(main.locator('form .note')).toHaveText('Privacy')
   await expect(heading).toHaveText('Has your email appeared in a data breach?')
   await page.waitForFunction(() => document.fonts.status === 'loaded')
-  for (const element of [heading, email, submit, main.locator('#privacy-notice')]) {
+  for (const element of [heading, email, submit, privacy]) {
     await expect(element).toBeVisible()
     await expect(element).toBeInViewport({ ratio: 1 })
   }
@@ -67,6 +70,8 @@ test('homepage shows the email check immediately and submits once on Enter witho
   expect(calls).toEqual([
     'https://api.xposedornot.com/v1/breach-analytics?email=' + encodeURIComponent(address),
   ])
+  await privacy.click()
+  await expect(page.getByRole('heading', { name: 'Privacy & security' })).toBeVisible()
 })
 test('overview, interactive chart and geographic filters', async ({ page }) => {
   const errors: string[] = []
@@ -141,6 +146,7 @@ test('only user-triggered checks send one request and public results clear on na
     })
   })
   await page.goto('./#check')
+  await expect(page.locator('form .note')).toHaveText('Privacy')
   const email = page.getByLabel('Email address', { exact: true })
   const button = page.getByRole('button', { name: 'Check exposure' })
   await email.fill('invalid')

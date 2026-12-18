@@ -710,10 +710,12 @@ a.table-row:hover,
   margin: 7px 0 21px;
   font-size: 1rem;
 }
-.home-check form {
+.checker form {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
   gap: 12px;
+}
+.home-check form {
+  grid-template-columns: minmax(0, 1fr) auto;
   max-width: min(75%, 830px);
 }
 .home-check .primary {
@@ -729,7 +731,7 @@ a.table-row:hover,
 .home-check input {
   font-size: 1rem;
 }
-.home-check form .note {
+.checker form .note {
   grid-column: 1 / -1;
   margin: 0;
 }

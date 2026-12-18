@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, Mail, ShieldCheck, LockKeyhole } from 'lucide-react'
+import { ArrowRight, Mail, ShieldCheck } from 'lucide-react'
 import { checkExposure, type ExposureResult } from './xon'
 import { External, Heading } from './ui'
 import { displayDate } from './register'
@@ -151,19 +151,16 @@ export function Checker({ homepage = false }: { homepage?: boolean }) {
             spellCheck={false}
             autoComplete="off"
             disabled={loading}
-            aria-describedby="privacy-notice"
             onInput={() => setResult(undefined)}
           />
         </label>
-        <p id="privacy-notice" className="note">
-          <LockKeyhole aria-hidden size={14} />
-          Only check your own email. <External href={service}>XposedOrNot</External> receives your full
-          address when you submit. We don’t save it or your results. <a href="#privacy">Privacy</a>
-        </p>
         <button className="primary" disabled={loading}>
           {loading ? 'Checking…' : homepage ? 'Check my email' : 'Check exposure'}
           <ArrowRight size={17} />
         </button>
+        <p className="note">
+          <a href="#privacy">Privacy</a>
+        </p>
       </form>
       {result && (
         <>
