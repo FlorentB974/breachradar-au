@@ -287,64 +287,64 @@
     {
       "id": "adb-2026-ms-plus",
       "url": "https://www.msplus.org.au/funraisin",
-      "checked": "2026-12-18T08:49:28.504Z",
-      "success": "2026-12-18T08:49:28.504Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434",
       "latest": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434"
     },
     {
       "id": "adb-2026-petsure",
       "url": "https://petsure.com.au/petsure-cyber-incident/",
-      "checked": "2026-12-18T08:49:28.504Z",
-      "success": "2026-12-18T08:49:28.504Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9",
       "latest": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9"
     },
     {
       "id": "adb-2026-queensland-department-of-justice",
       "url": "https://statements.qld.gov.au/statements/106626",
-      "checked": "2026-12-18T08:49:28.504Z",
-      "success": "2026-12-18T08:49:28.504Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
       "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
     },
     {
       "id": "adb-2026-regional-australia-bank",
       "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
-      "checked": "2026-12-18T08:49:28.504Z",
-      "success": "2026-12-18T08:49:28.504Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
     },
     {
       "id": "adb-2026-regis-healthcare",
       "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": null,
-      "baseline": null,
-      "latest": null
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
+      "baseline": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec",
+      "latest": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec"
     },
     {
       "id": "adb-2026-st-vincents-hospital-melbourne",
       "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
       "latest": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b"
     },
     {
       "id": "australia-post-2026",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
       "latest": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c"
     },
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T11:57:02.366Z",
+      "success": "2026-12-19T11:57:02.366Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
