@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-19T16:58:39.159Z",
+  "checkedAt": "2026-12-19T21:13:38.312Z",
   "catalogue": {
-    "entries": 349,
+    "entries": 351,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 31,
+    "catalogue": 33,
     "discovery": 3,
     "followup": 0,
     "impact": 0,
@@ -16,9 +16,14 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 1
   },
   "unavailableStatements": [
+    {
+      "id": "adb-2026-albury-wodonga-health",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-18T21:54:52.862Z"
+    },
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-19T05:03:09.871Z",

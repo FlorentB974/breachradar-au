@@ -79,6 +79,16 @@
       "reason": "A"
     },
     {
+      "id": "2026/engineers-australia",
+      "hash": "740ad192a0e08361e7c283a289812a06aea16795d8facdfa556cc134c6465f0b",
+      "reason": "A"
+    },
+    {
+      "id": "2026/hearing-australia",
+      "hash": "1ec16bd731f72cc09cfcf7c190ddf7eec78b2351a59fae16015e65549b725133",
+      "reason": "A"
+    },
+    {
       "id": "2026/isentia",
       "hash": "ddcb1d85da50e00638df1045545e1496ce5fccd1fbed9a6c1f36475f620fc246",
       "reason": "B"
@@ -191,15 +201,15 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-18T21:54:52.862Z",
-      "success": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-19T21:13:38.312Z",
       "success": "2026-12-18T21:54:52.862Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
@@ -207,16 +217,16 @@
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-18T21:54:52.862Z",
-      "success": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-18T21:54:52.862Z",
-      "success": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7"
     },
@@ -415,32 +425,32 @@
     {
       "id": "nsw-health-dental-2026",
       "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd",
       "latest": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd"
     },
     {
       "id": "nsw-police-provider-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
     {
       "id": "quest-august-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24",
       "latest": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24"
     },
     {
       "id": "quest-rms-october-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T21:13:38.312Z",
+      "success": "2026-12-19T21:13:38.312Z",
       "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
       "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
     },
