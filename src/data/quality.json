@@ -1,24 +1,29 @@
 {
-  "checkedAt": "2026-12-18T21:54:52.862Z",
+  "checkedAt": "2026-12-19T05:03:09.871Z",
   "catalogue": {
-    "entries": 346,
+    "entries": 349,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 28,
+    "catalogue": 31,
     "discovery": 3,
     "followup": 0,
     "impact": 0,
     "metadata": 0
   },
   "watches": {
-    "monitored": 36,
+    "monitored": 35,
     "checked": 8,
     "failed": 1
   },
   "unavailableStatements": [
+    {
+      "id": "adb-2026-david-jones",
+      "checked": "2026-12-19T05:03:09.871Z",
+      "success": "2026-12-18T08:45:52.848Z"
+    },
     {
       "id": "adb-2026-regis-healthcare",
       "checked": "2026-12-18T08:54:04.966Z",
