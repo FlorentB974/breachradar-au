@@ -351,7 +351,7 @@
     {
       "id": "bunnings-2026",
       "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
-      "checked": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T16:58:39.159Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -359,31 +359,31 @@
     {
       "id": "cabrini-health-2026",
       "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7",
       "latest": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7"
     },
     {
       "id": "corrective-services-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7",
       "latest": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7"
     },
     {
       "id": "crows-nest-soul-pattinson-2026",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
-      "checked": "2026-12-18T08:54:04.966Z",
-      "success": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d",
       "latest": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d"
     },
     {
       "id": "family-dispute-resolution-register-2026",
       "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
-      "checked": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T16:58:39.159Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -391,24 +391,24 @@
     {
       "id": "legal-aid-nsw-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
     {
       "id": "monash-ivf-2026",
       "url": "https://monashivf.com/statement-from-monash-ivf/",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448",
       "latest": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448"
     },
     {
       "id": "nab-ddos-2026",
       "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
-      "checked": "2026-12-18T17:41:28.848Z",
-      "success": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T16:58:39.159Z",
+      "success": "2026-12-19T16:58:39.159Z",
       "baseline": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334",
       "latest": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334"
     },

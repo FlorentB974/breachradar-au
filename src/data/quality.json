@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T11:57:02.366Z",
+  "checkedAt": "2026-12-19T16:58:39.159Z",
   "catalogue": {
     "entries": 349,
     "checked": 0,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 0
+    "failed": 2
   },
   "unavailableStatements": [
     {
@@ -26,12 +26,12 @@
     },
     {
       "id": "bunnings-2026",
-      "checked": "2026-12-18T08:54:04.966Z",
+      "checked": "2026-12-19T16:58:39.159Z",
       "success": null
     },
     {
       "id": "family-dispute-resolution-register-2026",
-      "checked": "2026-12-18T17:41:28.848Z",
+      "checked": "2026-12-19T16:58:39.159Z",
       "success": null
     },
     {
