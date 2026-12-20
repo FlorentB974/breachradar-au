@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:13:38.312Z",
+  "checkedAt": "2026-12-20T04:53:46.725Z",
   "catalogue": {
     "entries": 351,
     "checked": 0,
@@ -7,7 +7,7 @@
     "published": 0
   },
   "queue": {
-    "catalogue": 33,
+    "catalogue": 34,
     "discovery": 3,
     "followup": 0,
     "impact": 0,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 1
+    "failed": 2
   },
   "unavailableStatements": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "id": "adb-2026-david-jones",
-      "checked": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
       "success": "2026-12-18T08:45:52.848Z"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "tasmanian-government-ict-2026",
-      "checked": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-20T04:53:46.725Z",
       "success": null
     }
   ],

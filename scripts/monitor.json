@@ -29,6 +29,11 @@
       "reason": "C"
     },
     {
+      "id": "2026/4cyte-pathology",
+      "hash": "78db8fe5f8a64b945da989b2259e5cec610ec64da3c45508a31e09aee795ff22",
+      "reason": "changed"
+    },
+    {
       "id": "2026/acnc",
       "hash": "a07c3275194b6a93acea2b6c4e79d8d73ac9ba90baad11273ad0997edd8f260d",
       "reason": "changed"
@@ -233,15 +238,15 @@
     {
       "id": "adb-2026-crown-resorts",
       "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update",
-      "checked": "2026-12-19T05:03:09.871Z",
-      "success": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d",
       "latest": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d"
     },
     {
       "id": "adb-2026-david-jones",
       "url": "https://www.davidjones.com/information/privacy-and-security/cyber-security-notice",
-      "checked": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
       "success": "2026-12-18T08:45:52.848Z",
       "baseline": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade",
       "latest": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade"
@@ -249,24 +254,24 @@
     {
       "id": "adb-2026-forhealth",
       "url": "https://www.forhealth.com.au/notification-of-cyber-incident/",
-      "checked": "2026-12-19T05:03:09.871Z",
-      "success": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56",
       "latest": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56"
     },
     {
       "id": "adb-2026-instructure-canvas",
       "url": "https://statements.qld.gov.au/statements/105035",
-      "checked": "2026-12-19T05:03:09.871Z",
-      "success": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c",
       "latest": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c"
     },
     {
       "id": "adb-2026-latrobe-community-health-service",
       "url": "https://www.lchs.com.au/updates/",
-      "checked": "2026-12-19T05:03:09.871Z",
-      "success": "2026-12-19T05:03:09.871Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e",
       "latest": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e"
     },
@@ -457,15 +462,15 @@
     {
       "id": "tafe-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
-      "checked": "2026-12-18T21:54:52.862Z",
-      "success": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
       "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
     },
     {
       "id": "tasmanian-government-ict-2026",
       "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
-      "checked": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-20T04:53:46.725Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -473,8 +478,8 @@
     {
       "id": "victoria-education-2026",
       "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
-      "checked": "2026-12-18T21:54:52.862Z",
-      "success": "2026-12-18T21:54:52.862Z",
+      "checked": "2026-12-20T04:53:46.725Z",
+      "success": "2026-12-20T04:53:46.725Z",
       "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
       "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }
