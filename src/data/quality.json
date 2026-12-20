@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T04:53:46.725Z",
+  "checkedAt": "2026-12-20T12:05:04.881Z",
   "catalogue": {
-    "entries": 351,
+    "entries": 352,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 34,
+    "catalogue": 35,
     "discovery": 3,
     "followup": 0,
     "impact": 0,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 0
   },
   "unavailableStatements": [
     {
@@ -61,13 +61,13 @@
     {
       "url": "https://www.ipc.nsw.gov.au/sitemap.xml",
       "kind": "Government",
-      "matched": 14,
+      "matched": null,
       "pending": 1
     },
     {
       "url": "https://www.ag.gov.au/sitemap.xml",
       "kind": "Government",
-      "matched": 1,
+      "matched": null,
       "pending": 0
     },
     {
