@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T17:16:59.797Z",
+  "checkedAt": "2026-12-20T21:30:55.852Z",
   "catalogue": {
     "entries": 353,
     "checked": 0,
@@ -8,7 +8,7 @@
   },
   "queue": {
     "catalogue": 36,
-    "discovery": 3,
+    "discovery": 5,
     "followup": 0,
     "impact": 0,
     "metadata": 0
@@ -16,14 +16,9 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 0
   },
   "unavailableStatements": [
-    {
-      "id": "adb-2026-albury-wodonga-health",
-      "checked": "2026-12-19T21:13:38.312Z",
-      "success": "2026-12-18T21:54:52.862Z"
-    },
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-20T04:53:46.725Z",
@@ -73,8 +68,8 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": 9,
-      "pending": 2
+      "matched": 10,
+      "pending": 4
     },
     {
       "url": "https://www.smartcompany.com.au/information-technology/feed/",
