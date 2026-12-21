@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T21:30:55.852Z",
+  "checkedAt": "2026-12-21T05:29:05.020Z",
   "catalogue": {
-    "entries": 353,
+    "entries": 355,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 36,
+    "catalogue": 41,
     "discovery": 5,
     "followup": 0,
     "impact": 0,
@@ -16,12 +16,12 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 0
+    "failed": 1
   },
   "unavailableStatements": [
     {
       "id": "adb-2026-david-jones",
-      "checked": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
       "success": "2026-12-18T08:45:52.848Z"
     },
     {
@@ -68,7 +68,7 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": 10,
+      "matched": 9,
       "pending": 4
     },
     {

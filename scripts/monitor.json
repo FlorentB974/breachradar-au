@@ -29,6 +29,11 @@
       "reason": "C"
     },
     {
+      "id": "2026/1bill",
+      "hash": "2e465ddfe109e0bb44b72bb436378f32bbff0e916e32bf5d5b506f190dfa87c7",
+      "reason": "changed"
+    },
+    {
       "id": "2026/4cyte-pathology",
       "hash": "78db8fe5f8a64b945da989b2259e5cec610ec64da3c45508a31e09aee795ff22",
       "reason": "changed"
@@ -49,9 +54,19 @@
       "reason": "changed"
     },
     {
+      "id": "2026/austin-health",
+      "hash": "50129f8f601bb592101c21e25ee82032ac08aa0a7998d26e9a67862be2454ff6",
+      "reason": "changed"
+    },
+    {
       "id": "2026/bazaarvoice",
       "hash": "c346660c75294e37bc56391615db70b5b41138521d898fa28a4098aa56ddeb8b",
       "reason": "C"
+    },
+    {
+      "id": "2026/beacon-lighting",
+      "hash": "b7ea046b1fcb803f7c7e7f47be7d399c9ed4d2df1c08cc81bddb63e33fecd928",
+      "reason": "B"
     },
     {
       "id": "2026/bed-threads",
@@ -164,6 +179,11 @@
       "reason": "B"
     },
     {
+      "id": "2026/san-churro",
+      "hash": "d03dd0f47d9264c1afcd3d5b19ec1fef6a5a40d71f1b5b35558f04f066162b5c",
+      "reason": "B"
+    },
+    {
       "id": "2026/sheet-society",
       "hash": "25bd1b882797475e494f2c9c797ee5f670e47d2a1f41b6d6163fa45bac424cb4",
       "reason": "C"
@@ -182,6 +202,11 @@
       "id": "2026/strandbags",
       "hash": "3c9965e5ffbd483105a44b19f40e1f22e3854cb94d491f07f48ad825722f33a8",
       "reason": "B"
+    },
+    {
+      "id": "2026/teamm8",
+      "hash": "275d953560059398b7688daa8808a52ee3e7c301a95ad13c26c89af926d94f6a",
+      "reason": "changed"
     },
     {
       "id": "2026/the-future-collective-company",
@@ -262,15 +287,15 @@
     {
       "id": "adb-2026-crown-resorts",
       "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d",
       "latest": "0a00aea2e78127a87c9a49cb81b942a2b64136e3467e206813bbfb848176a72d"
     },
     {
       "id": "adb-2026-david-jones",
       "url": "https://www.davidjones.com/information/privacy-and-security/cyber-security-notice",
-      "checked": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
       "success": "2026-12-18T08:45:52.848Z",
       "baseline": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade",
       "latest": "1243854f622c72ac028b1514b40772f0a081c180004d22137b76b1938273fade"
@@ -278,24 +303,24 @@
     {
       "id": "adb-2026-forhealth",
       "url": "https://www.forhealth.com.au/notification-of-cyber-incident/",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56",
       "latest": "c6af2b5c758c1d54fc42f6b92066b9344f612692c354eb68bf98b40a3e445f56"
     },
     {
       "id": "adb-2026-instructure-canvas",
       "url": "https://statements.qld.gov.au/statements/105035",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c",
       "latest": "9188e7d8c987d41c3259ef9a3865868a3ffe58593fff8f5c24a171584e13f59c"
     },
     {
       "id": "adb-2026-latrobe-community-health-service",
       "url": "https://www.lchs.com.au/updates/",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e",
       "latest": "6e007133a8e12e959aa8ce95de32afa2195188890d7b6c62996f34a6d643b13e"
     },
@@ -462,24 +487,24 @@
     {
       "id": "nsw-police-provider-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-19T21:13:38.312Z",
-      "success": "2026-12-19T21:13:38.312Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
     {
       "id": "quest-august-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
-      "checked": "2026-12-19T21:13:38.312Z",
-      "success": "2026-12-19T21:13:38.312Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24",
       "latest": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24"
     },
     {
       "id": "quest-rms-october-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
-      "checked": "2026-12-19T21:13:38.312Z",
-      "success": "2026-12-19T21:13:38.312Z",
+      "checked": "2026-12-21T05:29:05.020Z",
+      "success": "2026-12-21T05:29:05.020Z",
       "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
       "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
     },
