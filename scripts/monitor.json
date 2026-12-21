@@ -39,6 +39,11 @@
       "reason": "changed"
     },
     {
+      "id": "2026/4wd-supacentre",
+      "hash": "5e8e33b09813545b7f0c05b33a1fbbcae9d98009ecb5855eef6edc232a05d2a7",
+      "reason": "changed"
+    },
+    {
       "id": "2026/acnc",
       "hash": "a07c3275194b6a93acea2b6c4e79d8d73ac9ba90baad11273ad0997edd8f260d",
       "reason": "changed"
@@ -99,9 +104,34 @@
       "reason": "B"
     },
     {
+      "id": "2026/calvary-christian-college",
+      "hash": "79135806fe156ccf4aa00150267b7fab5249bf988c13ee90c5f2e6a60b5d5e88",
+      "reason": "B"
+    },
+    {
+      "id": "2026/capcom",
+      "hash": "af8e6f730c8e6873655e533bfbd86f9295a453c1d064c32ce4a0396d0c93ede3",
+      "reason": "B"
+    },
+    {
+      "id": "2026/crown-resorts-hotel-reservations",
+      "hash": "24360eceb148e7119516c303c686c22073189b1fcf33034f7ef3a94224cbe5dd",
+      "reason": "A"
+    },
+    {
       "id": "2026/designer-appliances",
       "hash": "d8028cfcff1883f38d3a0c094b976eb83717537cbea0d8ee5534179553a55b3b",
       "reason": "A"
+    },
+    {
+      "id": "2026/eckersleys",
+      "hash": "589aa258526b1b93adb4682a15ce6cc82b336d0a06a875fd0b0f151d0452e229",
+      "reason": "C"
+    },
+    {
+      "id": "2026/endota",
+      "hash": "92745d328b0e579fd9e5c8b0b61ddb5700bfa2743f9d8dbc2f23118a1176d54a",
+      "reason": "C"
     },
     {
       "id": "2026/engineers-australia",
@@ -109,9 +139,19 @@
       "reason": "A"
     },
     {
+      "id": "2026/frank-body",
+      "hash": "261ee65624e45e7c6b8414b770cdf8b64098285850548c2c5fab9696d55c56f8",
+      "reason": "A"
+    },
+    {
       "id": "2026/hearing-australia",
       "hash": "1ec16bd731f72cc09cfcf7c190ddf7eec78b2351a59fae16015e65549b725133",
       "reason": "A"
+    },
+    {
+      "id": "2026/independence-australia",
+      "hash": "9eb7000796cc7f2946f64f023f93dddd0c34d82a339749efcea2f8547484e11a",
+      "reason": "B"
     },
     {
       "id": "2026/isentia",
@@ -139,6 +179,11 @@
       "reason": "A"
     },
     {
+      "id": "2026/macquarrie",
+      "hash": "ed056e6487cce8af56faf5050d2876639960b90c978be297cff2cd389ef5b3d0",
+      "reason": "B"
+    },
+    {
       "id": "2026/meshki",
       "hash": "f5ff34c00e38fd50b2b067614387324296df2e08521ac616bbdd57c5aee35d3a",
       "reason": "C"
@@ -154,9 +199,39 @@
       "reason": "B"
     },
     {
+      "id": "2026/mx-store",
+      "hash": "a4e5ad828e34ddf2f689e49f9e9165c738d3ee96010e6cb48bec395dc17d0be6",
+      "reason": "B"
+    },
+    {
+      "id": "2026/my-aged-care",
+      "hash": "849f1e4955b7c4f198b0ac79fe7fe1dabcd71284875b25d0071990886acc329b",
+      "reason": "A"
+    },
+    {
       "id": "2026/nala",
       "hash": "f824afc2299d2b2b3f7f10286c74b6132d2d8560ad11fd8d13c10e10c8fc623c",
       "reason": "C"
+    },
+    {
+      "id": "2026/nick-scali",
+      "hash": "266d4035f82556d1fe2481fe017ccdaa6fff10303ea3b0ff3d0039228a83e204",
+      "reason": "A"
+    },
+    {
+      "id": "2026/nsw-epa-contaminated-land",
+      "hash": "1f48368ca9b0d548cb9f9d4267c648fbbfca4cf3ece58e67e8592b8c7b0be22e",
+      "reason": "A"
+    },
+    {
+      "id": "2026/nsw-epa-litter-portals",
+      "hash": "28226db7ff0e3bcebcea7f439718b94a15a1524072c5ba6163f72ce0526f5ba7",
+      "reason": "A"
+    },
+    {
+      "id": "2026/officeworks-moorup",
+      "hash": "578385fdcb7401628048ecc229b997761ebdeb65ba150ea50b382e4773fc2903",
+      "reason": "A"
     },
     {
       "id": "2026/optimizely",
@@ -174,8 +249,23 @@
       "reason": "C"
     },
     {
+      "id": "2026/penfold-motors",
+      "hash": "fe9c6cb3d232552cb244660e8fc27956e8927daf213336c7065e6b02b05a9234",
+      "reason": "B"
+    },
+    {
       "id": "2026/pushys",
       "hash": "8c45c62c6ea2d600dc0114df0e3d5862f43d483a93183e1a0b8e68e5744c8616",
+      "reason": "B"
+    },
+    {
+      "id": "2026/redcat",
+      "hash": "27cf81a83aa8e72b8b3dd3ef826d19b356bdcd557caa142089997e0c31111554",
+      "reason": "B"
+    },
+    {
+      "id": "2026/revolut",
+      "hash": "67c9930be621ff4ab85f51b2e7faaf3c676132f6e5ec8adb3d956ff779c2a4ef",
       "reason": "B"
     },
     {
@@ -211,6 +301,16 @@
     {
       "id": "2026/the-future-collective-company",
       "hash": "1e98c481e4291ccf13392e32fdab0d7cb23b6fcfbc8d86eed8cd4c3a89539b87",
+      "reason": "B"
+    },
+    {
+      "id": "2026/tixel",
+      "hash": "d07e530fd8037c462005f7540d08cf3bbe89e84294d949703131c3533f1d2d3d",
+      "reason": "B"
+    },
+    {
+      "id": "2026/verve-portraits",
+      "hash": "545a7c34c6ee798c08a4f2241210910ee79843c8387d53252f1d9a546b7b70e7",
       "reason": "B"
     }
   ],
@@ -327,40 +427,40 @@
     {
       "id": "adb-2026-maytronics-australia",
       "url": "https://www.maytronics.com.au/public-notice-dec-2026/",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed",
       "latest": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed"
     },
     {
       "id": "adb-2026-mosman-council",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/mosman-council-cyber-incident",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465",
       "latest": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465"
     },
     {
       "id": "adb-2026-mr-vitamins",
       "url": "https://www.mrvitamins.com.au/pages/notice",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f",
       "latest": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f"
     },
     {
       "id": "adb-2026-ms-plus",
       "url": "https://www.msplus.org.au/funraisin",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434",
       "latest": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434"
     },
     {
       "id": "adb-2026-petsure",
       "url": "https://petsure.com.au/petsure-cyber-incident/",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9",
       "latest": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9"
     },
@@ -511,15 +611,15 @@
     {
       "id": "tafe-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
       "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
     },
     {
       "id": "tasmanian-government-ict-2026",
       "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
-      "checked": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T15:02:18.752Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -527,8 +627,8 @@
     {
       "id": "victoria-education-2026",
       "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
-      "checked": "2026-12-20T04:53:46.725Z",
-      "success": "2026-12-20T04:53:46.725Z",
+      "checked": "2026-12-21T15:02:18.752Z",
+      "success": "2026-12-21T15:02:18.752Z",
       "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
       "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }
