@@ -19,13 +19,178 @@
       "reason": "C"
     },
     {
+      "id": "2024/bloom-hearing-specialists",
+      "hash": "044ce4972146b0da9993f6f5d4fbf93ed3c7417784f63d08080c106d9dd5d0fe",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/muswellbrook-shire-council",
+      "hash": "7d8baab475340728f65e648be5ef4eea769bc4b608fb593ccbd6a727720d6f59",
+      "reason": "B"
+    },
+    {
       "id": "2024/pound-road-medical-centre",
       "hash": "52f4d6cdcb2b8753429cf5169dd7f74d903b7eafb1464e55ca778d4f1d952a9e",
       "reason": "B"
     },
     {
+      "id": "2025/agl-energy-my-account",
+      "hash": "08b7da7c52d5cd870da8f67092531bc0b16d7f6c5e84e417235ac3369e91b914",
+      "reason": "A"
+    },
+    {
+      "id": "2025/aussie-fluid-power",
+      "hash": "8a6fe6b9f1fbaff5a49f2d30b22a95a6a72d2a821ed9049a9f0626ab4d3e1ef5",
+      "reason": "A"
+    },
+    {
+      "id": "2025/australia-post-melbourne-gpo-mail-theft",
+      "hash": "8fc29994f3fb38d2e431e6aa152aaab6a3a8e0ba9045541059432706f6196d24",
+      "reason": "B"
+    },
+    {
+      "id": "2025/becks",
+      "hash": "39619512fded723d597dd1cc84222617a4f69b1a967deb19df82665569e7b788",
+      "reason": "B"
+    },
+    {
+      "id": "2025/benedict-industries",
+      "hash": "b87233e485f7430a220a10a7fa8742e9487aee4313e260f739fe0cf72d1993c0",
+      "reason": "B"
+    },
+    {
+      "id": "2025/discord",
+      "hash": "3aa975eb238a0752caccf3cf318e25eb676ed2fc39e08f2b5f608c651ed7199e",
+      "reason": "A"
+    },
+    {
+      "id": "2025/doordash",
+      "hash": "c009629d4bb8a1f921836ea5ab7c76f717398ad685d5f77e22a1cfa06011fd6f",
+      "reason": "A"
+    },
+    {
+      "id": "2025/fairfield-city-council",
+      "hash": "6a48b17f3172b8b653f84e24b3c352cea9c2b9ddd8b6160377ceaf6fca51525b",
+      "reason": "A"
+    },
+    {
+      "id": "2025/fortnum-private-wealth",
+      "hash": "a5d7454cbd2c40aa339ca57f70bfb3234fea4b9cb2e8f1b23ac755043bd98018",
+      "reason": "A"
+    },
+    {
+      "id": "2025/haileybury",
+      "hash": "c83caa523fe48ff6d169ae4d159c0a87ac58b75a25877b471cc69d5ac77470f1",
+      "reason": "B"
+    },
+    {
+      "id": "2025/ikad-engineering",
+      "hash": "cb62b37e93543c99b134a79c38aa2b159cad5887d9d4df63736b554d86f4c242",
+      "reason": "B"
+    },
+    {
+      "id": "2025/loyola-college-victoria",
+      "hash": "3cb969d851a1749c64e9fa5590f98676ba7475ee87f848449e9ab0cb6a000e17",
+      "reason": "A"
+    },
+    {
+      "id": "2025/metricon-homes",
+      "hash": "005997991c8a549e33e012686e66f39001310207d0ac64d8b11210ba5fbc63dd",
+      "reason": "B"
+    },
+    {
+      "id": "2025/migration-agents-registration-authority",
+      "hash": "e96b4bad7664e93764af41e3beef999eb1566fb7717c4429541e13e2231a2fb0",
+      "reason": "B"
+    },
+    {
+      "id": "2025/murray-irrigation",
+      "hash": "7b3168e2336224c71622308b5979f09f82a12266741526dc3fae6d3bb54aad74",
+      "reason": "A"
+    },
+    {
+      "id": "2025/natures-organics",
+      "hash": "4979884604b89d5085c968d4d4b557fcca2e488bfdfad13342e53510fc1845b5",
+      "reason": "B"
+    },
+    {
+      "id": "2025/og-obstetrics-and-gynaecology",
+      "hash": "988747f5d7f18fcbd758e0b0009b5500a03dcdcacb34e4a9c67c6010bd843436",
+      "reason": "changed"
+    },
+    {
+      "id": "2025/paterson-and-dowding",
+      "hash": "e5d52ee3bd9d9ea3d0d9bc1b6e702a46f8ee0dd8e42cde2c48c629a46875bed3",
+      "reason": "B"
+    },
+    {
+      "id": "2025/pro-medicus",
+      "hash": "e389e393fdceae6af7dd06751641e6f6f986647936f0186285cc07a646ae997b",
+      "reason": "A"
+    },
+    {
+      "id": "2025/rise-racing",
+      "hash": "8690cc032c8af99fbb3c60575693a56218b2a9346631fc21dd6a57dd95ed3e85",
+      "reason": "A"
+    },
+    {
+      "id": "2025/scotch-college-melbourne",
+      "hash": "6ed0c6a87180ad7b8ccda03b494ffd542ab53daa74ce5e39efb6b1111615ac85",
+      "reason": "B"
+    },
+    {
+      "id": "2025/spectrum-medical-imaging",
+      "hash": "ff0ca14246e5b91bf05750960b8ad8279c6456f1b8fd1ad422a9a0ca44388011",
+      "reason": "changed"
+    },
+    {
       "id": "2025/sydney-tools",
       "hash": "cb565d34e34439bacf3b986b48a5fff10b8d69676ef46799fd537234ff5389de",
+      "reason": "C"
+    },
+    {
+      "id": "2025/tasmania-department-of-state-growth-driver-licences",
+      "hash": "623e19e8e033a050a0e2c8b2c9483eba021a9ea276ec88ef00a96a07c5c1ea51",
+      "reason": "B"
+    },
+    {
+      "id": "2025/tasmanian-treasury-gambling-exclusion-database",
+      "hash": "bdb5451c9e6431da2f22d8f1b3a7db4467716f71923d15dc9640db0da6bebf0e",
+      "reason": "B"
+    },
+    {
+      "id": "2025/thelotter-australia",
+      "hash": "c802498db04bfe908cf9e6de6656bed7d3408d16216a40c63d439a18b9e219bc",
+      "reason": "B"
+    },
+    {
+      "id": "2025/thinkmarkets",
+      "hash": "57eb7f47a3626f770f5d53efb0dfb7f7207dcfb1209197ae3d2e55bf6ac7f402",
+      "reason": "C"
+    },
+    {
+      "id": "2025/toowoomba-friendlies-society-dispensary",
+      "hash": "030cdc784ead5e16b8e73d6bd02a27298b15171527dc190c0dd38605777bd2e4",
+      "reason": "B"
+    },
+    {
+      "id": "2025/transport-canberra-myway-plus",
+      "hash": "333d9949a55a00a03fd1afd98ac919f53bb8d2b12a5928831c4aab1733312897",
+      "reason": "B"
+    },
+    {
+      "id": "2025/university-of-sydney-clinical-trials-registry",
+      "hash": "396c9175c3d025132590b9cc48668ff19d73349d64dd1a0df74042d2633635aa",
+      "reason": "B"
+    },
+    {
+      "id": "2025/western-sydney-university-single-sign-on",
+      "hash": "3c70c05bff079650474de637a8dc8bb042a7dc2b3b7a56bb6fb1602f5287abf8",
+      "reason": "changed"
+    },
+    {
+      "id": "2025/youx-vroom-database",
+      "hash": "6814d34fd4425dd4243db7a480078aee313bc8cb4774e4a6c7d6e0307a297058",
       "reason": "C"
     },
     {
@@ -49,19 +214,69 @@
       "reason": "changed"
     },
     {
-      "id": "2026/aje",
-      "hash": "c0115aa09f172914aad9d030d0a42c27a8232945f27b630487081ed998c307c1",
+      "id": "2026/act-government-transcript-provider",
+      "hash": "32ecf2eb0a9fd23a7fe6d396e111cda46195d162055b37dd589f53324f8357a5",
       "reason": "B"
     },
     {
-      "id": "2026/amp-bank",
-      "hash": "efe5a579f4336c775262c281cdb33cd0a2d1ca5791e29f0e55388545992fc571",
+      "id": "2026/aje",
+      "hash": "f11a82a1336f9e6c97c1bb1108a3bdb259bdaf75ac88e9c8ef41c85569b4660d",
+      "reason": "A"
+    },
+    {
+      "id": "2026/alexandra-australia",
+      "hash": "0530aa9e806ef448c232e459e2ccd75968641ace0e0c11b1c9b3b33d51e10633",
+      "reason": "A"
+    },
+    {
+      "id": "2026/all-souls-st-gabriels-school",
+      "hash": "ca63750ef9fbfd2c8296769fd0499e93d2160382dfab36f51e85783d9178ff61",
+      "reason": "A"
+    },
+    {
+      "id": "2026/alpha-h",
+      "hash": "fa737b08c14f25547ae5a83126c3f579c2d4c8c9ebe03017931c5834539cc80e",
       "reason": "changed"
+    },
+    {
+      "id": "2026/amana-living",
+      "hash": "ca194cb4e275beba5a48bf9fe42cdb0e7f057354112a2ab8dcab18bfe8bc1509",
+      "reason": "A"
+    },
+    {
+      "id": "2026/amp-bank",
+      "hash": "6850ee244f43ba2665b3a09e9ea0c640abf1bd4c110eb1783cc2275fdb4e2c8b",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/anmf",
+      "hash": "3bb876a00f203c41a709b010bbdc2781e9bf6a6bd1dece1a9801f4e5aa097cca",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/antler-australia",
+      "hash": "7fc623bac482294adb9300b741670424e8f36e8b54e338dfe3e1241cfe446448",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/archies-footwear",
+      "hash": "daa0eff4a58dba7e581290bf593d422754be0810a21b0512550fba28bc29ca0b",
+      "reason": "B"
+    },
+    {
+      "id": "2026/asos",
+      "hash": "a1e59f991358d035dca2a909e79ed0411388aa90c88fab93e1647aeac1a1389d",
+      "reason": "B"
     },
     {
       "id": "2026/austin-health",
       "hash": "50129f8f601bb592101c21e25ee82032ac08aa0a7998d26e9a67862be2454ff6",
       "reason": "changed"
+    },
+    {
+      "id": "2026/australian-services-union",
+      "hash": "0fa66c5aace04a694acd8111ca7ad920214f7d68ea9ef7b2ad8cc8a6563a5f56",
+      "reason": "A"
     },
     {
       "id": "2026/bazaarvoice",
@@ -70,23 +285,28 @@
     },
     {
       "id": "2026/beacon-lighting",
-      "hash": "b7ea046b1fcb803f7c7e7f47be7d399c9ed4d2df1c08cc81bddb63e33fecd928",
+      "hash": "8bb13bb5cf651ea3bd06de4b886399a1304fe83a934a5201c8f755b80269c02c",
       "reason": "B"
     },
     {
       "id": "2026/bed-threads",
-      "hash": "db51e772874555e8ab6fd0e4fe7984326e219e7641f8f1165c298019d97b6222",
+      "hash": "469a27eae5f2bb7cb7fe92a2d42237c106008ac1665e1d4bb6828da8a4f4ea22",
       "reason": "B"
     },
     {
+      "id": "2026/bendigo-health",
+      "hash": "4bd3cc44dae02661750b5783a05743d9078b57ff53576c9da3e8e142d83fbc1f",
+      "reason": "changed"
+    },
+    {
       "id": "2026/billabong",
-      "hash": "ea058c94f2507b85281e76312405d89c657b12b208cb750557b0754ac462286d",
+      "hash": "bc2f9acd104178ca8f748eb345d168b6ecc2c20e4eff4528f499dbd9d0a4167f",
       "reason": "C"
     },
     {
       "id": "2026/billini",
-      "hash": "0eadf5aca77ca63dab2aa478ba753b52403efb731447630396c0f97f510370a3",
-      "reason": "B"
+      "hash": "b8276bc49a38a2167b63bc452ea67a80cfa4074027ad70218ab5aff70b256ec3",
+      "reason": "A"
     },
     {
       "id": "2026/bondi-sands",
@@ -95,12 +315,22 @@
     },
     {
       "id": "2026/bonds",
-      "hash": "bd07c9c5e2074f62710c67619f20454cce7f9ee72663aff1f2d414e0a4782563",
-      "reason": "C"
+      "hash": "c434104dc46be493faaf3b72ce7c7507215faece54257b358e89d8084359983f",
+      "reason": "B"
+    },
+    {
+      "id": "2026/booking-com",
+      "hash": "514f0bc24645f61d1c530b1ac17337e8dbfc297dbfe20456189b1e4b44ae9832",
+      "reason": "B"
+    },
+    {
+      "id": "2026/boori",
+      "hash": "7d4a7b27414449afcba0777f0ade5cb2d949914beee9841ffcf005902675b905",
+      "reason": "B"
     },
     {
       "id": "2026/bras-n-things",
-      "hash": "c7d8c9420be9cf59c6b0346a490db02db1e06c9fb1e52da34edc7461eeebe35c",
+      "hash": "174af4218051762ced841265a19caf2cd4a13d8d3fabc9d8341ed38b5f34d2a7",
       "reason": "B"
     },
     {
@@ -109,9 +339,34 @@
       "reason": "B"
     },
     {
+      "id": "2026/camden-council",
+      "hash": "9f9a6f4949079af58340da90fbd7b0506fbf8ecdd149ad0e4e772dbc4cb0fe49",
+      "reason": "A"
+    },
+    {
+      "id": "2026/campbelltown-anglican-schools-council",
+      "hash": "89d2467143bc5af6b3a48d00e17f5e24b2b4462d7189cd2ba9e419d3e5fa724e",
+      "reason": "B"
+    },
+    {
       "id": "2026/capcom",
       "hash": "af8e6f730c8e6873655e533bfbd86f9295a453c1d064c32ce4a0396d0c93ede3",
       "reason": "B"
+    },
+    {
+      "id": "2026/carnival-corporation",
+      "hash": "aeebc7e248b77610a08d96e58319b53d2ecde9e7cd13f9750c38f8bc1d9b0d42",
+      "reason": "A"
+    },
+    {
+      "id": "2026/commonwealth-bank-contractor-access",
+      "hash": "a90f5c775f8374f5fabafd490ed67a6b059924809d8e6bda8f6e6a75de312bde",
+      "reason": "B"
+    },
+    {
+      "id": "2026/cpsu",
+      "hash": "5de2f2ecf70dcbc8166e22f0ecad551d697657c72b006e6ac8b59f3bea74a925",
+      "reason": "changed"
     },
     {
       "id": "2026/crown-resorts-hotel-reservations",
@@ -119,18 +374,53 @@
       "reason": "A"
     },
     {
+      "id": "2026/crows-nest-soul-pattinson-chemist",
+      "hash": "0ee145dd1c838e7fa3243dc21ac0108e9831b0ad5af94d012d9c24ca5274ac0c",
+      "reason": "A"
+    },
+    {
+      "id": "2026/cubepilot",
+      "hash": "a8201c9eeeaddf0292e4447355c3ab38d638d716f5aff1664bd5967e2452410a",
+      "reason": "B"
+    },
+    {
+      "id": "2026/decjuba",
+      "hash": "0d1e2e0232e71c3f470bf2d8299f33ab85eec2afaa314e5609f5150184d83e11",
+      "reason": "changed"
+    },
+    {
       "id": "2026/designer-appliances",
-      "hash": "d8028cfcff1883f38d3a0c094b976eb83717537cbea0d8ee5534179553a55b3b",
+      "hash": "e44454207f212d0fc0b388b02d4d852c2941c08ad8230803b7567512610a710f",
+      "reason": "A"
+    },
+    {
+      "id": "2026/downies",
+      "hash": "05e7582148ea51b101c05bced7846bd6cec09cf1e580d2ea5c0a89370712a2c5",
+      "reason": "A"
+    },
+    {
+      "id": "2026/dr-dough",
+      "hash": "e39c44fa9358e6410344f959cd1dff6d708c9f4973555c362ff4e8cd1bb982f0",
+      "reason": "A"
+    },
+    {
+      "id": "2026/early-settler",
+      "hash": "34e18f2faaa85e1c1d9a03891ee71df0880803aea582d44cfa0c57f4cb5a9220",
       "reason": "A"
     },
     {
       "id": "2026/eckersleys",
-      "hash": "589aa258526b1b93adb4682a15ce6cc82b336d0a06a875fd0b0f151d0452e229",
+      "hash": "b46e0a193150b4a8c7f3c93ecb2696016a028d3b6841e2c5c6b2d4bbde6de1a8",
       "reason": "C"
     },
     {
+      "id": "2026/elina-medical-weight-loss-clinic",
+      "hash": "c1aab0a0a09396a09501a9e4f76508de1649c5671def32161fb8cae774524e88",
+      "reason": "B"
+    },
+    {
       "id": "2026/endota",
-      "hash": "92745d328b0e579fd9e5c8b0b61ddb5700bfa2743f9d8dbc2f23118a1176d54a",
+      "hash": "ce0efadb71606dc2e32bf3f4a772c0e8e67c720dc2d01a276790bcf0859650ae",
       "reason": "C"
     },
     {
@@ -139,9 +429,34 @@
       "reason": "A"
     },
     {
-      "id": "2026/frank-body",
-      "hash": "261ee65624e45e7c6b8414b770cdf8b64098285850548c2c5fab9696d55c56f8",
+      "id": "2026/epichealth",
+      "hash": "dc43a7efad72736ecdf395236bf6fcaae92ec2d6e13188dd5d3869a4e30f2091",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/eurail",
+      "hash": "ac742249dcb3781a74882f0e26b88ea7a4434cc0c38db210372cb2844a39b7b4",
       "reason": "A"
+    },
+    {
+      "id": "2026/frank-body",
+      "hash": "89741e09f4609f19f42f5845f05a9b18732d0b7bef59413452f0f32402084643",
+      "reason": "A"
+    },
+    {
+      "id": "2026/gelatissimo",
+      "hash": "4adf22557e45f2ac437b89ff0b1bbbabf7c053ca2fe53b89909c5a7f45dcb112",
+      "reason": "C"
+    },
+    {
+      "id": "2026/goodstone-group",
+      "hash": "6505f1c819c91958d44142187a1f0cd19c4752b5c31f3ac1309f812666e881e6",
+      "reason": "B"
+    },
+    {
+      "id": "2026/gregory-jewellers",
+      "hash": "a6a5c4b6f02b24678ddadb46205ffe16169db128c7512007baf097021f94f65a",
+      "reason": "B"
     },
     {
       "id": "2026/hearing-australia",
@@ -149,33 +464,88 @@
       "reason": "A"
     },
     {
+      "id": "2026/huxbaby",
+      "hash": "8bd84d734c71af4062a7e40c378b595924966a805632b3af3d8d54cb90373c6f",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/i-am-gia",
+      "hash": "7d912d800ef56b75221dfee49ef789962d4477836a316ceb0ab2444ba6363472",
+      "reason": "A"
+    },
+    {
+      "id": "2026/ikea-australia",
+      "hash": "877a337226832b5b26fb7822dd2ed7911f8cdc49396ad0e246d186d0cff25be1",
+      "reason": "A"
+    },
+    {
       "id": "2026/independence-australia",
-      "hash": "9eb7000796cc7f2946f64f023f93dddd0c34d82a339749efcea2f8547484e11a",
+      "hash": "043f99a01a7370d15d042d4cbabb7b4600830fa2532dd563d1f833e85b8bd979",
+      "reason": "C"
+    },
+    {
+      "id": "2026/institute-of-public-accountants",
+      "hash": "ee33b5d166a571111113f729ed9ea8af4f2a14ba4b9be3d62e1a874587535783",
       "reason": "B"
     },
     {
+      "id": "2026/instructure-canvas",
+      "hash": "34316b2c3e48c4785748f7497d1e84a64f4e15ad9be9c9b26d4ed93f42d7bf04",
+      "reason": "changed"
+    },
+    {
       "id": "2026/isentia",
-      "hash": "ddcb1d85da50e00638df1045545e1496ce5fccd1fbed9a6c1f36475f620fc246",
+      "hash": "a614eace3651c5a28abcbc7ac574e33286a8ccb952e82dd4ace4be3e55c2024d",
+      "reason": "B"
+    },
+    {
+      "id": "2026/jag",
+      "hash": "e4785afa69bbfa98ee160e495928fea9c473d4a2dfa2560ac01047641764fb4e",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/jb-hi-fi-bazaarvoice",
+      "hash": "d4928eab28eb79904e420c07bb34dcec567de6c8637f0886f99504ee8582d15a",
       "reason": "B"
     },
     {
       "id": "2026/kantoko",
-      "hash": "71d9761ccf272de554659cd9080f733cc96c4c1b513eea512cd1d11553789b21",
+      "hash": "b70d1509813c98993584f1f0a7e53afda84a0198597c7155892020b39d9d02f3",
       "reason": "A"
     },
     {
-      "id": "2026/kidstuff",
-      "hash": "43dd34501c5da71a6878a7d1fdb303c238c45d232ea67883391982d9d08aa768",
+      "id": "2026/keylend",
+      "hash": "19fab6d08440c94ec04c12701756ab8e545481c3b9286c071372e246c404590a",
       "reason": "B"
+    },
+    {
+      "id": "2026/kidstuff",
+      "hash": "f9a2c7dec51b86975f15a9527b009d21080465fdc117ec5f9ba3b989b0aabe6b",
+      "reason": "B"
+    },
+    {
+      "id": "2026/kikki-k",
+      "hash": "93f0c736ed6bfd8d7c64c48553548159255928efc612b9f6c71c61301e87f406",
+      "reason": "changed"
     },
     {
       "id": "2026/kmart",
-      "hash": "f6c5249543d431b1cbf2ea9de498abc225dd47da3b2f8fe9d1d6cf69e52aa6c6",
+      "hash": "f963042881cf3446992d194bc06efe0cfb774777d7a4bceea03f032eb27e591c",
       "reason": "B"
     },
     {
+      "id": "2026/kmd-brands",
+      "hash": "924acb457399d57945842a8ab46ba37c9cab2272e6cbf0580fe1a8d67fd921aa",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/lskd",
+      "hash": "0c70c23714ebc5644d59e1183ed7f168f532fd843bbee50d050f3bd6fb60bb75",
+      "reason": "changed"
+    },
+    {
       "id": "2026/macpherson-kelley",
-      "hash": "3070644008daa9cae98330f1ef13be560db2724b939bd765bff22dfd974906a1",
+      "hash": "03d971fb18aa3d97d5ff62c21da22800dcfc78348097a2307e7a3ec563058fcb",
       "reason": "A"
     },
     {
@@ -184,29 +554,59 @@
       "reason": "B"
     },
     {
+      "id": "2026/meaa",
+      "hash": "fd463c7fea7fcc4226894e7a6f5d8e8216c1525ee8c2b5d3fb363bbd13931e6a",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/menzies-group",
+      "hash": "cf9d7d1e3a357710375acdde894593cef87e2f122446ea6c524dfd9d002c3010",
+      "reason": "B"
+    },
+    {
       "id": "2026/meshki",
-      "hash": "f5ff34c00e38fd50b2b067614387324296df2e08521ac616bbdd57c5aee35d3a",
+      "hash": "d6b57ed19e6d8ff1e360b8b5c2066988429c2e8f16e870f88681078f70ca355e",
       "reason": "C"
     },
     {
       "id": "2026/miele-australia",
-      "hash": "dccc801521bd188ddd444d4b4c761da3ccb57536d1777727ee082361185f09df",
+      "hash": "bf98e89a91ddd48470b0eabe4d6fb7ce2ea5769e5e348b280604cc8866aaddd9",
       "reason": "B"
     },
     {
       "id": "2026/mingle",
-      "hash": "c33372f88c9173e48279c333383eafa4d68a6091ba14809e41be270b6be90f41",
+      "hash": "681793dd7f189597398bee5e49f98c8465c2b5151e36caa172fa70a5e3c84af5",
+      "reason": "C"
+    },
+    {
+      "id": "2026/minimax",
+      "hash": "ff0701788fec83952359e89b22e2c3be69ef04ac1ec4d18fa35f3c6410f514a6",
+      "reason": "A"
+    },
+    {
+      "id": "2026/mmj-real-estate",
+      "hash": "05a07b0b115423a7b073d97389c1f67bcf94928b2ec7dd94b3365a2a7facb45b",
       "reason": "B"
     },
     {
       "id": "2026/mocka",
-      "hash": "25871a8b981da213a45d864512fd69aa2dbb01548aa869678910a9258d0a8aca",
+      "hash": "6a76d89cc5eaf6d56911bbfd453bb05dc32ca23cdf179b00d8dce902a920d15c",
       "reason": "B"
     },
     {
+      "id": "2026/mode-mischief",
+      "hash": "8621a78121687f7f00e5df6868cf1a53ff8a234405d3ba791918d9a85d3801ab",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/muscle-nation",
+      "hash": "b934817c8eb0dd69a15582c177b2418f1a8d061f1b5cb836196a44bda4534a14",
+      "reason": "changed"
+    },
+    {
       "id": "2026/mx-store",
-      "hash": "a4e5ad828e34ddf2f689e49f9e9165c738d3ee96010e6cb48bec395dc17d0be6",
-      "reason": "B"
+      "hash": "d9e6baf256ef815d59692ea2075b68c972989df478c6bf0eee49eb41fea20965",
+      "reason": "C"
     },
     {
       "id": "2026/my-aged-care",
@@ -215,12 +615,37 @@
     },
     {
       "id": "2026/nala",
-      "hash": "f824afc2299d2b2b3f7f10286c74b6132d2d8560ad11fd8d13c10e10c8fc623c",
+      "hash": "1c5dcb085823d56d4ce1e812a7839fc4a2b8d203d778a668833fe0950e828fb2",
       "reason": "C"
+    },
+    {
+      "id": "2026/national-disability-insurance-agency-staff-records-access",
+      "hash": "6078ab090a52f2fa261ccc6821bb961d0f22ce9875ebc65269e9376520046a26",
+      "reason": "B"
+    },
+    {
+      "id": "2026/nib-document-storage",
+      "hash": "aa0c3642092171b50dad22201ee8381bd38b4881b0ab86ac650d4b914ca5c378",
+      "reason": "B"
     },
     {
       "id": "2026/nick-scali",
       "hash": "266d4035f82556d1fe2481fe017ccdaa6fff10303ea3b0ff3d0039228a83e204",
+      "reason": "A"
+    },
+    {
+      "id": "2026/nimble",
+      "hash": "79d6098666ee733da0aace2d6fb0828ad14ed24d0a06996ff58438cf7ef4622e",
+      "reason": "A"
+    },
+    {
+      "id": "2026/northern-sydney-local-health-district",
+      "hash": "1c6b182f4e3a69e08c439ca701d421840048359db9ba7589eeafd8ed687aada7",
+      "reason": "B"
+    },
+    {
+      "id": "2026/nsw-department-of-education-student-files",
+      "hash": "8360e24f2b132de0aa6c7e13e7f9820332b6e5971505feb7867799c5672d5065",
       "reason": "A"
     },
     {
@@ -231,6 +656,11 @@
     {
       "id": "2026/nsw-epa-litter-portals",
       "hash": "28226db7ff0e3bcebcea7f439718b94a15a1524072c5ba6163f72ce0526f5ba7",
+      "reason": "A"
+    },
+    {
+      "id": "2026/nsw-epa-poeo-register",
+      "hash": "41a1a533de3c4eb3b3f692921fc6b55ff8d5f259b3be87cd8cb61b2738fc5e69",
       "reason": "A"
     },
     {
@@ -245,13 +675,33 @@
     },
     {
       "id": "2026/orange-sherbet-boutique",
-      "hash": "d374bd4649187e46ef9d6280e1a2dce7cdbf362b4f878a676666ebd934742b4f",
-      "reason": "B"
+      "hash": "4bf6d65ca07b7a553633cd3731cb54cab212d74b53044b75781fa3221bb46a67",
+      "reason": "A"
+    },
+    {
+      "id": "2026/origin-energy",
+      "hash": "f12e05f89eacff90a876d94adc91bea40db768fa1c2367976e6229d2cce92917",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/outback-pharmacies",
+      "hash": "cc2ebdbdb6c017d5b536ffbe638866c0377f5c8b65a3015cef5b74d4a77b90b6",
+      "reason": "A"
     },
     {
       "id": "2026/pablo-and-rustys",
-      "hash": "96b52ee8bd94f18e372805c3eccff1430429ab5db68aa2e658723093ffaed1ef",
-      "reason": "C"
+      "hash": "af59017960b7f1c047c6df17307d50ce7b19db00b6b023f871c9d3f737374d2f",
+      "reason": "A"
+    },
+    {
+      "id": "2026/partnered-health",
+      "hash": "914c1301196d67edc4427d9f5f34c3af9fab45f14fd4c876ef6b50ea9ae94f24",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/pe-nation",
+      "hash": "b046040e19a6fdba9cd319ec664fba3d791f11d14428ecb57392eed42c9d5829",
+      "reason": "changed"
     },
     {
       "id": "2026/penfold-motors",
@@ -259,13 +709,38 @@
       "reason": "B"
     },
     {
-      "id": "2026/pushys",
-      "hash": "8c45c62c6ea2d600dc0114df0e3d5862f43d483a93183e1a0b8e68e5744c8616",
+      "id": "2026/princess-polly",
+      "hash": "9e659eec3b7e29073b12b70565bc2f13f8316556743a45c840caa705d67937ce",
       "reason": "B"
     },
     {
+      "id": "2026/professionals-australia",
+      "hash": "98b3913e5415bd9e5182ea0b818d5228ffe36950a3a852b462149c1643cdd9c3",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/purebaby",
+      "hash": "a5b9167c388cc50cafd73481719449281a036e5e69ae7585fcc5957a1eda4f07",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/pushys",
+      "hash": "2c6a4b5e008f94e2539b92892eb1637c415c1b6e4b3d752e411743adff58af26",
+      "reason": "B"
+    },
+    {
+      "id": "2026/qantas-amadeus",
+      "hash": "6888355834f289061d5ed55e5b31b119fdddd09224836489f95dc2697857e8ba",
+      "reason": "B"
+    },
+    {
+      "id": "2026/quad-lock",
+      "hash": "b0094c9dabca75eb7c8d0af483e388e682d044d2418c72a56545f1131dfccd72",
+      "reason": "changed"
+    },
+    {
       "id": "2026/redcat",
-      "hash": "27cf81a83aa8e72b8b3dd3ef826d19b356bdcd557caa142089997e0c31111554",
+      "hash": "3486745c872781050f76c8b47edf1a34cb533d4c18cf92d36fd39f6494121e02",
       "reason": "B"
     },
     {
@@ -274,18 +749,63 @@
       "reason": "B"
     },
     {
+      "id": "2026/reynella-east-college",
+      "hash": "7fbe027fc762261ac67d500e64c3665eabf84a28b795768187385052716de6f2",
+      "reason": "B"
+    },
+    {
+      "id": "2026/ric-publications",
+      "hash": "e1e9aeaa75ef1cc86050069f8a2d85b30d44c03288171b3384cd27b143c1ea28",
+      "reason": "C"
+    },
+    {
+      "id": "2026/rip-curl",
+      "hash": "434ec0130a77e9c9120f5e1bc1d54784212ffef5d87b44462f74d063ca219d5a",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/royal-foods",
+      "hash": "71f8f36413058a44482a9218a2b5a2abecb0e4df8949ac750983748fb8f3d148",
+      "reason": "B"
+    },
+    {
+      "id": "2026/sa-health-yorke-and-northern",
+      "hash": "300d606f8f480bdd6115a013137c766186c17ea46745a74ae9ea9e5377c376bf",
+      "reason": "B"
+    },
+    {
+      "id": "2026/saba",
+      "hash": "c68f6d9d0944516b9fc663384fd80be4da900d9a259dc605b0a7160dac48939a",
+      "reason": "changed"
+    },
+    {
       "id": "2026/san-churro",
-      "hash": "d03dd0f47d9264c1afcd3d5b19ec1fef6a5a40d71f1b5b35558f04f066162b5c",
+      "hash": "c696f72777671cc142ce518e597c4ddeefee784e237cb24e390131b7cd5986e8",
+      "reason": "B"
+    },
+    {
+      "id": "2026/selfie-leslie",
+      "hash": "ad1d474d3d102e5b79df8fc28c79cbab3fef9d3f2372552c8e1b39ea3c6a5cc3",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/sharp-motor-group",
+      "hash": "6e2ef94a495bb4dd1fe30c6da855d4b7e8b11386ed49e24632243fb5ffef0826",
       "reason": "B"
     },
     {
       "id": "2026/sheet-society",
-      "hash": "25bd1b882797475e494f2c9c797ee5f670e47d2a1f41b6d6163fa45bac424cb4",
+      "hash": "9142be0521b6cbfbcc1aa9c6b76ce855c04b5a6b1b98a124d4ad145a2fd9caff",
       "reason": "C"
     },
     {
+      "id": "2026/showpo",
+      "hash": "8c8d72fdd89ed0c8d9756fd8b3044a65734a23e2122f33fffb0d09624b791f39",
+      "reason": "B"
+    },
+    {
       "id": "2026/simone-perele",
-      "hash": "df803af7d3a2d59b050cdee3485a5d67bf54050520b3b7edb89bc57f99c42d27",
+      "hash": "959c12e42d6b1246833dd28b00d2c639381073f200e437afbfca384b6fb705b2",
       "reason": "B"
     },
     {
@@ -294,9 +814,24 @@
       "reason": "C"
     },
     {
+      "id": "2026/southern-regional-medical-group",
+      "hash": "764c594ae0c39bb0f8cc6ddd7a1a8a7e1121658dbf494d088417ea0c80eb56b9",
+      "reason": "A"
+    },
+    {
+      "id": "2026/sportscraft",
+      "hash": "dcfe00aa1eeff566c69142f18e9a62525a7ab0ccf9bdbd66b9f3a411b52bc2bd",
+      "reason": "changed"
+    },
+    {
       "id": "2026/strandbags",
-      "hash": "3c9965e5ffbd483105a44b19f40e1f22e3854cb94d491f07f48ad825722f33a8",
+      "hash": "5e741859aca5d635d88876c27e3c10aaaf07b98b8af2a8cd50002fa072f420f2",
       "reason": "B"
+    },
+    {
+      "id": "2026/tafe-nsw",
+      "hash": "87468103d1eef2fd77f001bbfebbe22eb7d8827f370bd80211c0b525a9da8f46",
+      "reason": "changed"
     },
     {
       "id": "2026/teamm8",
@@ -304,9 +839,19 @@
       "reason": "changed"
     },
     {
+      "id": "2026/the-banyans-medical-centre",
+      "hash": "d1067f8405e16e1296d1945279372ff3783e17f3c9b5385a3900f6eb58d7a929",
+      "reason": "A"
+    },
+    {
       "id": "2026/the-future-collective-company",
-      "hash": "1e98c481e4291ccf13392e32fdab0d7cb23b6fcfbc8d86eed8cd4c3a89539b87",
+      "hash": "91715fa0cd63e8c0ee8e44cb8b9cb48a9f808f2045edb4dda80c79839d6ddf1b",
       "reason": "B"
+    },
+    {
+      "id": "2026/tiger-mist",
+      "hash": "7b80b9f64091170e9763294c2e43e3b570f4482d09a47d4f9f2f32d903201db5",
+      "reason": "A"
     },
     {
       "id": "2026/tixel",
@@ -314,9 +859,54 @@
       "reason": "B"
     },
     {
+      "id": "2026/tripod-farmers",
+      "hash": "e78fd608560f746ec0bbf5ba4eacff52dc16bfe40c8b37c9169883fed545c3c1",
+      "reason": "A"
+    },
+    {
+      "id": "2026/uniting-nsw-act",
+      "hash": "248273f5a7bc74a2873b0b429e5e24cec7e129c27d16ca05106bca8f61042ff4",
+      "reason": "B"
+    },
+    {
+      "id": "2026/universal-store",
+      "hash": "775a5e03674c1a7e93d1fe365d86055350d51b62282814c52f392c937c99bd64",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/university-of-western-australia-student-system",
+      "hash": "5e66b9406dac500c9cc9549a0ddcfaf2a19f4053b83399380da2721db17c8ff2",
+      "reason": "A"
+    },
+    {
       "id": "2026/verve-portraits",
       "hash": "545a7c34c6ee798c08a4f2241210910ee79843c8387d53252f1d9a546b7b70e7",
       "reason": "B"
+    },
+    {
+      "id": "2026/volcom",
+      "hash": "f37fa34c779a9d28f730737bd043507e206de1ba8693d3dc6c9d0804b1555fe8",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/wa-government-entity-dropbox",
+      "hash": "14460485f1f9ba321b49b427f53d2672747cf4b4c98ecb074b14939db397f625",
+      "reason": "A"
+    },
+    {
+      "id": "2026/western-nsw-local-health-district",
+      "hash": "2e58ac3996e3b629e56009824668ceb227c13f61fc3ce38783b76689040979e2",
+      "reason": "A"
+    },
+    {
+      "id": "2026/workforce-health-assessors",
+      "hash": "b08174ce6d518f2587101be91f7aee4b8eb0685f3fb0a00aa856f277eee6cdac",
+      "reason": "changed"
+    },
+    {
+      "id": "2026/world-nomads",
+      "hash": "8d8c46876bd7bf22c2e20dd9ff43737d637d69550fa83cef3029570e4c3d0cad",
+      "reason": "changed"
     }
   ],
   "links": [
@@ -349,10 +939,24 @@
       "reason": "discovery"
     },
     {
+      "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240",
+      "date": "2026-12-22",
+      "id": "link-7279231610f728a9581f82a3d9f4ca5720a79127315d19b3b31a02af9219b9c8",
+      "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+      "reason": "discovery"
+    },
+    {
       "url": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157",
       "date": "2026-12-16",
       "id": "link-25e00452182995e415ee69a48c4e797d7c13c8fd401f2b0be0e4233d14319222",
       "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+      "reason": "discovery"
+    },
+    {
+      "url": "https://www.smartcompany.com.au/information-technology/ikea-australia-kmart-david-jones-yotpo-cyber-breach/",
+      "date": "2026-12-22",
+      "id": "link-9afa0701f5d27f1bb82b5a0c38b93c7ec58aaaaa2e5f9c169ba7d65e8e803c72",
+      "source": "https://www.smartcompany.com.au/information-technology/feed/",
       "reason": "discovery"
     }
   ],
@@ -360,34 +964,34 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-20T21:30:55.852Z",
-      "success": "2026-12-20T21:30:55.852Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-20T21:30:55.852Z",
-      "success": "2026-12-20T21:30:55.852Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
     },
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-20T21:30:55.852Z",
-      "success": "2026-12-20T21:30:55.852Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
-      "latest": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5"
+      "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-20T21:30:55.852Z",
-      "success": "2026-12-20T21:30:55.852Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
-      "latest": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7"
+      "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
     {
       "id": "adb-2026-crown-resorts",
@@ -536,23 +1140,23 @@
     {
       "id": "corrective-services-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7",
       "latest": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7"
     },
     {
       "id": "crows-nest-soul-pattinson-2026",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d",
       "latest": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d"
     },
     {
       "id": "family-dispute-resolution-register-2026",
       "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
-      "checked": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T13:54:38.496Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -560,8 +1164,8 @@
     {
       "id": "legal-aid-nsw-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-20T21:30:55.852Z",
-      "success": "2026-12-20T21:30:55.852Z",
+      "checked": "2026-12-22T13:54:38.496Z",
+      "success": "2026-12-22T13:54:38.496Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
