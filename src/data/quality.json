@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-21T15:02:18.752Z",
+  "checkedAt": "2026-12-22T00:29:02.305Z",
   "catalogue": {
-    "entries": 374,
+    "entries": 375,
     "checked": 0,
     "failed": 0,
     "published": 0
   },
   "queue": {
-    "catalogue": 61,
+    "catalogue": 62,
     "discovery": 5,
     "followup": 0,
     "impact": 0,
@@ -26,7 +26,7 @@
     },
     {
       "id": "bunnings-2026",
-      "checked": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
       "success": null
     },
     {

@@ -84,12 +84,6 @@
     "kind": "Advisory"
   },
   {
-    "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
-    "date": "2026-09-09",
-    "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
-    "kind": "Alert"
-  },
-  {
     "title": "Digital camouflage: crypters make malware undetectable",
     "date": "2026-09-08",
     "url": "https://www.cyber.gov.au/advisory/digital-camouflage-crypters-make-malware-undetectable",

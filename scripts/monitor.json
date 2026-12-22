@@ -90,7 +90,7 @@
     },
     {
       "id": "2026/bondi-sands",
-      "hash": "b7051dda1a7134bab214e7399b1bf2b7662932ec213159b58bf033b3cc5f058e",
+      "hash": "faf252dfcd172b1484c69418df413a044200ab4445f184491394b74c916f8904",
       "reason": "A"
     },
     {
@@ -191,6 +191,11 @@
     {
       "id": "2026/miele-australia",
       "hash": "dccc801521bd188ddd444d4b4c761da3ccb57536d1777727ee082361185f09df",
+      "reason": "B"
+    },
+    {
+      "id": "2026/mingle",
+      "hash": "c33372f88c9173e48279c333383eafa4d68a6091ba14809e41be270b6be90f41",
       "reason": "B"
     },
     {
@@ -467,55 +472,55 @@
     {
       "id": "adb-2026-queensland-department-of-justice",
       "url": "https://statements.qld.gov.au/statements/106626",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
       "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
     },
     {
       "id": "adb-2026-regional-australia-bank",
       "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
     },
     {
       "id": "adb-2026-regis-healthcare",
       "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
-      "checked": "2026-12-20T12:05:04.881Z",
-      "success": "2026-12-20T12:05:04.881Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec",
       "latest": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec"
     },
     {
       "id": "adb-2026-st-vincents-hospital-melbourne",
       "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
       "latest": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b"
     },
     {
       "id": "australia-post-2026",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
       "latest": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c"
     },
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
     {
       "id": "bunnings-2026",
       "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
-      "checked": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -523,8 +528,8 @@
     {
       "id": "cabrini-health-2026",
       "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
-      "checked": "2026-12-20T17:16:59.797Z",
-      "success": "2026-12-20T17:16:59.797Z",
+      "checked": "2026-12-22T00:29:02.305Z",
+      "success": "2026-12-22T00:29:02.305Z",
       "baseline": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7",
       "latest": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7"
     },
