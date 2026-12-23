@@ -24,6 +24,11 @@
       "reason": "changed"
     },
     {
+      "id": "2024/adreno-ocean-outfitters",
+      "hash": "0ef55e75b830df458d06fe0e11bb7e867aa01676920ecacc14ffd8b160054706",
+      "reason": "changed"
+    },
+    {
       "id": "2024/anu-enterprise",
       "hash": "bb9ad56b8e2af7034c8b8f6c3530ffe463170fc778e645afc197ee1e36d9d903",
       "reason": "B"
@@ -34,13 +39,53 @@
       "reason": "B"
     },
     {
+      "id": "2024/aussizz-group",
+      "hash": "10467f0379ecdadc5b61fbc6d0937737f776f458cfd5c167ce2eab7802a5e06f",
+      "reason": "C"
+    },
+    {
       "id": "2024/australian-cancer-research-foundation",
       "hash": "fddefc486b8f85a7000cb47273d5cdb200ae5ce27b4f233df4be2ea05019c126",
       "reason": "B"
     },
     {
+      "id": "2024/australian-electoral-commission",
+      "hash": "ea34632363c403fa7536596142942c644e5d26a78610de991280169d3f773107",
+      "reason": "A"
+    },
+    {
+      "id": "2024/bhf-couriers",
+      "hash": "96cafd896a0f9d4702324166d8d0a89761b4b2d79dd393f1f819c96bc6c0621e",
+      "reason": "B"
+    },
+    {
       "id": "2024/bloom-hearing-specialists",
       "hash": "044ce4972146b0da9993f6f5d4fbf93ed3c7417784f63d08080c106d9dd5d0fe",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/chrg",
+      "hash": "90ccdfb39582ecf9d7726d6d5e1f9df85f3015bba7fa70d91fade1846749afa8",
+      "reason": "B"
+    },
+    {
+      "id": "2024/city-of-moreton-bay",
+      "hash": "0f1b342567a13515e07598d4dbd0c987bce4e48447bc25d1c27339537a443b95",
+      "reason": "B"
+    },
+    {
+      "id": "2024/crace-medical-centre",
+      "hash": "2115a302b8d3d6960858e4231eec2f66b963e3230fa3bb08fbf724ca90d2f2b3",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/dan-murphys-account-takeovers",
+      "hash": "5edc0704953e7e599116f698c3a6237b04fb083e02452b8dea626f09b91c9369",
+      "reason": "B"
+    },
+    {
+      "id": "2024/dbg-health",
+      "hash": "cb1e61af74c992321f7724c76d03003fffa0a78cabaa1caf3c8210dd25f51a04",
       "reason": "changed"
     },
     {
@@ -54,8 +99,28 @@
       "reason": "B"
     },
     {
+      "id": "2024/elite-supplements",
+      "hash": "0b474323227bffbbdddca510bf2991893bdecae4cc6a59eafc23d14606f4f093",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/fertility-north",
+      "hash": "13d22e0530a63420db0ca630c4c674cd4863941e6b88006424e8812a0ba47b9b",
+      "reason": "A"
+    },
+    {
+      "id": "2024/guardian-childcare",
+      "hash": "8d5ee739675e0fdb9594fcca20f6498da82bff218b9d1a8a3e518df186204b2d",
+      "reason": "B"
+    },
+    {
       "id": "2024/harry-perkins-institute",
       "hash": "144feb0b06d281fc710f9fcfce746d049b03d1ef28085685a7c479b8bffdb3f9",
+      "reason": "B"
+    },
+    {
+      "id": "2024/herron-todd-white",
+      "hash": "d4e321ee6416bd9cbaaaa89cbbd89d0599e66e7da1e8744fa383e1d661204fd3",
       "reason": "B"
     },
     {
@@ -69,8 +134,18 @@
       "reason": "B"
     },
     {
+      "id": "2024/iress",
+      "hash": "3c71ab72674d955fa48ef96d85d39b91fd5089108a881a70efef1f012d1dec7c",
+      "reason": "A"
+    },
+    {
       "id": "2024/jewishcare",
       "hash": "80a30ccee3d4828266327ac9959b1bf9ea5f0b8db7af31a9f3aaebbaf811e3d9",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/medisecure",
+      "hash": "67543a984867a71bfbde2f8cbb0b4d6acee9ebf2c8e47cd1d001ca6138d5206e",
       "reason": "changed"
     },
     {
@@ -79,9 +154,19 @@
       "reason": "B"
     },
     {
+      "id": "2024/northern-minerals",
+      "hash": "701f215c531ebe3e06df9b5c473e8c87c52006f850590dd11688d2780d73879a",
+      "reason": "A"
+    },
+    {
       "id": "2024/nsw-electoral-commission",
       "hash": "4f5b1b6b011ac51f98328d68586e41a0c8ecb87dc07b7d9490dcd790016c0627",
       "reason": "A"
+    },
+    {
+      "id": "2024/oraclecms",
+      "hash": "3841d40fa096ea56cb2a9c813a802de226ecf7044b642420aea132bb29ee71b6",
+      "reason": "changed"
     },
     {
       "id": "2024/perfection-fresh",
@@ -109,6 +194,31 @@
       "reason": "B"
     },
     {
+      "id": "2024/sss-australia",
+      "hash": "d4f31857c19012b6787e09ba1e75222962838353877a33c6d877fea0e1e59e30",
+      "reason": "B"
+    },
+    {
+      "id": "2024/t2",
+      "hash": "13703a432b15690ce2b510313b1330c3dd245c356bd25a907b785238f4fa6c7d",
+      "reason": "C"
+    },
+    {
+      "id": "2024/tasmania-department-of-state-growth-conveyance-allowance",
+      "hash": "ef34bc1b445495187381cdb95effb3773ca18369a790276895e94697cfebce6f",
+      "reason": "B"
+    },
+    {
+      "id": "2024/ticketek-account-takeovers",
+      "hash": "5a6d9f1976f44df48c5db32730a929e71e0091f04c86c31789cf2f12fa6e4322",
+      "reason": "B"
+    },
+    {
+      "id": "2024/ticketmaster",
+      "hash": "c71905fe52357dc4cf311a854a207c2d15023662f57b477b8fa5093619793532",
+      "reason": "changed"
+    },
+    {
       "id": "2024/tocal-college",
       "hash": "d12a02b8b56539044e5a3badb2b53e907df0aef7886bced809caff46d645a5d9",
       "reason": "A"
@@ -119,9 +229,19 @@
       "reason": "B"
     },
     {
+      "id": "2024/tvsn",
+      "hash": "b296c23aa6893ef8d8b8e1d48bd238920e6e92740fcd22d17ca09a121527924f",
+      "reason": "B"
+    },
+    {
       "id": "2024/victims-of-crime-assistance-tribunal",
       "hash": "9864a7350112e0dafbe6280c3f8752d09a14b296187a2b25a7c176a3450b1d81",
       "reason": "B"
+    },
+    {
+      "id": "2024/victoria-racing-club",
+      "hash": "74d09befd3503f036f33b8bdd2f4b0cd82b0f45616d6b5e460084db6c224b34e",
+      "reason": "A"
     },
     {
       "id": "2024/wattle-range-council",
@@ -132,6 +252,16 @@
       "id": "2024/waverley-christian-college",
       "hash": "50cc118c41c9948c6be8ebbf79ea045ad0fa9449649b3770015b31b5dd8f1a91",
       "reason": "B"
+    },
+    {
+      "id": "2024/western-sydney-university",
+      "hash": "e0583be12992b2e3acdc4b3d22bf908e267b9be82a49f66740dcffb5da7ae3d8",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/zircodata",
+      "hash": "8a60ac6ac5e54075ec6ffc61445b1a5cac79480cb4426b1f472824a9e29a38f0",
+      "reason": "changed"
     },
     {
       "id": "2025/agl-energy-my-account",
@@ -291,6 +421,11 @@
     {
       "id": "2025/western-sydney-university-single-sign-on",
       "hash": "3c70c05bff079650474de637a8dc8bb042a7dc2b3b7a56bb6fb1602f5287abf8",
+      "reason": "changed"
+    },
+    {
+      "id": "2025/western-sydney-university-student-management-system",
+      "hash": "95f3a727a93954137a5a34186fe49f9361134f379428e66c606a571ab33d716b",
       "reason": "changed"
     },
     {
@@ -714,6 +849,11 @@
       "reason": "changed"
     },
     {
+      "id": "2026/monash-health",
+      "hash": "817793094d16f303254101a9c6e12103652f11a84f3ea0f9b3d48d9b91cff817",
+      "reason": "A"
+    },
+    {
       "id": "2026/muscle-nation",
       "hash": "b934817c8eb0dd69a15582c177b2418f1a8d061f1b5cb836196a44bda4534a14",
       "reason": "changed"
@@ -821,6 +961,11 @@
     {
       "id": "2026/penfold-motors",
       "hash": "fe9c6cb3d232552cb244660e8fc27956e8927daf213336c7065e6b02b05a9234",
+      "reason": "B"
+    },
+    {
+      "id": "2026/petbarn",
+      "hash": "ba4a20c9ab14566d10248a9d436acc719bb0a91a4cf462b3a4cd7691d36b757c",
       "reason": "B"
     },
     {
@@ -1191,42 +1336,42 @@
     {
       "id": "adb-2026-queensland-department-of-justice",
       "url": "https://statements.qld.gov.au/statements/106626",
-      "checked": "2026-12-22T00:29:02.305Z",
-      "success": "2026-12-22T00:29:02.305Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
       "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
     },
     {
       "id": "adb-2026-regional-australia-bank",
       "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
-      "checked": "2026-12-22T00:29:02.305Z",
-      "success": "2026-12-22T00:29:02.305Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
     },
     {
       "id": "adb-2026-regis-healthcare",
       "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
-      "checked": "2026-12-22T00:29:02.305Z",
-      "success": "2026-12-22T00:29:02.305Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec",
-      "latest": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec"
+      "latest": "a7793d39c4c5a8d82df0914330bd0e2c7e6eea5d8fc8f8ec15225f5e68f5f20a"
     },
     {
       "id": "adb-2026-st-vincents-hospital-melbourne",
       "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
-      "checked": "2026-12-22T00:29:02.305Z",
-      "success": "2026-12-22T00:29:02.305Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
-      "latest": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b"
+      "latest": "c70e12a5e0ee7e1628263ee273201397e915cbbdc06de9fa0972c6eb48545770"
     },
     {
       "id": "australia-post-2026",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "checked": "2026-12-22T00:29:02.305Z",
-      "success": "2026-12-22T00:29:02.305Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
-      "latest": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c"
+      "latest": "94551ee662e6e11c14a1e14d9e87c6db5456a5496e8ce2a97084af0d7521cdf0"
     },
     {
       "id": "bendigo-health-2026",
@@ -1335,15 +1480,15 @@
     {
       "id": "tafe-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
       "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
     },
     {
       "id": "tasmanian-government-ict-2026",
       "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
-      "checked": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T13:39:39.063Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -1351,8 +1496,8 @@
     {
       "id": "victoria-education-2026",
       "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T13:39:39.063Z",
+      "success": "2026-12-23T13:39:39.063Z",
       "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
       "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }
