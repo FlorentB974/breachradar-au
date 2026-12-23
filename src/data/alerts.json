@@ -1,5 +1,11 @@
 [
   {
+    "title": "Scammers impersonating the ASD's ACSC",
+    "date": "2026-12-23",
+    "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+    "kind": "Alert"
+  },
+  {
     "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
     "date": "2026-12-17",
     "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
@@ -76,17 +82,5 @@
     "date": "2026-09-25",
     "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
     "kind": "Alert"
-  },
-  {
-    "title": "North Korean \"WaterPlum,\" commonly referred to as “Contagious Interview,” cyber actor group targeting IT professionals",
-    "date": "2026-09-22",
-    "url": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals",
-    "kind": "Advisory"
-  },
-  {
-    "title": "Digital camouflage: crypters make malware undetectable",
-    "date": "2026-09-08",
-    "url": "https://www.cyber.gov.au/advisory/digital-camouflage-crypters-make-malware-undetectable",
-    "kind": "Advisory"
   }
 ]

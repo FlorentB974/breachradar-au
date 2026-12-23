@@ -19,8 +19,58 @@
       "reason": "C"
     },
     {
+      "id": "2023/quantum-radiology",
+      "hash": "beb1694a33d87a67f3280f28ff333541914881613e5cd7fe1acb01bf6087ce31",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/anu-enterprise",
+      "hash": "bb9ad56b8e2af7034c8b8f6c3530ffe463170fc778e645afc197ee1e36d9d903",
+      "reason": "B"
+    },
+    {
+      "id": "2024/atf-services",
+      "hash": "53083e5389b4ee04c2848e5f77213848ddc1c35420e625b99ef183299ff757c4",
+      "reason": "B"
+    },
+    {
+      "id": "2024/australian-cancer-research-foundation",
+      "hash": "fddefc486b8f85a7000cb47273d5cdb200ae5ce27b4f233df4be2ea05019c126",
+      "reason": "B"
+    },
+    {
       "id": "2024/bloom-hearing-specialists",
       "hash": "044ce4972146b0da9993f6f5d4fbf93ed3c7417784f63d08080c106d9dd5d0fe",
+      "reason": "changed"
+    },
+    {
+      "id": "2024/digidirect",
+      "hash": "80c5cbce0e2be13c18a9edf6b1845d34d272f425e54e76b5b87542de9760edab",
+      "reason": "A"
+    },
+    {
+      "id": "2024/early-settler",
+      "hash": "6297fe7cb18fc4d5c063d3e63f83339083bb23f64563df5db80748536616eab9",
+      "reason": "B"
+    },
+    {
+      "id": "2024/harry-perkins-institute",
+      "hash": "144feb0b06d281fc710f9fcfce746d049b03d1ef28085685a7c479b8bffdb3f9",
+      "reason": "B"
+    },
+    {
+      "id": "2024/i-med-radiology",
+      "hash": "ffdae555c070c2c9c015f966e70b64cf3972783c36837c7a6f1451031a445dc8",
+      "reason": "A"
+    },
+    {
+      "id": "2024/insula-group",
+      "hash": "f47dda98c8ed4b43f41d4c56010607fa0cc6f2e18fd0f7d4feaa5eb31cb9cfb4",
+      "reason": "B"
+    },
+    {
+      "id": "2024/jewishcare",
+      "hash": "80a30ccee3d4828266327ac9959b1bf9ea5f0b8db7af31a9f3aaebbaf811e3d9",
       "reason": "changed"
     },
     {
@@ -29,8 +79,58 @@
       "reason": "B"
     },
     {
+      "id": "2024/nsw-electoral-commission",
+      "hash": "4f5b1b6b011ac51f98328d68586e41a0c8ecb87dc07b7d9490dcd790016c0627",
+      "reason": "A"
+    },
+    {
+      "id": "2024/perfection-fresh",
+      "hash": "f50421b26b02c212fb681963bb2298703f85fab741769fbe1ba6a0c171a29362",
+      "reason": "B"
+    },
+    {
       "id": "2024/pound-road-medical-centre",
       "hash": "52f4d6cdcb2b8753429cf5169dd7f74d903b7eafb1464e55ca778d4f1d952a9e",
+      "reason": "B"
+    },
+    {
+      "id": "2024/regent-caravans",
+      "hash": "b2eb997476e285746adaf49876bab9d2e008d85efc3fbfcc78b3045c1afb0d77",
+      "reason": "B"
+    },
+    {
+      "id": "2024/royal-brighton-yacht-club",
+      "hash": "e9ee03a85b9a10f91333b43f04939412c58f6ef4a727e6b85ba0dbb2f25845be",
+      "reason": "B"
+    },
+    {
+      "id": "2024/snow-brand-australia",
+      "hash": "56ec2b207f283b89517d0c10cccda0267d2ff7b431e355216bf1cefcfa4bdfb2",
+      "reason": "B"
+    },
+    {
+      "id": "2024/tocal-college",
+      "hash": "d12a02b8b56539044e5a3badb2b53e907df0aef7886bced809caff46d645a5d9",
+      "reason": "A"
+    },
+    {
+      "id": "2024/tpg-aged-care",
+      "hash": "d0966bf075ceb73409200e68ef3c00d5440d23919beb173d43a12ea0a07241c6",
+      "reason": "B"
+    },
+    {
+      "id": "2024/victims-of-crime-assistance-tribunal",
+      "hash": "9864a7350112e0dafbe6280c3f8752d09a14b296187a2b25a7c176a3450b1d81",
+      "reason": "B"
+    },
+    {
+      "id": "2024/wattle-range-council",
+      "hash": "4d500f5f5f7a1d10bae57c2f3c044d8a62de4e5c6b2432bf18ab8a97c82472d7",
+      "reason": "B"
+    },
+    {
+      "id": "2024/waverley-christian-college",
+      "hash": "50cc118c41c9948c6be8ebbf79ea045ad0fa9449649b3770015b31b5dd8f1a91",
       "reason": "B"
     },
     {
@@ -136,6 +236,11 @@
     {
       "id": "2025/scotch-college-melbourne",
       "hash": "6ed0c6a87180ad7b8ccda03b494ffd542ab53daa74ce5e39efb6b1111615ac85",
+      "reason": "B"
+    },
+    {
+      "id": "2025/slater-and-gordon",
+      "hash": "5f7e8de502030db5721e531306c74e69e58e42687fe727c562e2ceafff3006b2",
       "reason": "B"
     },
     {
@@ -1046,40 +1151,40 @@
     {
       "id": "adb-2026-maytronics-australia",
       "url": "https://www.maytronics.com.au/public-notice-dec-2026/",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed",
       "latest": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed"
     },
     {
       "id": "adb-2026-mosman-council",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/mosman-council-cyber-incident",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465",
       "latest": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465"
     },
     {
       "id": "adb-2026-mr-vitamins",
       "url": "https://www.mrvitamins.com.au/pages/notice",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f",
       "latest": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f"
     },
     {
       "id": "adb-2026-ms-plus",
       "url": "https://www.msplus.org.au/funraisin",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434",
       "latest": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434"
     },
     {
       "id": "adb-2026-petsure",
       "url": "https://petsure.com.au/petsure-cyber-incident/",
-      "checked": "2026-12-21T15:02:18.752Z",
-      "success": "2026-12-21T15:02:18.752Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9",
       "latest": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9"
     },
@@ -1206,24 +1311,24 @@
     {
       "id": "nsw-police-provider-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-21T05:29:05.020Z",
-      "success": "2026-12-21T05:29:05.020Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
     {
       "id": "quest-august-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
-      "checked": "2026-12-21T05:29:05.020Z",
-      "success": "2026-12-21T05:29:05.020Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24",
       "latest": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24"
     },
     {
       "id": "quest-rms-october-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
-      "checked": "2026-12-21T05:29:05.020Z",
-      "success": "2026-12-21T05:29:05.020Z",
+      "checked": "2026-12-23T05:54:34.195Z",
+      "success": "2026-12-23T05:54:34.195Z",
       "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
       "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
     },
