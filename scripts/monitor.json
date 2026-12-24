@@ -875,7 +875,7 @@
     },
     {
       "id": "2026/mx-store",
-      "hash": "d9e6baf256ef815d59692ea2075b68c972989df478c6bf0eee49eb41fea20965",
+      "hash": "bca964182a5b7f47be6ea85492f957d0d5eaf11d3ee736800fe1986262e2e8f8",
       "reason": "C"
     },
     {
@@ -1060,7 +1060,7 @@
     },
     {
       "id": "2026/san-churro",
-      "hash": "c696f72777671cc142ce518e597c4ddeefee784e237cb24e390131b7cd5986e8",
+      "hash": "c9ffeafecee47ff3f3c1b73c5cf39931816d71c2772b050e7abddf74a435ca21",
       "reason": "B"
     },
     {
@@ -1366,40 +1366,40 @@
     {
       "id": "adb-2026-queensland-department-of-justice",
       "url": "https://statements.qld.gov.au/statements/106626",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
       "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
     },
     {
       "id": "adb-2026-regional-australia-bank",
       "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
     },
     {
       "id": "adb-2026-regis-healthcare",
       "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec",
       "latest": "a7793d39c4c5a8d82df0914330bd0e2c7e6eea5d8fc8f8ec15225f5e68f5f20a"
     },
     {
       "id": "adb-2026-st-vincents-hospital-melbourne",
       "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
       "latest": "c70e12a5e0ee7e1628263ee273201397e915cbbdc06de9fa0972c6eb48545770"
     },
     {
       "id": "australia-post-2026",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
       "latest": "94551ee662e6e11c14a1e14d9e87c6db5456a5496e8ce2a97084af0d7521cdf0"
     },
@@ -1486,24 +1486,24 @@
     {
       "id": "nsw-police-provider-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-23T05:54:34.195Z",
-      "success": "2026-12-23T05:54:34.195Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },
     {
       "id": "quest-august-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/data-breach",
-      "checked": "2026-12-23T05:54:34.195Z",
-      "success": "2026-12-23T05:54:34.195Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24",
       "latest": "0b71b2291eb69415719924a3225e8981e9416271d541539ddf3aa825fce51e24"
     },
     {
       "id": "quest-rms-october-2026",
       "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
-      "checked": "2026-12-23T05:54:34.195Z",
-      "success": "2026-12-23T05:54:34.195Z",
+      "checked": "2026-12-24T22:49:31.588Z",
+      "success": "2026-12-24T22:49:31.588Z",
       "baseline": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5",
       "latest": "d5588afc923878c31f8f5884f28117b02638ffda5543a8768bff9f6484cd54f5"
     },
