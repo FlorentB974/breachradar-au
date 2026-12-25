@@ -545,7 +545,7 @@
     },
     {
       "id": "2026/billabong",
-      "hash": "bc2f9acd104178ca8f748eb345d168b6ecc2c20e4eff4528f499dbd9d0a4167f",
+      "hash": "9efa95f35cc72fc98a43fae33d1856921b7ebf393a077922b4dfd0227931060b",
       "reason": "C"
     },
     {
@@ -809,6 +809,11 @@
       "reason": "B"
     },
     {
+      "id": "2026/maggie-beer-holdings",
+      "hash": "9013287f69b23d6edae6fded24d5ef612e83dc721ef5fcbfd2f2636ab0cc9e4b",
+      "reason": "A"
+    },
+    {
       "id": "2026/matchworks",
       "hash": "ab235956bf8b1463203c6d0604bcb52665c6457ec56b3b9ef4be3810e61fe60e",
       "reason": "B"
@@ -885,7 +890,7 @@
     },
     {
       "id": "2026/nala",
-      "hash": "1c5dcb085823d56d4ce1e812a7839fc4a2b8d203d778a668833fe0950e828fb2",
+      "hash": "851a3fee88c5d8ba6b4d3ac79b03393b5a7c57ae64edb23d4184e16a818a8b06",
       "reason": "C"
     },
     {
@@ -1110,7 +1115,7 @@
     },
     {
       "id": "2026/supre",
-      "hash": "f9be18fe8bc138ab544ac7bd01576076c4f97743b4c446875fecde8e374aceba",
+      "hash": "83d3ccce2137940326ad5d4cdaab20bf51234775586a8db0cdc6d6eca31a6c9b",
       "reason": "B"
     },
     {
@@ -1254,32 +1259,32 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-23T22:53:21.141Z",
-      "success": "2026-12-23T22:53:21.141Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-23T22:53:21.141Z",
-      "success": "2026-12-23T22:53:21.141Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
     },
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-23T22:53:21.141Z",
-      "success": "2026-12-23T22:53:21.141Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-23T22:53:21.141Z",
-      "success": "2026-12-23T22:53:21.141Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
@@ -1406,8 +1411,8 @@
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-23T22:53:21.141Z",
-      "success": "2026-12-23T22:53:21.141Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
@@ -1510,15 +1515,15 @@
     {
       "id": "tafe-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
       "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
     },
     {
       "id": "tasmanian-government-ict-2026",
       "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
-      "checked": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-25T05:53:58.265Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -1526,8 +1531,8 @@
     {
       "id": "victoria-education-2026",
       "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
-      "checked": "2026-12-23T13:39:39.063Z",
-      "success": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-25T05:53:58.265Z",
+      "success": "2026-12-25T05:53:58.265Z",
       "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
       "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }

@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-24T22:49:31.588Z",
+  "checkedAt": "2026-12-25T05:53:58.265Z",
   "catalogue": {
-    "entries": 503,
+    "entries": 504,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 238,
+    "catalogue": 239,
     "discovery": 7,
     "followup": 5,
     "impact": 0,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 0
+    "failed": 1
   },
   "unavailableStatements": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "tasmanian-government-ict-2026",
-      "checked": "2026-12-23T13:39:39.063Z",
+      "checked": "2026-12-25T05:53:58.265Z",
       "success": null
     }
   ],
