@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T13:39:07.428Z",
+  "checkedAt": "2026-12-25T22:49:34.856Z",
   "catalogue": {
     "entries": 506,
     "checked": 1,
@@ -7,7 +7,7 @@
     "published": 0
   },
   "queue": {
-    "catalogue": 241,
+    "catalogue": 242,
     "discovery": 7,
     "followup": 5,
     "impact": 0,
@@ -26,7 +26,7 @@
     },
     {
       "id": "adb-2026-maytronics-australia",
-      "checked": "2026-12-24T13:45:40.749Z",
+      "checked": "2026-12-25T22:49:34.856Z",
       "success": "2026-12-23T05:54:34.195Z"
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "family-dispute-resolution-register-2026",
-      "checked": "2026-12-24T05:58:02.901Z",
+      "checked": "2026-12-25T22:49:34.856Z",
       "success": null
     },
     {
