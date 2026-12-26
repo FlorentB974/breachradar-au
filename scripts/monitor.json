@@ -660,7 +660,7 @@
     },
     {
       "id": "2026/eckersleys",
-      "hash": "b46e0a193150b4a8c7f3c93ecb2696016a028d3b6841e2c5c6b2d4bbde6de1a8",
+      "hash": "c58a53f4b7d87d951b6648364ef678ab017a357447c6732f62e5549ff906d191",
       "reason": "C"
     },
     {
@@ -675,7 +675,7 @@
     },
     {
       "id": "2026/endota",
-      "hash": "ce0efadb71606dc2e32bf3f4a772c0e8e67c720dc2d01a276790bcf0859650ae",
+      "hash": "2ad4e940b0e2ff8f36405e71b5004b4c5ad730022c75a340a5e5c438886682b1",
       "reason": "C"
     },
     {
@@ -1040,7 +1040,7 @@
     },
     {
       "id": "2026/redcat",
-      "hash": "3486745c872781050f76c8b47edf1a34cb533d4c18cf92d36fd39f6494121e02",
+      "hash": "0dd1757ce28976abc46d3d14c8b7783c939a1d8b5a70a3e6bdfce46862def8a0",
       "reason": "B"
     },
     {
@@ -1386,40 +1386,40 @@
     {
       "id": "adb-2026-queensland-department-of-justice",
       "url": "https://statements.qld.gov.au/statements/106626",
-      "checked": "2026-12-24T22:49:31.588Z",
-      "success": "2026-12-24T22:49:31.588Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2",
       "latest": "fdf591713a8a5de55a1c275bde8af621ab03cd0b9eedc2b6acad382976558db2"
     },
     {
       "id": "adb-2026-regional-australia-bank",
       "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
-      "checked": "2026-12-24T22:49:31.588Z",
-      "success": "2026-12-24T22:49:31.588Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700",
       "latest": "1814cd42a5047e4b0baf792809ae97ebae550c69c1ed6235355e17f21724e700"
     },
     {
       "id": "adb-2026-regis-healthcare",
       "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
-      "checked": "2026-12-24T22:49:31.588Z",
-      "success": "2026-12-24T22:49:31.588Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "947e50bbfddbb0969f6286ae598d1b873897605eb1941d2f50d3ab848f800aec",
       "latest": "a7793d39c4c5a8d82df0914330bd0e2c7e6eea5d8fc8f8ec15225f5e68f5f20a"
     },
     {
       "id": "adb-2026-st-vincents-hospital-melbourne",
       "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
-      "checked": "2026-12-24T22:49:31.588Z",
-      "success": "2026-12-24T22:49:31.588Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "d430ddef14631187f427c2277028b5a78e25a23dcbe8af9842342445a3a0296b",
       "latest": "c70e12a5e0ee7e1628263ee273201397e915cbbdc06de9fa0972c6eb48545770"
     },
     {
       "id": "australia-post-2026",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "checked": "2026-12-24T22:49:31.588Z",
-      "success": "2026-12-24T22:49:31.588Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "38627fa4e13c716015cc4a9b7c02f35ba175e717faa68367bb8fed5840f5b63c",
       "latest": "94551ee662e6e11c14a1e14d9e87c6db5456a5496e8ce2a97084af0d7521cdf0"
     },
@@ -1482,24 +1482,24 @@
     {
       "id": "monash-ivf-2026",
       "url": "https://monashivf.com/statement-from-monash-ivf/",
-      "checked": "2026-12-24T13:45:40.749Z",
-      "success": "2026-12-24T13:45:40.749Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448",
       "latest": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448"
     },
     {
       "id": "nab-ddos-2026",
       "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
-      "checked": "2026-12-24T13:45:40.749Z",
-      "success": "2026-12-24T13:45:40.749Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334",
       "latest": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334"
     },
     {
       "id": "nsw-health-dental-2026",
       "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
-      "checked": "2026-12-24T13:45:40.749Z",
-      "success": "2026-12-24T13:45:40.749Z",
+      "checked": "2026-12-26T05:46:41.987Z",
+      "success": "2026-12-26T05:46:41.987Z",
       "baseline": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd",
       "latest": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd"
     },

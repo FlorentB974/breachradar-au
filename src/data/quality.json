@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T22:49:34.856Z",
+  "checkedAt": "2026-12-26T05:46:41.987Z",
   "catalogue": {
     "entries": 506,
     "checked": 1,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 0
   },
   "unavailableStatements": [
     {
