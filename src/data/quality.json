@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T05:37:31.760Z",
+  "checkedAt": "2026-12-27T13:06:42.326Z",
   "catalogue": {
     "entries": 510,
     "checked": 1,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 1
   },
   "unavailableStatements": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "family-dispute-resolution-register-2026",
-      "checked": "2026-12-25T22:49:34.856Z",
+      "checked": "2026-12-27T13:06:42.326Z",
       "success": null
     },
     {
