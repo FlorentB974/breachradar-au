@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-26T21:44:35.212Z",
+  "checkedAt": "2026-12-27T05:37:31.760Z",
   "catalogue": {
-    "entries": 506,
+    "entries": 510,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 242,
+    "catalogue": 247,
     "discovery": 7,
     "followup": 5,
     "impact": 0,
@@ -26,12 +26,12 @@
     },
     {
       "id": "adb-2026-maytronics-australia",
-      "checked": "2026-12-25T22:49:34.856Z",
+      "checked": "2026-12-27T05:37:31.760Z",
       "success": "2026-12-23T05:54:34.195Z"
     },
     {
       "id": "bunnings-2026",
-      "checked": "2026-12-25T13:39:07.428Z",
+      "checked": "2026-12-27T05:37:31.760Z",
       "success": null
     },
     {
