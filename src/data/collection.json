@@ -2,71 +2,71 @@
   {
     "name": "Aus Data Breaches",
     "url": "https://ausdatabreaches.com/data/breaches.json",
-    "checked": "2026-12-27T13:06:38.057Z",
-    "success": "2026-12-27T13:06:38.057Z",
+    "checked": "2026-12-27T22:11:44.416Z",
+    "success": "2026-12-27T22:11:44.416Z",
     "error": null
   },
   {
     "name": "OAIC dataset metadata",
     "url": "https://data.gov.au/data/api/3/action/package_show?id=notifiable-data-breaches-ndb-scheme",
-    "checked": "2026-12-27T13:06:39.871Z",
+    "checked": "2026-12-27T22:11:45.872Z",
     "success": "2026-12-23T22:53:18.774Z",
     "error": "HTTP 503"
   },
   {
     "name": "ACSC alerts",
     "url": "https://www.cyber.gov.au/rss/alerts",
-    "checked": "2026-12-27T13:06:41.168Z",
-    "success": "2026-12-27T13:06:41.168Z",
+    "checked": "2026-12-27T22:11:46.767Z",
+    "success": "2026-12-27T22:11:46.767Z",
     "error": null
   },
   {
     "name": "ACSC advisories",
     "url": "https://www.cyber.gov.au/rss/advisories",
-    "checked": "2026-12-27T13:06:41.780Z",
-    "success": "2026-12-27T13:06:41.780Z",
+    "checked": "2026-12-27T22:11:47.441Z",
+    "success": "2026-12-27T22:11:47.441Z",
     "error": null
   },
   {
     "name": "Alliance Aviation ASX announcements",
     "url": "https://www.allianceairlines.com.au/investor-centre/investor-centre",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   },
   {
     "name": "Qantas newsroom",
     "url": "https://news.qantas.com/sitemap.xml",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   },
   {
     "name": "NSW Information and Privacy Commission statements",
     "url": "https://www.ipc.nsw.gov.au/sitemap.xml",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   },
   {
     "name": "Attorney-General’s Department publications",
     "url": "https://www.ag.gov.au/sitemap.xml",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   },
   {
     "name": "iTnews Security",
     "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   },
   {
     "name": "SmartCompany Technology",
     "url": "https://www.smartcompany.com.au/information-technology/feed/",
-    "checked": "2026-12-27T13:06:42.326Z",
-    "success": "2026-12-27T13:06:42.326Z",
+    "checked": "2026-12-27T22:11:47.976Z",
+    "success": "2026-12-27T22:11:47.976Z",
     "error": null
   }
 ]

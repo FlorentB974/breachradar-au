@@ -1299,32 +1299,32 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-26T12:55:09.645Z",
-      "success": "2026-12-26T12:55:09.645Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-26T12:55:09.645Z",
-      "success": "2026-12-26T12:55:09.645Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
     },
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-26T12:55:09.645Z",
-      "success": "2026-12-26T12:55:09.645Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-26T12:55:09.645Z",
-      "success": "2026-12-26T12:55:09.645Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
@@ -1451,8 +1451,8 @@
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-26T12:55:09.645Z",
-      "success": "2026-12-26T12:55:09.645Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
@@ -1507,24 +1507,24 @@
     {
       "id": "monash-ivf-2026",
       "url": "https://monashivf.com/statement-from-monash-ivf/",
-      "checked": "2026-12-26T05:46:41.987Z",
-      "success": "2026-12-26T05:46:41.987Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448",
       "latest": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448"
     },
     {
       "id": "nab-ddos-2026",
       "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
-      "checked": "2026-12-26T05:46:41.987Z",
-      "success": "2026-12-26T05:46:41.987Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334",
       "latest": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334"
     },
     {
       "id": "nsw-health-dental-2026",
       "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
-      "checked": "2026-12-26T05:46:41.987Z",
-      "success": "2026-12-26T05:46:41.987Z",
+      "checked": "2026-12-27T22:11:47.976Z",
+      "success": "2026-12-27T22:11:47.976Z",
       "baseline": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd",
       "latest": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd"
     },
