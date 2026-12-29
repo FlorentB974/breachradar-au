@@ -580,7 +580,7 @@
     },
     {
       "id": "2026/boori",
-      "hash": "7d4a7b27414449afcba0777f0ade5cb2d949914beee9841ffcf005902675b905",
+      "hash": "900274410266c05f0f51f6eed2ef90b41f6ed284e33bd10ac141e7b5404651d7",
       "reason": "B"
     },
     {
@@ -804,6 +804,11 @@
       "reason": "changed"
     },
     {
+      "id": "2026/ipc-health",
+      "hash": "f49ce93ad139cdd72fc486856494d5b034df5b7a02cdb8dbd68461d2be10ef02",
+      "reason": "A"
+    },
+    {
       "id": "2026/isentia",
       "hash": "a614eace3651c5a28abcbc7ac574e33286a8ccb952e82dd4ace4be3e55c2024d",
       "reason": "B"
@@ -815,7 +820,7 @@
     },
     {
       "id": "2026/jb-hi-fi-bazaarvoice",
-      "hash": "d4928eab28eb79904e420c07bb34dcec567de6c8637f0886f99504ee8582d15a",
+      "hash": "0ad0dc5b426e6be96e32892bec6b1ad8b2f7d6f8898dbf9276e6563118016fc5",
       "reason": "B"
     },
     {
@@ -960,7 +965,7 @@
     },
     {
       "id": "2026/nib-document-storage",
-      "hash": "aa0c3642092171b50dad22201ee8381bd38b4881b0ab86ac650d4b914ca5c378",
+      "hash": "c9812eeaf3c99bdc8fa644dc83ec314aa1641bed45fecbf9ef06118e2acc3c23",
       "reason": "B"
     },
     {
@@ -1055,7 +1060,7 @@
     },
     {
       "id": "2026/princess-polly",
-      "hash": "9e659eec3b7e29073b12b70565bc2f13f8316556743a45c840caa705d67937ce",
+      "hash": "5951101594a44e5d31f619f93fe5598e6cd49d4010d632cc7011ac14b245555a",
       "reason": "B"
     },
     {
@@ -1150,7 +1155,7 @@
     },
     {
       "id": "2026/showpo",
-      "hash": "8c8d72fdd89ed0c8d9756fd8b3044a65734a23e2122f33fffb0d09624b791f39",
+      "hash": "f0ee74e758dcbae9b28b321415e7fde4d38ad29acc4013fe327b38da4d9f3461",
       "reason": "B"
     },
     {
@@ -1324,15 +1329,15 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-27T22:11:47.976Z",
-      "success": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-29T14:57:01.735Z",
       "success": "2026-12-27T22:11:47.976Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
@@ -1340,16 +1345,16 @@
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-27T22:11:47.976Z",
-      "success": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-27T22:11:47.976Z",
-      "success": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
@@ -1476,8 +1481,8 @@
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-27T22:11:47.976Z",
-      "success": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
@@ -1508,15 +1513,15 @@
     {
       "id": "crows-nest-soul-pattinson-2026",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
-      "checked": "2026-12-27T13:06:42.326Z",
-      "success": "2026-12-27T13:06:42.326Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d",
       "latest": "7e20648fdb35fa6ed05a051fac2ab9059209679abfa879f5bd83abe11aeb096d"
     },
     {
       "id": "family-dispute-resolution-register-2026",
       "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement",
-      "checked": "2026-12-27T13:06:42.326Z",
+      "checked": "2026-12-29T14:57:01.735Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -1524,8 +1529,8 @@
     {
       "id": "legal-aid-nsw-2026",
       "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-cyber-incidents",
-      "checked": "2026-12-27T13:06:42.326Z",
-      "success": "2026-12-27T13:06:42.326Z",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-29T14:57:01.735Z",
       "baseline": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5",
       "latest": "c08e0bf3d4c316ded32ea4db4577b02a23164a88721815dd13ddacbe1b5492f5"
     },

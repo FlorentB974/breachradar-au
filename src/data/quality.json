@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-29T01:49:13.914Z",
+  "checkedAt": "2026-12-29T14:57:01.735Z",
   "catalogue": {
-    "entries": 513,
+    "entries": 514,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 252,
+    "catalogue": 253,
     "discovery": 7,
     "followup": 5,
     "impact": 0,
@@ -16,9 +16,14 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 1
+    "failed": 2
   },
   "unavailableStatements": [
+    {
+      "id": "adb-2026-albury-wodonga-health",
+      "checked": "2026-12-29T14:57:01.735Z",
+      "success": "2026-12-27T22:11:47.976Z"
+    },
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-28T06:15:26.410Z",
@@ -36,7 +41,7 @@
     },
     {
       "id": "family-dispute-resolution-register-2026",
-      "checked": "2026-12-27T13:06:42.326Z",
+      "checked": "2026-12-29T14:57:01.735Z",
       "success": null
     },
     {
@@ -78,7 +83,7 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": 10,
+      "matched": null,
       "pending": 5
     },
     {
