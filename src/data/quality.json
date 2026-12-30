@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T23:30:52.401Z",
+  "checkedAt": "2026-12-30T06:11:52.414Z",
   "catalogue": {
     "entries": 514,
     "checked": 1,
@@ -30,9 +30,9 @@
       "success": "2026-12-18T08:45:52.848Z"
     },
     {
-      "id": "adb-2026-maytronics-australia",
-      "checked": "2026-12-28T16:41:19.247Z",
-      "success": "2026-12-23T05:54:34.195Z"
+      "id": "adb-2026-petsure",
+      "checked": "2026-12-30T06:11:52.414Z",
+      "success": "2026-12-28T16:41:19.247Z"
     },
     {
       "id": "bunnings-2026",
@@ -43,11 +43,6 @@
       "id": "family-dispute-resolution-register-2026",
       "checked": "2026-12-29T14:57:01.735Z",
       "success": null
-    },
-    {
-      "id": "quest-august-2026",
-      "checked": "2026-12-28T06:15:26.410Z",
-      "success": "2026-12-26T12:55:09.645Z"
     },
     {
       "id": "tasmanian-government-ict-2026",
@@ -83,7 +78,7 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": 9,
+      "matched": null,
       "pending": 5
     },
     {
