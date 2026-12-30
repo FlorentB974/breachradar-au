@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T06:11:52.414Z",
+  "checkedAt": "2026-12-30T14:13:07.692Z",
   "catalogue": {
     "entries": 514,
     "checked": 1,
@@ -46,7 +46,7 @@
     },
     {
       "id": "tasmanian-government-ict-2026",
-      "checked": "2026-12-28T16:41:19.247Z",
+      "checked": "2026-12-30T14:13:07.692Z",
       "success": null
     }
   ],
@@ -78,7 +78,7 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": null,
+      "matched": 9,
       "pending": 5
     },
     {
