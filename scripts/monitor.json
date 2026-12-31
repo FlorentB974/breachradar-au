@@ -564,6 +564,11 @@
       "reason": "A"
     },
     {
+      "id": "2026/boldens-basketball-club",
+      "hash": "7adc1219dc2cc30347c22a17c63197f97d6a98ab4d628facbc894fc30833475e",
+      "reason": "A"
+    },
+    {
       "id": "2026/bondi-sands",
       "hash": "faf252dfcd172b1484c69418df413a044200ab4445f184491394b74c916f8904",
       "reason": "A"
@@ -631,6 +636,11 @@
     {
       "id": "2026/commonwealth-bank-contractor-access",
       "hash": "a90f5c775f8374f5fabafd490ed67a6b059924809d8e6bda8f6e6a75de312bde",
+      "reason": "B"
+    },
+    {
+      "id": "2026/commsec",
+      "hash": "a635b8228fb4fdbc40fab8dc3c1eca0fd41a52f949e1a8a743fec246ccd3cf15",
       "reason": "B"
     },
     {
@@ -781,6 +791,11 @@
     {
       "id": "2026/henne",
       "hash": "d8684bcbc195c8e0700c49f2ad67f323e3d9a6043e15f6c27928df51cb56292b",
+      "reason": "B"
+    },
+    {
+      "id": "2026/high-street-underwriting-agency",
+      "hash": "245ee6d1aad21dfc6b16a0ca64e723501880950a7a735b5fc0b2a2764ae988f3",
       "reason": "B"
     },
     {
@@ -1054,6 +1069,11 @@
       "reason": "A"
     },
     {
+      "id": "2026/papinelle",
+      "hash": "fad60ff9c03c70c29c4943c52db014dbb52add18384e74c639ba63317ab7576b",
+      "reason": "A"
+    },
+    {
       "id": "2026/partnered-health",
       "hash": "914c1301196d67edc4427d9f5f34c3af9fab45f14fd4c876ef6b50ea9ae94f24",
       "reason": "changed"
@@ -1207,6 +1227,11 @@
       "id": "2026/supre",
       "hash": "239dd6741809893a09ebb6c7513e47d9b3feace7e8db2184394906111559105c",
       "reason": "B"
+    },
+    {
+      "id": "2026/sw-accountants-and-advisors",
+      "hash": "7533ea58bf98ee0ff7a015072d53e51ad17068014ef6d5fdf4d7734f37ac27c7",
+      "reason": "A"
     },
     {
       "id": "2026/tafe-nsw",
@@ -1428,40 +1453,40 @@
     {
       "id": "adb-2026-maytronics-australia",
       "url": "https://www.maytronics.com.au/public-notice-dec-2026/",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-30T06:11:52.414Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed",
       "latest": "afa65153a8cc692a7cd15d4bdb7284c428fc866aa3729eb339698c93fd2698ed"
     },
     {
       "id": "adb-2026-mosman-council",
       "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/mosman-council-cyber-incident",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-30T06:11:52.414Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465",
       "latest": "702890ca2e60b7aaa79dcf0e12933ebb01880f46366a308621f68d38d1b94465"
     },
     {
       "id": "adb-2026-mr-vitamins",
       "url": "https://www.mrvitamins.com.au/pages/notice",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-30T06:11:52.414Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f",
       "latest": "2367a53f93d7be6aa81dc45411dee3e42864cbd99afde20c761d35040aff255f"
     },
     {
       "id": "adb-2026-ms-plus",
       "url": "https://www.msplus.org.au/funraisin",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-30T06:11:52.414Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434",
       "latest": "116259af7ad383d748805f812652adace4c8a9eabbea2873e4cf5e82c0b55434"
     },
     {
       "id": "adb-2026-petsure",
       "url": "https://petsure.com.au/petsure-cyber-incident/",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-28T16:41:19.247Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9",
       "latest": "769ad195e67cfbd2dbeef12e977e982d8844b515dc1d78f6796600afe1cce6d9"
     },
@@ -1564,24 +1589,24 @@
     {
       "id": "monash-ivf-2026",
       "url": "https://monashivf.com/statement-from-monash-ivf/",
-      "checked": "2026-12-29T23:30:52.401Z",
-      "success": "2026-12-29T23:30:52.401Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448",
       "latest": "baa8d8cebd73b3b2d449878946768b8870ae597d2c57c73873d8f43caa59e448"
     },
     {
       "id": "nab-ddos-2026",
       "url": "https://www.nab.com.au/news/nab-updates/nab-chair-and-ceo-2026-agm-address-to-shareholders",
-      "checked": "2026-12-29T23:30:52.401Z",
-      "success": "2026-12-29T23:30:52.401Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334",
       "latest": "4aa60c7d15f328ceaa927d9c57946c960c81e317d00cbdfeda273de394ecc334"
     },
     {
       "id": "nsw-health-dental-2026",
       "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
-      "checked": "2026-12-29T23:30:52.401Z",
-      "success": "2026-12-29T23:30:52.401Z",
+      "checked": "2026-12-31T14:25:56.030Z",
+      "success": "2026-12-31T14:25:56.030Z",
       "baseline": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd",
       "latest": "51c98184cd31a0ced996474d28d8026ce31332da8b114e3d3cc2872299b84cbd"
     },

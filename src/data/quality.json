@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-31T06:10:33.341Z",
+  "checkedAt": "2026-12-31T14:25:56.030Z",
   "catalogue": {
-    "entries": 518,
+    "entries": 523,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 257,
+    "catalogue": 262,
     "discovery": 8,
     "followup": 5,
     "impact": 0,
@@ -16,18 +16,13 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 0
   },
   "unavailableStatements": [
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-31T06:10:33.341Z",
       "success": "2026-12-18T08:45:52.848Z"
-    },
-    {
-      "id": "adb-2026-petsure",
-      "checked": "2026-12-30T06:11:52.414Z",
-      "success": "2026-12-28T16:41:19.247Z"
     },
     {
       "id": "bunnings-2026",
