@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T14:25:56.030Z",
+  "checkedAt": "2026-12-31T23:30:43.314Z",
   "catalogue": {
     "entries": 523,
     "checked": 1,
@@ -16,13 +16,18 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 0
+    "failed": 1
   },
   "unavailableStatements": [
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-31T06:10:33.341Z",
       "success": "2026-12-18T08:45:52.848Z"
+    },
+    {
+      "id": "adb-2026-regional-australia-bank",
+      "checked": "2026-12-31T23:30:43.314Z",
+      "success": "2026-12-30T14:13:07.692Z"
     },
     {
       "id": "bunnings-2026",
