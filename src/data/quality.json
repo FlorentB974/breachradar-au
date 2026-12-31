@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-30T14:13:07.692Z",
+  "checkedAt": "2026-12-31T00:02:31.490Z",
   "catalogue": {
-    "entries": 514,
+    "entries": 518,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 253,
+    "catalogue": 257,
     "discovery": 7,
     "followup": 5,
     "impact": 0,
@@ -20,11 +20,6 @@
   },
   "unavailableStatements": [
     {
-      "id": "adb-2026-albury-wodonga-health",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-27T22:11:47.976Z"
-    },
-    {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-29T23:30:52.401Z",
       "success": "2026-12-18T08:45:52.848Z"
@@ -36,7 +31,7 @@
     },
     {
       "id": "bunnings-2026",
-      "checked": "2026-12-29T01:49:13.914Z",
+      "checked": "2026-12-31T00:02:31.490Z",
       "success": null
     },
     {

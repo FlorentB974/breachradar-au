@@ -714,6 +714,11 @@
       "reason": "changed"
     },
     {
+      "id": "2026/equifax-australia",
+      "hash": "f0e8a11064090b5f71f47988ee58c7970110b1381dc320bb7d31fd28406145a0",
+      "reason": "B"
+    },
+    {
       "id": "2026/eurail",
       "hash": "ac742249dcb3781a74882f0e26b88ea7a4434cc0c38db210372cb2844a39b7b4",
       "reason": "A"
@@ -769,6 +774,11 @@
       "reason": "C"
     },
     {
+      "id": "2026/hellofresh",
+      "hash": "1a513d507b8054d02791b0d44a2a30263e7a6182a2226af8585e8e826c71b80a",
+      "reason": "B"
+    },
+    {
       "id": "2026/henne",
       "hash": "d8684bcbc195c8e0700c49f2ad67f323e3d9a6043e15f6c27928df51cb56292b",
       "reason": "B"
@@ -802,6 +812,11 @@
       "id": "2026/instructure-canvas",
       "hash": "34316b2c3e48c4785748f7497d1e84a64f4e15ad9be9c9b26d4ed93f42d7bf04",
       "reason": "changed"
+    },
+    {
+      "id": "2026/integratedliving",
+      "hash": "cd65971e727467f80f05121ef81728cb4001eddb1512cdc10a3bdc344dc55ef3",
+      "reason": "A"
     },
     {
       "id": "2026/ipc-health",
@@ -1031,6 +1046,11 @@
     {
       "id": "2026/pablo-and-rustys",
       "hash": "af59017960b7f1c047c6df17307d50ce7b19db00b6b023f871c9d3f737374d2f",
+      "reason": "A"
+    },
+    {
+      "id": "2026/pace-athletic",
+      "hash": "465564ce673e0bcd270fbe1c01610ea7aab53101d62dc7f7369875ababe08b1b",
       "reason": "A"
     },
     {
@@ -1329,32 +1349,32 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-29T14:57:01.735Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-27T22:11:47.976Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
     },
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-29T14:57:01.735Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-29T14:57:01.735Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
@@ -1481,15 +1501,15 @@
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-29T14:57:01.735Z",
-      "success": "2026-12-29T14:57:01.735Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
     {
       "id": "bunnings-2026",
       "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
-      "checked": "2026-12-29T01:49:13.914Z",
+      "checked": "2026-12-31T00:02:31.490Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -1497,16 +1517,16 @@
     {
       "id": "cabrini-health-2026",
       "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
-      "checked": "2026-12-29T01:49:13.914Z",
-      "success": "2026-12-29T01:49:13.914Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7",
       "latest": "ffdb00ff9060af2fa95ea2557b844d9c441f8b227bd183ed20d355a3489ddda7"
     },
     {
       "id": "corrective-services-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
-      "checked": "2026-12-29T01:49:13.914Z",
-      "success": "2026-12-29T01:49:13.914Z",
+      "checked": "2026-12-31T00:02:31.490Z",
+      "success": "2026-12-31T00:02:31.490Z",
       "baseline": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7",
       "latest": "d479418d3da96ed241d839202c2770942b62897250dec7c815c2b4daf1e34ff7"
     },
