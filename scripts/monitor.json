@@ -1094,6 +1094,11 @@
       "reason": "B"
     },
     {
+      "id": "2026/peter-alexander",
+      "hash": "ac14851d8a4f94d65b62c4f879749ed9817a45062468964c4068a58e0860cc1e",
+      "reason": "B"
+    },
+    {
       "id": "2026/praemium",
       "hash": "4a12faf9cdcda5349ce444c1432c36d315e2e4880acb3c422bddca94218bd0f6",
       "reason": "A"
@@ -1201,6 +1206,11 @@
     {
       "id": "2026/simone-perele",
       "hash": "959c12e42d6b1246833dd28b00d2c639381073f200e437afbfca384b6fb705b2",
+      "reason": "B"
+    },
+    {
+      "id": "2026/smiggle",
+      "hash": "431b8142fb0c5590333f471c4ee34f14e02d7f3e51d93ed572cf42d9a0efb4dd",
       "reason": "B"
     },
     {
@@ -1317,6 +1327,11 @@
       "id": "2026/world-nomads",
       "hash": "8d8c46876bd7bf22c2e20dd9ff43737d637d69550fa83cef3029570e4c3d0cad",
       "reason": "changed"
+    },
+    {
+      "id": "2027/chemist-warehouse",
+      "hash": "e35eb532e9b7300102e79a23335ed4d254d852c2acdd3958a4ffc2bcb5a67c66",
+      "reason": "B"
     }
   ],
   "links": [
@@ -1331,6 +1346,13 @@
       "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
       "date": "2026-12-18",
       "id": "link-3e7786b1b780008996d4396abea111e6edfc2adb869c559cfab9a430bcea3c87",
+      "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+      "reason": "discovery"
+    },
+    {
+      "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+      "date": "2027-01-01",
+      "id": "link-500eb120e74d381f1333138b342aad9002c1ce004794fb22d1e197eb3bafd759",
       "source": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "reason": "discovery"
     },
@@ -1381,15 +1403,15 @@
     {
       "id": "adb-2026-4wd-supacentre",
       "url": "https://www.4wdsupacentre.com.au/pages/announcements",
-      "checked": "2026-12-31T00:02:31.490Z",
-      "success": "2026-12-31T00:02:31.490Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87",
       "latest": "28faed797aab81c798fcac3209e74f21fb8ad97eaad16ec323f4b8ada0d83e87"
     },
     {
       "id": "adb-2026-albury-wodonga-health",
       "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
-      "checked": "2026-12-31T00:02:31.490Z",
+      "checked": "2027-01-01T06:45:12.003Z",
       "success": "2026-12-31T00:02:31.490Z",
       "baseline": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d",
       "latest": "72327c8fa2972aeb9bbb63fe8f994f82e281d362764362f9dc5f9d829ebfae1d"
@@ -1397,16 +1419,16 @@
     {
       "id": "adb-2026-childrens-cancer-institute",
       "url": "https://www.ccia.org.au/blog/important-information-regarding-a-third-party-data-security-incident",
-      "checked": "2026-12-31T00:02:31.490Z",
-      "success": "2026-12-31T00:02:31.490Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "78ea20dfce33f337956e21e443af988422ddda653c2f74c07fc8e12fb14920f5",
       "latest": "3bd6f8f81b423589526463eb2b3fa26b923a55ee92594632ccd12303e79368cc"
     },
     {
       "id": "adb-2026-chung-wah-community-care",
       "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
-      "checked": "2026-12-31T00:02:31.490Z",
-      "success": "2026-12-31T00:02:31.490Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "1a1199e81b2e99c8ed9e0b6e0a4f2b1cc50aa4bb26978a7e494e6696fe33b5e7",
       "latest": "e9ffa8a6f1f8ffa368ed8af17a4fdee3ceefc9882879188eb4aac2fc6a595f87"
     },
@@ -1533,8 +1555,8 @@
     {
       "id": "bendigo-health-2026",
       "url": "https://www.bendigohealth.org.au/news/page/2849",
-      "checked": "2026-12-31T00:02:31.490Z",
-      "success": "2026-12-31T00:02:31.490Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69",
       "latest": "5a4d81aae8f7990ac999fe3fc6766e12a4145f07f4456d0cd4c97a870692aa69"
     },
@@ -1637,15 +1659,15 @@
     {
       "id": "tafe-nsw-2026",
       "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
-      "checked": "2026-12-30T14:13:07.692Z",
-      "success": "2026-12-30T14:13:07.692Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3",
       "latest": "3bf0f1f10323012e3f908e64b7ec8b16dbd1df489096cec0431fab713d13d0e3"
     },
     {
       "id": "tasmanian-government-ict-2026",
       "url": "https://www.premier.tas.gov.au/latest-news/2026/december/cybersecurity-incident-confirmed-overnight",
-      "checked": "2026-12-30T14:13:07.692Z",
+      "checked": "2027-01-01T06:45:12.003Z",
       "success": null,
       "baseline": null,
       "latest": null
@@ -1653,8 +1675,8 @@
     {
       "id": "victoria-education-2026",
       "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools",
-      "checked": "2026-12-30T14:13:07.692Z",
-      "success": "2026-12-30T14:13:07.692Z",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2027-01-01T06:45:12.003Z",
       "baseline": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca",
       "latest": "4a2007c0802a3b560ac0c94bd3279435ced6ae3adff1ee3e065d656cbc1bc8ca"
     }

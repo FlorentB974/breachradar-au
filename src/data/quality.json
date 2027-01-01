@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-31T23:30:43.314Z",
+  "checkedAt": "2027-01-01T06:45:12.003Z",
   "catalogue": {
-    "entries": 523,
+    "entries": 526,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 262,
-    "discovery": 8,
+    "catalogue": 265,
+    "discovery": 9,
     "followup": 5,
     "impact": 0,
     "metadata": 0
@@ -16,9 +16,14 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 1
+    "failed": 2
   },
   "unavailableStatements": [
+    {
+      "id": "adb-2026-albury-wodonga-health",
+      "checked": "2027-01-01T06:45:12.003Z",
+      "success": "2026-12-31T00:02:31.490Z"
+    },
     {
       "id": "adb-2026-david-jones",
       "checked": "2026-12-31T06:10:33.341Z",
@@ -41,7 +46,7 @@
     },
     {
       "id": "tasmanian-government-ict-2026",
-      "checked": "2026-12-30T14:13:07.692Z",
+      "checked": "2027-01-01T06:45:12.003Z",
       "success": null
     }
   ],
@@ -74,7 +79,7 @@
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
       "matched": 10,
-      "pending": 6
+      "pending": 7
     },
     {
       "url": "https://www.smartcompany.com.au/information-technology/feed/",
