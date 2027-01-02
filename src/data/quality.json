@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2027-01-01T19:48:05.808Z",
+  "checkedAt": "2027-01-02T06:00:09.808Z",
   "catalogue": {
-    "entries": 527,
+    "entries": 528,
     "checked": 1,
     "failed": 1,
     "published": 0
   },
   "queue": {
-    "catalogue": 266,
+    "catalogue": 267,
     "discovery": 9,
     "followup": 6,
     "impact": 0,
@@ -16,7 +16,7 @@
   "watches": {
     "monitored": 35,
     "checked": 8,
-    "failed": 2
+    "failed": 1
   },
   "unavailableStatements": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "family-dispute-resolution-register-2026",
-      "checked": "2026-12-31T06:10:33.341Z",
+      "checked": "2027-01-02T06:00:09.808Z",
       "success": null
     },
     {
@@ -78,7 +78,7 @@
     {
       "url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
       "kind": "Media",
-      "matched": null,
+      "matched": 9,
       "pending": 7
     },
     {
